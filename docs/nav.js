@@ -16,7 +16,7 @@ const BOOK = [
     { n: 2, title: "Gears & drivetrains", file: "module-2.html" },
     { n: 3, title: "Custom printed parts", file: "module-3.html" },
     { n: 4, title: "Mechanisms", file: "module-4.html" },
-    { n: 5, title: "Laser-cut plates", file: "module-5.html" },
+    { n: 5, title: "Cut plates (laser + X-Carve)", file: "module-5.html" },
     { n: 6, title: "TinkerCAD for the laser", file: "module-6.html" },
     { n: 7, title: "Subsystem project", file: "module-7.html" },
   ]},

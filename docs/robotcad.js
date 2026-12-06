@@ -231,7 +231,7 @@
 
   // ---------- 6. Design review checklist ----------
   $$(".reviewsim").forEach(el => {
-    const items = (el.dataset.items || "Solves the job in your design brief|Fits inside the robot's size limit (check the current game manual)|Every hole is on the 0.5 in pattern|Printed parts: prints flat, no supports, walls about 1 mm or more|Gear ratio chosen and explained with numbers|Moves through its full range with no interference|Named versions saved for each revision|Drawing or screenshots ready for the engineering notebook").split("|");
+    const items = (el.dataset.items || "Solves the job in your design brief|Fits inside the robot's size limit (check the current game manual)|Every hole is on the 0.5 in pattern|Custom plastic: Delrin or polycarbonate, 0.070 in or thinner, 12 pieces or fewer (R24). No printed robot parts|Gear ratio chosen and explained with numbers|Moves through its full range with no interference|Named versions saved for each revision|Drawing or screenshots ready for the engineering notebook").split("|");
     el.innerHTML = `<div class="rc-check">${items.map((t, i) => `<label><input type="checkbox" data-i="${i}"> ${t}</label>`).join("")}</div><p class="sim__say rv-say" aria-live="polite"></p>`;
     const upd = () => { const n = $$("input:checked", el).length; $(".rv-say", el).innerHTML = n === items.length ? `<strong style="color:${C.green}">Ready for design review.</strong> Bring your notebook pages and your Onshape link.` : `${n} of ${items.length} checked. Fix the rest before your design review.`; };
     $$("input", el).forEach(i => i.addEventListener("change", upd)); upd();
