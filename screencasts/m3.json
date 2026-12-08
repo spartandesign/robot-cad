@@ -1,0 +1,23 @@
+{
+  "name": "rc3-onshape-bracket",
+  "label": "Module 3 · Build a bracket with variables",
+  "poster": 9,
+  "frames": [
+    {"img": "m3/01.jpg", "badge": "1 · Make variables", "caption": "In a new Part Studio, click the Variable tool. It looks like (x).", "mark": [460, 42]},
+    {"img": "m3/02.jpg", "badge": "1 · Make variables", "caption": "Name it pitch and set Value to 0.5 in. Click the green check.", "box": [181, 122, 320, 157]},
+    {"img": "m3/03.jpg", "badge": "1 · Make variables", "caption": "Add a second one: hole = 0.180 in. Both sit at the top of the feature list.", "box": [30, 200, 175, 236]},
+    {"img": "m3/04.jpg", "badge": "2 · Sketch on the pattern", "caption": "Click the Top plane, then Sketch. Press G and draw a corner rectangle from the origin.", "box": [485, 155, 655, 246]},
+    {"img": "m3/05.jpg", "badge": "2 · Sketch on the pattern", "caption": "Press D and click the top edge. Instead of a number, type 4*#pitch. Onshape suggests your variable.", "box": [150, 86, 276, 128]},
+    {"img": "m3/06.jpg", "badge": "2 · Sketch on the pattern", "caption": "Make the side 2*#pitch. The ƒx means a variable drives it: 2 in by 1 in.", "box": [485, 138, 668, 246]},
+    {"img": "m3/07.jpg", "badge": "2 · Sketch on the pattern", "caption": "Press C and place a circle for each hole from the bracket designer.", "box": [503, 197, 595, 227]},
+    {"img": "m3/08.jpg", "badge": "2 · Sketch on the pattern", "caption": "Dimension each circle’s diameter as #hole.", "box": [165, 86, 277, 108]},
+    {"img": "m3/09.jpg", "badge": "2 · Sketch on the pattern", "caption": "Dimension each center from the edges with #pitch. When every line turns black, the sketch is fully defined.", "box": [455, 150, 672, 288]},
+    {"img": "m3/10.jpg", "badge": "2 · Sketch on the pattern", "caption": "Check Show expressions to see which variable drives each dimension.", "mark": [187, 166]},
+    {"img": "m3/11.jpg", "badge": "3 · Extrude", "caption": "Finish the sketch. Press Shift+E, click the plate, and set Depth to your plate thickness. The circles stay open as holes.", "box": [182, 178, 322, 198]},
+    {"img": "m3/12.jpg", "badge": "3 · Extrude", "caption": "Green check. That’s your bracket, with every hole on the 0.5 in pattern.", "dur": 4.2},
+    {"img": "m3/13.jpg", "badge": "3 · Change one number", "caption": "Now double-click the hole variable in the feature list.", "box": [30, 219, 175, 236]},
+    {"img": "m3/14.jpg", "badge": "3 · Change one number", "caption": "Type 0.190 in. Every hole grows at once. Then set it to the size that fit your real #8-32 screw.", "box": [181, 140, 322, 158]},
+    {"img": "m3/15.jpg", "badge": "4 · Check and export", "caption": "To submit, right-click the part in the Parts list and choose Export.", "mark": [125, 181]},
+    {"img": "m3/16.jpg", "badge": "4 · Check and export", "caption": "Format: STL. Change Units to Millimeter: slicers read STL numbers as mm. Name it like Team2822X_Bracket.", "box": [189, 238, 601, 283]}
+  ]
+}

@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:06.200
+In a new Part Studio, click the Variable tool. It looks like (x).
+
+00:00:06.700 --> 00:00:12.600
+Name it pitch and set Value to 0.5 in. Click the green check.
+
+00:00:13.100 --> 00:00:20.540
+Add a second one: hole = 0.180 in. Both sit at the top of the feature list.
+
+00:00:21.040 --> 00:00:28.090
+Click the Top plane, then Sketch. Press G and draw a corner rectangle from the origin.
+
+00:00:28.590 --> 00:00:36.030
+Press D and click the top edge. Instead of a number, type 4*#pitch. Onshape suggests your variable.
+
+00:00:36.530 --> 00:00:43.580
+Make the side 2*#pitch. The ƒx means a variable drives it: 2 in by 1 in.
+
+00:00:44.080 --> 00:00:49.980
+Press C and place a circle for each hole from the bracket designer.
+
+00:00:50.480 --> 00:00:53.690
+Dimension each circle’s diameter as #hole.
+
+00:00:54.190 --> 00:01:02.010
+Dimension each center from the edges with #pitch. When every line turns black, the sketch is fully defined.
+
+00:01:02.510 --> 00:01:07.260
+Check Show expressions to see which variable drives each dimension.
+
+00:01:07.760 --> 00:01:16.740
+Finish the sketch. Press Shift+E, click the plate, and set Depth to your plate thickness. The circles stay open as holes.
+
+00:01:17.240 --> 00:01:20.940
+Green check. That’s your bracket, with every hole on the 0.5 in pattern.
+
+00:01:21.440 --> 00:01:25.800
+Now double-click the hole variable in the feature list.
+
+00:01:26.300 --> 00:01:34.890
+Type 0.190 in. Every hole grows at once. Then set it to the size that fit your real #8-32 screw.
+
+00:01:35.390 --> 00:01:40.910
+To submit, right-click the part in the Parts list and choose Export.
+
+00:01:41.410 --> 00:01:48.460
+Format: STL. Change Units to Millimeter: slicers read STL numbers as mm. Name it like Team2822X_Bracket.

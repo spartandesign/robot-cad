@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:09.660
+Caliper the sheet in three spots and average them. In a new Part Studio, make a variable named thick with that number.
+
+00:00:10.160 --> 00:00:16.830
+Add pitch = 0.5 in too. This demo plate is 0.118 in (3 mm) polycarbonate.
+
+00:00:17.330 --> 00:00:25.150
+Sketch on the Top plane. Press G for the outline and dimension it with #pitch: 6*#pitch by 2*#pitch.
+
+00:00:25.650 --> 00:00:33.470
+Draw each hole at the drawn size from the hole calculator, not the screw size. Here: 0.170 in.
+
+00:00:33.970 --> 00:00:42.560
+Put the hole centers on the pattern: #pitch from the edges and 2*#pitch apart. Every line black means fully defined.
+
+00:00:43.060 --> 00:00:51.270
+Press Shift+E, click the plate, and type #thick for the depth. The CAD part now matches the real sheet.
+
+00:00:51.770 --> 00:00:55.270
+Green check. Test-fit it in your robot assembly before anyone cuts.
+
+00:00:55.770 --> 00:01:01.670
+For the Ador: right-click the flat top face and choose Export as DXF/DWG.
+
+00:01:02.170 --> 00:01:09.220
+Format DXF. Name it with your team and part, then Export. Beam Studio opens the DXF.
+
+00:01:09.720 --> 00:01:20.620
+For the LC40: right-click the face → Create Drawing. Pick a template, then set the view to 1:1 scale with no border, and export a PDF.

@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.510
+In Onshape, click Create → Document.
+
+00:00:04.010 --> 00:00:10.680
+Type a name. Yours is Team2822 plus your squad letter, like Team2822X_Drivetrain-Frame. Then click Create.
+
+00:00:11.180 --> 00:00:16.700
+Open the Assembly tab at the bottom. Library parts go together here.
+
+00:00:17.200 --> 00:00:20.790
+Click Insert, then the Other documents tab.
+
+00:00:21.290 --> 00:00:27.570
+Open VEX V5 – Structure from your VEX V5 Parts label. Find C-Channel (Configurable).
+
+00:00:28.070 --> 00:00:35.120
+Click the configure icon and type the length. 25 holes × 0.5 in = 12.5 in.
+
+00:00:35.620 --> 00:00:42.670
+Click Generate. The name shows the size in holes: 1 × 5 × 1 × 25.
+
+00:00:43.170 --> 00:00:51.380
+Click it once for each channel you need, then the green check. Both channels are in the Instances list.
+
+00:00:51.880 --> 00:00:58.930
+Right-click the first rail and choose Fix. Now the frame has something to hold on to.
+
+00:00:59.430 --> 00:01:06.870
+Press M for a Fastened mate. Hover a square hole until its center point appears, then click.
+
+00:01:07.370 --> 00:01:15.580
+Click a hole center on the second channel. Both mate connectors are listed, and the part jumps into place.
+
+00:01:16.080 --> 00:01:24.290
+Wrong direction? Click Reorient secondary axis to turn it 90° into a cross member. Then click the green check.
+
+00:01:24.790 --> 00:01:28.890
+Fastened on hole centers. Try to drag the cross member: nothing moves.
+
+00:01:29.390 --> 00:01:35.290
+Repeat for the other rail and cross member. Then use the Measure tool: if both diagonals match, the frame is square.

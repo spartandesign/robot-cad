@@ -1,0 +1,21 @@
+{
+  "name": "rc1-onshape-frame",
+  "label": "Module 1 · Build a drivetrain frame",
+  "poster": 13,
+  "frames": [
+    {"img": "m1/01.jpg", "badge": "1 · New document", "caption": "In Onshape, click Create → Document.", "mark": [148, 81]},
+    {"img": "m1/02.jpg", "badge": "1 · New document", "caption": "Type a name. Yours is Team2822 plus your squad letter, like Team2822X_Drivetrain-Frame. Then click Create.", "box": [168, 86, 620, 112]},
+    {"img": "m1/04.jpg", "badge": "1 · New document", "caption": "Open the Assembly tab at the bottom. Library parts go together here.", "mark": [272, 436]},
+    {"img": "m1/06.jpg", "badge": "2 · Insert the rails", "caption": "Click Insert, then the Other documents tab.", "mark": [309, 105]},
+    {"img": "m1/07.jpg", "badge": "2 · Insert the rails", "caption": "Open VEX V5 – Structure from your VEX V5 Parts label. Find C-Channel (Configurable).", "box": [195, 345, 410, 377]},
+    {"img": "m1/08.jpg", "badge": "2 · Insert the rails", "caption": "Click the configure icon and type the length. 25 holes × 0.5 in = 12.5 in.", "box": [222, 376, 400, 399]},
+    {"img": "m1/09.jpg", "badge": "2 · Insert the rails", "caption": "Click Generate. The name shows the size in holes: 1 × 5 × 1 × 25.", "box": [228, 352, 412, 388]},
+    {"img": "m1/10.jpg", "badge": "2 · Insert the rails", "caption": "Click it once for each channel you need, then the green check. Both channels are in the Instances list.", "box": [48, 152, 136, 192]},
+    {"img": "m1/11.jpg", "badge": "3 · Fix and fasten", "caption": "Right-click the first rail and choose Fix. Now the frame has something to hold on to.", "mark": [124, 174]},
+    {"img": "m1/12.jpg", "badge": "3 · Fix and fasten", "caption": "Press M for a Fastened mate. Hover a square hole until its center point appears, then click.", "mark": [476, 402]},
+    {"img": "m1/13.jpg", "badge": "3 · Fix and fasten", "caption": "Click a hole center on the second channel. Both mate connectors are listed, and the part jumps into place.", "box": [195, 110, 362, 165]},
+    {"img": "m1/14.jpg", "badge": "3 · Fix and fasten", "caption": "Wrong direction? Click Reorient secondary axis to turn it 90° into a cross member. Then click the green check.", "mark": [653, 145]},
+    {"img": "m1/15.jpg", "badge": "4 · Check it", "caption": "Fastened on hole centers. Try to drag the cross member: nothing moves.", "dur": 4.6},
+    {"img": "m1/15.jpg", "badge": "4 · Check it", "caption": "Repeat for the other rail and cross member. Then use the Measure tool: if both diagonals match, the frame is square.", "dur": 6.4}
+  ]
+}

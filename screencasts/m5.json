@@ -1,0 +1,112 @@
+{
+ "name": "rc5-onshape-plate",
+ "label": "Module 5 \u00b7 Model and export a cut plate",
+ "poster": 6,
+ "frames": [
+  {
+   "img": "m5/01.jpg",
+   "badge": "1 \u00b7 True thickness",
+   "caption": "Caliper the sheet in three spots and average them. In a new Part Studio, make a variable named thick with that number.",
+   "box": [
+    181,
+    122,
+    322,
+    176
+   ]
+  },
+  {
+   "img": "m5/02.jpg",
+   "badge": "1 \u00b7 True thickness",
+   "caption": "Add pitch = 0.5 in too. This demo plate is 0.118 in (3 mm) polycarbonate.",
+   "box": [
+    30,
+    200,
+    175,
+    236
+   ]
+  },
+  {
+   "img": "m5/03.jpg",
+   "badge": "2 \u00b7 Sketch the plate",
+   "caption": "Sketch on the Top plane. Press G for the outline and dimension it with #pitch: 6*#pitch by 2*#pitch.",
+   "box": [
+    427,
+    120,
+    670,
+    265
+   ]
+  },
+  {
+   "img": "m5/04.jpg",
+   "badge": "2 \u00b7 Sketch the plate",
+   "caption": "Draw each hole at the drawn size from the hole calculator, not the screw size. Here: 0.170 in.",
+   "box": [
+    455,
+    195,
+    535,
+    310
+   ]
+  },
+  {
+   "img": "m5/05.jpg",
+   "badge": "2 \u00b7 Sketch the plate",
+   "caption": "Put the hole centers on the pattern: #pitch from the edges and 2*#pitch apart. Every line black means fully defined.",
+   "box": [
+    380,
+    112,
+    730,
+    312
+   ]
+  },
+  {
+   "img": "m5/06.jpg",
+   "badge": "3 \u00b7 Extrude",
+   "caption": "Press Shift+E, click the plate, and type #thick for the depth. The CAD part now matches the real sheet.",
+   "box": [
+    182,
+    178,
+    322,
+    198
+   ]
+  },
+  {
+   "img": "m5/07.jpg",
+   "badge": "3 \u00b7 Extrude",
+   "caption": "Green check. Test-fit it in your robot assembly before anyone cuts.",
+   "dur": 4.0
+  },
+  {
+   "img": "m5/08.jpg",
+   "badge": "4 \u00b7 Export: Ador",
+   "caption": "For the Ador: right-click the flat top face and choose Export as DXF/DWG.",
+   "box": [
+    443,
+    228,
+    562,
+    245
+   ]
+  },
+  {
+   "img": "m5/09.jpg",
+   "badge": "4 \u00b7 Export: Ador",
+   "caption": "Format DXF. Name it with your team and part, then Export. Beam Studio opens the DXF.",
+   "box": [
+    189,
+    80,
+    586,
+    160
+   ]
+  },
+  {
+   "img": "m5/10.jpg",
+   "badge": "4 \u00b7 Export: LC40",
+   "caption": "For the LC40: right-click the face \u2192 Create Drawing. Pick a template, then set the view to 1:1 scale with no border, and export a PDF.",
+   "box": [
+    236,
+    120,
+    704,
+    250
+   ]
+  }
+ ]
+}
