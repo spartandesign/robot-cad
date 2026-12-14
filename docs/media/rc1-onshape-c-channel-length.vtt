@@ -1,0 +1,204 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:05.095
+In this video, you’ll insert
+a VEX C-channel in Onshape.
+
+2
+00:00:05.194 --> 00:00:11.336
+Then you’ll change its length from
+8 in to 12 in, without deleting it.
+
+3
+00:00:11.436 --> 00:00:13.338
+Last, you’ll add a screw.
+
+4
+00:00:14.738 --> 00:00:16.446
+Two words first.
+
+5
+00:00:16.546 --> 00:00:21.370
+A C-channel is a long metal
+piece shaped like the letter C.
+
+6
+00:00:21.390 --> 00:00:25.006
+It makes up the frame of most VEX robots.
+
+7
+00:00:25.106 --> 00:00:31.021
+A configurable part is a part you can
+change with settings, like its length.
+
+8
+00:00:32.121 --> 00:00:35.056
+Open the V5 Parts Library.
+
+9
+00:00:35.156 --> 00:00:40.887
+Under VEX V5 Structure, expand
+C-Channel, Configurable.
+
+10
+00:00:41.537 --> 00:00:46.108
+Type 8 in the Length box. That’s 8 inches.
+
+11
+00:00:46.208 --> 00:00:50.608
+For Channel Type, choose
+1 x 2 x 1 Aluminum.
+
+12
+00:00:51.258 --> 00:00:53.556
+Click Insert PARTSTUDIO.
+
+13
+00:00:53.656 --> 00:00:57.101
+An 8-inch channel
+appears in your assembly.
+
+14
+00:00:58.706 --> 00:01:01.269
+Then close the library panel.
+
+15
+00:01:03.356 --> 00:01:05.568
+Pause the video and try it.
+
+16
+00:01:05.668 --> 00:01:10.706
+Insert an 8-inch aluminum
+C-channel into your assembly.
+
+17
+00:01:11.806 --> 00:01:15.376
+Now let’s change the
+channel without deleting it.
+
+18
+00:01:15.476 --> 00:01:19.135
+In the Instances list,
+right-click the channel.
+
+19
+00:01:19.235 --> 00:01:21.787
+Choose Change configuration.
+
+20
+00:01:21.887 --> 00:01:24.901
+The Length box still says 8 in.
+
+21
+00:01:27.637 --> 00:01:32.383
+Replace 8 with 12. Leave
+the channel type the same.
+
+22
+00:01:32.483 --> 00:01:34.106
+Click Generate.
+
+23
+00:01:34.206 --> 00:01:37.783
+Onshape builds a preview
+of the longer channel.
+
+24
+00:01:38.433 --> 00:01:41.603
+Click the green check
+to accept the change.
+
+25
+00:01:42.233 --> 00:01:44.525
+Now it’s a 12-inch channel.
+
+26
+00:01:44.625 --> 00:01:49.921
+The Instances list still shows
+one part. We changed the channel.
+
+27
+00:01:49.941 --> 00:01:51.935
+We didn’t replace it.
+
+28
+00:01:52.885 --> 00:01:54.508
+Pause and try it.
+
+29
+00:01:54.608 --> 00:02:00.626
+Change your channel from 8 inches to
+12 inches, then accept the change.
+
+30
+00:02:01.726 --> 00:02:05.798
+Next, add a screw. Search
+the library for screw.
+
+31
+00:02:05.898 --> 00:02:11.099
+Expand #8-32 Star Drive
+Screw, Configurable.
+
+32
+00:02:11.199 --> 00:02:15.064
+For Configuration, choose
+the half-inch option.
+
+33
+00:02:15.084 --> 00:02:18.640
+It shows as _1_2_, which means one half.
+
+34
+00:02:19.290 --> 00:02:21.588
+Click Insert PARTSTUDIO.
+
+35
+00:02:22.490 --> 00:02:25.496
+The screw appears near
+the end of the channel.
+
+36
+00:02:25.596 --> 00:02:31.928
+It is not attached yet. You’ll fasten parts
+together with mates in a later lesson.
+
+37
+00:02:32.878 --> 00:02:38.587
+Here’s a common mistake: deleting the
+old channel and inserting a new one.
+
+38
+00:02:38.687 --> 00:02:43.339
+Anything attached to the old
+channel would lose its connection.
+
+39
+00:02:43.439 --> 00:02:46.491
+Use Change configuration instead.
+
+40
+00:02:47.891 --> 00:02:49.246
+Check your work.
+
+41
+00:02:49.346 --> 00:02:55.424
+Your channel is 12 inches long, and
+the Instances list shows one channel.
+
+42
+00:02:55.524 --> 00:03:02.621
+The channel type is still 1 x 2 x 1
+Aluminum, and a half-inch screw is inserted.
+
+43
+00:03:02.721 --> 00:03:08.705
+Here’s your challenge: change your
+channel to another length, like 15 inches.
+
+44
+00:03:08.805 --> 00:03:14.292
+Then open Change configuration
+again and check the Length box.
+

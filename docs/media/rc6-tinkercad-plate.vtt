@@ -1,0 +1,242 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:04.988
+In this video, you’ll
+build a plate in Tinkercad,
+
+2
+00:00:05.008 --> 00:00:08.727
+add two holes, and export it as an SVG.
+
+3
+00:00:08.827 --> 00:00:14.488
+An SVG is a flat drawing file
+that a laser cutter can use.
+
+4
+00:00:15.888 --> 00:00:17.915
+We’ll work in millimeters.
+
+5
+00:00:18.015 --> 00:00:25.650
+The plate is 76.2 by
+50.8 mm, and 3 mm thick.
+
+6
+00:00:25.750 --> 00:00:33.097
+It has two 4.1 mm holes. Their
+centers are 12.7 mm apart.
+
+7
+00:00:34.197 --> 00:00:38.198
+Start with a blank design
+and Basic Shapes open.
+
+8
+00:00:38.298 --> 00:00:41.267
+Drag the red Box onto the workplane.
+
+9
+00:00:41.367 --> 00:00:45.574
+Then drag the Ruler below
+and to the left of the box.
+
+10
+00:00:46.224 --> 00:00:49.237
+The ruler shows exactly where things are.
+
+11
+00:00:49.337 --> 00:00:54.089
+Here, the box is at X 63 and Y 52.
+
+12
+00:00:54.189 --> 00:00:59.162
+Your numbers may be different. They
+depend on where you put the ruler.
+
+13
+00:00:59.812 --> 00:01:05.438
+Click the width number.
+Type 76.2 and press Enter.
+
+14
+00:01:06.212 --> 00:01:10.830
+Click the height and type 3.
+That’s 3 millimeters thick.
+
+15
+00:01:10.930 --> 00:01:15.599
+Then click the front-to-back
+size and type 50.8.
+
+16
+00:01:16.480 --> 00:01:23.238
+Check the plate: 76.2 by
+50.8 by 3 millimeters.
+
+17
+00:01:23.338 --> 00:01:27.834
+That’s three inches by two
+inches, built in millimeters.
+
+18
+00:01:28.784 --> 00:01:30.407
+Pause and try it.
+
+19
+00:01:30.507 --> 00:01:38.445
+Make your plate, 76.2 by
+50.8 mm, and 3 mm tall.
+
+20
+00:01:39.545 --> 00:01:44.324
+Now the holes. Drag the striped
+Cylinder beside the plate.
+
+21
+00:01:44.424 --> 00:01:49.053
+The stripes mean it’s a hole.
+A hole cuts away material.
+
+22
+00:01:49.524 --> 00:01:53.888
+Set both sizes across the top to 4.1.
+
+23
+00:01:53.988 --> 00:01:56.033
+Leave it 20 millimeters tall.
+
+24
+00:01:56.053 --> 00:02:00.504
+It’s taller than the plate, so
+it cuts all the way through.
+
+25
+00:02:02.338 --> 00:02:05.805
+Use the ruler to place the hole exactly.
+
+26
+00:02:05.905 --> 00:02:12.832
+Set its X to 92.70, and its Y to 75.35.
+
+27
+00:02:16.655 --> 00:02:20.136
+Press Ctrl + D to duplicate the hole.
+
+28
+00:02:21.255 --> 00:02:27.484
+Change only the X, to
+105.40. Leave Y the same.
+
+29
+00:02:28.434 --> 00:02:33.471
+Why 105.40? Subtract the X positions.
+
+30
+00:02:33.571 --> 00:02:44.990
+105.40 − 92.70 = 12.70 mm. That’s
+the spacing between the hole centers.
+
+31
+00:02:45.090 --> 00:02:50.225
+If your ruler is in a different
+spot, your numbers will be different.
+
+32
+00:02:50.245 --> 00:02:53.409
+But the difference must still be 12.70.
+
+33
+00:02:54.509 --> 00:02:59.149
+Press Ctrl + A to select
+everything, and L to align.
+
+34
+00:02:59.709 --> 00:03:02.596
+Click the middle handle on the left side.
+
+35
+00:03:02.909 --> 00:03:06.728
+That lines the holes up with
+the plate from front to back.
+
+36
+00:03:07.959 --> 00:03:11.327
+A common mistake is
+centering left to right.
+
+37
+00:03:11.427 --> 00:03:15.859
+Then both holes would move
+to the same spot and overlap.
+
+38
+00:03:15.959 --> 00:03:18.199
+Only align front to back.
+
+39
+00:03:19.299 --> 00:03:24.169
+Press Ctrl + G to group. The
+holes cut through the plate.
+
+40
+00:03:24.269 --> 00:03:29.583
+Press D to drop it onto the
+workplane, and F to fit it in view.
+
+41
+00:03:31.819 --> 00:03:35.341
+Click Export, and choose
+The selected shape.
+
+42
+00:03:43.419 --> 00:03:47.497
+Under For Lasercutting, click .SVG.
+
+43
+00:03:49.819 --> 00:03:55.048
+The SVG adds a one-millimeter
+margin around the plate.
+
+44
+00:03:55.148 --> 00:03:58.758
+When you open it in your laser software,
+
+45
+00:03:58.778 --> 00:04:05.017
+keep the original scale, so the
+plate stays 76.2 millimeters wide.
+
+46
+00:04:05.967 --> 00:04:07.589
+Pause and try it.
+
+47
+00:04:07.689 --> 00:04:16.290
+Add your holes 12.7 mm apart, align
+and group them, and export the SVG.
+
+48
+00:04:17.690 --> 00:04:19.044
+Check your work.
+
+49
+00:04:19.144 --> 00:04:32.347
+Your plate is 76.2 by 50.8 by 3 millimeters,
+with two 4.1 mm holes, 12.7 mm apart.
+
+50
+00:04:32.447 --> 00:04:35.418
+The holes are in a line and don’t overlap.
+
+51
+00:04:35.438 --> 00:04:39.248
+The plate is grouped and
+dropped to the workplane.
+
+52
+00:04:39.348 --> 00:04:46.254
+Your SVG is exported. Remember to keep
+the original scale when you import it.
+

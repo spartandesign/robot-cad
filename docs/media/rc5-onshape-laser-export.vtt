@@ -1,0 +1,349 @@
+WEBVTT
+
+1
+00:00:00.650 --> 00:00:05.699
+In this video, you’ll model a small
+plate with two holes in Onshape.
+
+2
+00:00:05.799 --> 00:00:11.659
+Then you’ll export it two
+ways: a DXF for the Flux Ador,
+
+3
+00:00:11.679 --> 00:00:15.079
+and a PDF for the Dremel LC40.
+
+4
+00:00:16.479 --> 00:00:20.728
+Here’s the plate. It’s
+3 inches by 2 inches.
+
+5
+00:00:20.828 --> 00:00:30.377
+It has two holes, each 0.17 in across.
+Their centers are 0.5 in apart.
+
+6
+00:00:30.477 --> 00:00:34.656
+The plate is 0.125 in thick.
+
+7
+00:00:35.756 --> 00:00:38.464
+Start in an empty Part Studio.
+
+8
+00:00:38.564 --> 00:00:41.558
+Select the Top plane and click Sketch.
+
+9
+00:00:41.658 --> 00:00:47.493
+Press N to look straight at the sketch,
+then press R for a corner rectangle.
+
+10
+00:00:48.143 --> 00:00:52.164
+Click the origin, then
+click the opposite corner.
+
+11
+00:00:52.264 --> 00:00:55.180
+Type 3 and press Enter for the width.
+
+12
+00:00:55.280 --> 00:00:58.289
+Type 2 and press Enter for the height.
+
+13
+00:00:58.389 --> 00:01:01.039
+Press Esc, then F to fit.
+
+14
+00:01:01.689 --> 00:01:04.335
+Press C for a center-point circle.
+
+15
+00:01:04.435 --> 00:01:10.825
+Click a center near the middle.
+Then type 0.17 and press Enter.
+
+16
+00:01:10.925 --> 00:01:16.242
+That number is the diameter: the
+distance straight across the circle.
+
+17
+00:01:16.342 --> 00:01:21.776
+Make a second circle to the
+right. Give it 0.17 too.
+
+18
+00:01:22.426 --> 00:01:25.054
+Press D for the dimension tool.
+
+19
+00:01:25.154 --> 00:01:30.006
+Click both circle centers, and
+place the dimension above them.
+
+20
+00:01:30.106 --> 00:01:33.505
+Type 0.5 and press Enter.
+
+21
+00:01:33.605 --> 00:01:37.252
+This is the center-to-center
+spacing: from the middle
+
+22
+00:01:37.272 --> 00:01:40.220
+of one hole to the middle of the other.
+
+23
+00:01:41.170 --> 00:01:42.863
+Don’t mix these up.
+
+24
+00:01:42.963 --> 00:01:48.894
+Diameter is the width
+of one hole: 0.17 in.
+
+25
+00:01:48.994 --> 00:01:54.937
+Spacing is measured from
+center to center: 0.5 in.
+
+26
+00:01:56.037 --> 00:02:01.833
+Select both center points and click
+Horizontal, so the holes line up.
+
+27
+00:02:01.933 --> 00:02:06.951
+Then press Esc, and click the
+green check to finish the sketch.
+
+28
+00:02:07.601 --> 00:02:09.985
+Press Shift + E for Extrude.
+
+29
+00:02:10.201 --> 00:02:14.378
+Type 0.125 in the Depth box and press Tab.
+
+30
+00:02:14.398 --> 00:02:19.845
+That’s the plate’s thickness,
+one eighth of an inch.
+
+31
+00:02:19.945 --> 00:02:24.179
+Click inside the rectangle,
+but outside both circles.
+
+32
+00:02:24.199 --> 00:02:27.098
+That leaves the circles as holes.
+
+33
+00:02:27.748 --> 00:02:29.166
+Click the check.
+
+34
+00:02:29.266 --> 00:02:34.586
+Right-click a plane, choose Hide
+all planes, and press F to fit.
+
+35
+00:02:35.536 --> 00:02:37.158
+Pause and try it.
+
+36
+00:02:37.258 --> 00:02:43.976
+Make the plate with two holes,
+and extrude it 0.125 in thick.
+
+37
+00:02:45.376 --> 00:02:47.543
+First, the Flux Ador.
+
+38
+00:02:47.643 --> 00:02:55.549
+It uses a DXF. A DXF is a flat drawing
+file that laser software can read.
+
+39
+00:02:56.649 --> 00:02:59.880
+Right-click the flat
+top face of the plate.
+
+40
+00:02:59.980 --> 00:03:04.360
+Choose Export as DXF/DWG.
+
+41
+00:03:04.460 --> 00:03:09.708
+Check that Format says DXF,
+and Options says Download.
+
+42
+00:03:09.808 --> 00:03:14.296
+Name it Flux Ador, Plate
+FINAL, and click Export.
+
+43
+00:03:15.246 --> 00:03:18.035
+Next, the Dremel LC40.
+
+44
+00:03:18.135 --> 00:03:23.294
+For this laser, we make a
+PDF drawing at 1:1 scale.
+
+45
+00:03:24.394 --> 00:03:30.486
+Right-click Part 1 in the Parts list.
+Choose Create Drawing of Part 1.
+
+46
+00:03:30.586 --> 00:03:35.725
+Pick Custom template. Use
+ANSI, size A, and Inches.
+
+47
+00:03:36.586 --> 00:03:42.746
+For Border, choose Do not include. For
+Titleblock, choose Do not include too.
+
+48
+00:03:42.846 --> 00:03:45.893
+Then pick No views, and click OK.
+
+49
+00:03:45.993 --> 00:03:52.402
+A border, a title block, or extra views
+would all become extra laser lines.
+
+50
+00:03:52.422 --> 00:03:54.644
+We only want the plate.
+
+51
+00:03:55.294 --> 00:03:58.838
+Open View orientation and choose Top.
+
+52
+00:04:01.894 --> 00:04:06.491
+Keep View scale at 1:1. One
+to one means actual size.
+
+53
+00:04:06.511 --> 00:04:11.029
+One inch on the drawing
+is one inch on the plate.
+
+54
+00:04:11.129 --> 00:04:17.161
+Turn off Show annotations from model, and
+click once near the middle of the sheet.
+
+55
+00:04:17.261 --> 00:04:20.373
+Press Esc to stop placing views.
+
+56
+00:04:21.023 --> 00:04:25.327
+See the little crosses in the
+holes? Those are center marks.
+
+57
+00:04:25.347 --> 00:04:27.687
+The laser would cut them too.
+
+58
+00:04:27.787 --> 00:04:35.177
+Right-click inside the view. Open
+Show/hide, and choose Hide auto centermarks.
+
+59
+00:04:35.277 --> 00:04:39.171
+Now only the outline and
+the two holes are left.
+
+60
+00:04:39.821 --> 00:04:44.398
+Right-click the drawing tab at
+the bottom, and choose Export.
+
+61
+00:04:44.498 --> 00:04:49.768
+Check that Format says PDF,
+and Options says Download.
+
+62
+00:04:49.868 --> 00:04:55.041
+Name it Dremel LC40, Plate
+FINAL, and click Export.
+
+63
+00:04:55.141 --> 00:04:59.472
+Here’s the finished drawing:
+one outline and two holes.
+
+64
+00:05:00.422 --> 00:05:03.571
+So, which file goes to which laser?
+
+65
+00:05:03.671 --> 00:05:06.641
+The Flux Ador gets the DXF.
+
+66
+00:05:06.741 --> 00:05:12.333
+The Dremel LC40 gets
+the PDF, at 1:1 scale.
+
+67
+00:05:13.733 --> 00:05:17.070
+A common mistake is leaving the border,
+
+68
+00:05:17.090 --> 00:05:21.470
+the title block, or the
+center marks in the PDF.
+
+69
+00:05:21.570 --> 00:05:25.637
+The LC40 would cut them as extra lines.
+
+70
+00:05:25.737 --> 00:05:29.009
+Also make sure the view scale is 1:1.
+
+71
+00:05:30.409 --> 00:05:33.369
+Pause and try it, then check your work.
+
+72
+00:05:33.469 --> 00:05:40.661
+Your plate is 3 inches by 2
+inches, and 0.125 in thick.
+
+73
+00:05:40.761 --> 00:05:47.743
+It has two 0.17 in holes, 0.5 in apart.
+
+74
+00:05:47.843 --> 00:05:51.440
+You have a DXF for the Flux Ador,
+
+75
+00:05:51.460 --> 00:05:57.628
+and a PDF for the LC40 with
+only the Top view, at 1:1.
+
+76
+00:05:57.728 --> 00:06:03.042
+Compare your files with the example
+files that come with this video.
+
