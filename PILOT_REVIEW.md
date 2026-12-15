@@ -12,16 +12,22 @@
 - Existing Module 2 source transcript was about printed parts, and Module 3's was about gears. Module 2 retains original audio/video only under an explicit coach-review accordion; verify actual spoken and visual content, replace with correct synchronized VTT and descriptive transcript. Module 3 and 6 media/transcripts also need an audit.
 - Verify the current Override manual before manufacturing or inspection. Teacher operates all laser/CNC equipment.
 
-## Media production manifest (not yet produced)
+## Authentic teacher CAD captures (added)
+- Onshape teacher-owned demo uses V5 12T and 60T gears, a fixed C-channel, two revolute mates and a 5:1 reduction relation. Two gear axes are spaced three mounting-hole intervals apart (1.5 in). In this simplified demonstration, shafts and bearings are not modeled, and offsets are for visual clearance. This is not a production-ready assembly or a complete student deliverable.
+- Confirmed by Animate mate: driver-first selection needs a relation value of 0.2 for this pair, and Reverse direction is checked for these particular connector orientations. A 30° input visibly produced approximately 6° in the opposite direction. No physical test or exact metrology claimed.
+- Five authentic screenshots added to Module 2: example, top view, revolute settings, corrected gear relation, and animation. Cropped to omit account header; all have descriptive nearby captions and alt text. Full-size image links are available. No private teacher document URL published.
+- Remaining: capture insert workflow, actual fully fitted shafts/bearings, measurement/dimensioned drawing, and coach physical example. Silent captioned clips and narration still pending.
+
+## Media production manifest (remaining items and captured references)
 Capture actual teacher-made school Onshape screens. Keep personal details out of captures. Do not simulate the Onshape UI.
 
 | Asset basename | Actual shot | Caption and descriptive text |
 |---|---|---|
-| rc2-example | Completed real model, top and isometric views | Teacher example: two meshed gears, shaft alignment and mounting metal. |
+| rc2-example.jpg / rc2-top.jpg | Captured actual simplified real model | Teacher example: two gears, shaft axes and mounting metal; physical shafts and bearings still needed. |
 | rc2-step-1-insert | V5 library and inserted gears/shafts | 1. Insert the two chosen gears, shafts and mounting metal. |
 | rc2-step-2-position | Actual shaft centers aligned to mounting holes | 2. Position the shafts on valid hole centers. |
-| rc2-step-3-revolute | Select actual axis and mate preview | 3. Apply a revolute mate to each rotating assembly. Verify rotation. |
-| rc2-step-4-relation | Relation settings and rotation comparison | 4. Select both revolute mates. Verify direction and relative speed. |
+| rc2-revolute.jpg (captured) | Actual revolute dialog, mate connectors and offset | 3. Apply a revolute mate to each rotating assembly. Verify rotation. |
+| rc2-relation.jpg / rc2-motion.jpg (captured) | Corrected actual relation settings and motion test | 4. Select both revolute mates. Verify direction and relative speed. |
 | rc2-step-5-mesh | Top view, center measurement and tooth engagement | 5. Measure the shaft centers and check the mesh and clearance. |
 | rc2-step-6-drawing | Real Onshape assembly drawing with dimensions | 6. Label the shaft center distance and critical mounting dimensions. |
 | rc2-step-7-validation | Teacher actual physical gear setup (photo or real test clip) | 7. Compare your prediction with real hardware and record actual observations. |

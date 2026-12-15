@@ -26,3 +26,6 @@
 .pilot .pilot-rubric{font-size:.86rem}.pilot .dtable caption{text-align:left;font-weight:600;padding:6px;color:#46526a}
 @media(max-width:620px){.pilot-meta,.pilot-terms,.pilot-step-body,.pilot-map{grid-template-columns:1fr}.pilot-evidence{columns:1}.pilot-rubric{min-width:560px}.pilot-deliverable{padding:16px}.pilot section[id]{scroll-margin-top:120px}}
 @media(prefers-reduced-motion:reduce){.pilot *{scroll-behavior:auto!important}}
+
+/* Authentic screen examples: keep legible, with optional full-size links. */
+.pilot .pilot-cad-capture{max-width:620px;margin:16px auto}.pilot .pilot-cad-capture img{max-width:100%;width:auto;max-height:none;margin:auto}.pilot .pilot-cad-capture a:focus-visible{outline:3px solid #9b4b00;outline-offset:4px}.pilot .pilot-cad-capture figcaption a{display:inline-block;min-height:24px}
