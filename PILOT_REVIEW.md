@@ -1,0 +1,34 @@
+# Robot CAD Module 2 pilot — reviewer notes
+
+## Ready for review
+- Deliverable-first layout, 8 dated meetings, 7 build steps, rubric, individual sentence frames, calculator and quiz.
+- Nine original SVG engineering schematics. These are illustrations, not measured CAD or real Onshape screen captures.
+- Calendar Module 2 checkpoint updates and corrections to CNC-only Delrin/POM and polycarbonate policy.
+
+## [CHECK] Before production
+- Canvas assignment URL, official deadline, value and team milestones; 8 rubric points and Feb 5 are provisional.
+- Confirm the 47/81-minute Monday/Wednesday/Friday instructional schedule and January/February event conflicts.
+- Verify DUSD access to original lesson documents. Use dusd.onshape.com for student work.
+- Existing Module 2 source transcript was about printed parts, and Module 3's was about gears. Module 2 retains original audio/video only under an explicit coach-review accordion; verify actual spoken and visual content, replace with correct synchronized VTT and descriptive transcript. Module 3 and 6 media/transcripts also need an audit.
+- Verify the current Override manual before manufacturing or inspection. Teacher operates all laser/CNC equipment.
+
+## Media production manifest (not yet produced)
+Capture actual teacher-made school Onshape screens. Keep personal details out of captures. Do not simulate the Onshape UI.
+
+| Asset basename | Actual shot | Caption and descriptive text |
+|---|---|---|
+| rc2-example | Completed real model, top and isometric views | Teacher example: two meshed gears, shaft alignment and mounting metal. |
+| rc2-step-1-insert | V5 library and inserted gears/shafts | 1. Insert the two chosen gears, shafts and mounting metal. |
+| rc2-step-2-position | Actual shaft centers aligned to mounting holes | 2. Position the shafts on valid hole centers. |
+| rc2-step-3-revolute | Select actual axis and mate preview | 3. Apply a revolute mate to each rotating assembly. Verify rotation. |
+| rc2-step-4-relation | Relation settings and rotation comparison | 4. Select both revolute mates. Verify direction and relative speed. |
+| rc2-step-5-mesh | Top view, center measurement and tooth engagement | 5. Measure the shaft centers and check the mesh and clearance. |
+| rc2-step-6-drawing | Real Onshape assembly drawing with dimensions | 6. Label the shaft center distance and critical mounting dimensions. |
+| rc2-step-7-validation | Teacher actual physical gear setup (photo or real test clip) | 7. Compare your prediction with real hardware and record actual observations. |
+
+For every video: 30–120 seconds, MP4, poster JPG, timed WebVTT (for narrated media), and descriptive step-by-step transcript. Silent visuals require equivalent text. Do not invent observations or fill student notebook entries. The existing figure.rc-slot can surface a verified rc2-onshape-gears.mp4 when it exists.
+
+Narration source for deliverable: see the pilot's written overview. Build-step voiceover: A gear relation connects the movement of two rotating parts. Before adding it, check that both gears already have working revolute mates. Open the gear relation tool and select both mates. Use the chosen tooth counts to set the relationship. Watch the preview. When one external gear turns, the other should turn in the opposite direction, and the gear with more teeth should turn more slowly. Test the relationship by rotating one gear. If it does not match your prediction, check the selected mates, ratio and direction settings. Remember that a relation controls motion. You must still check that the gears physically fit.
+
+## Validation limits
+Static checks: nine main sections, eight meetings, seven build steps, four original quiz questions, internal section anchors and diagram references, and JS syntax. Browser preview was attempted but local server was inaccessible in the in-app browser; desktop/iPad and keyboard/screen-reader testing remain pending. No claim of formal WCAG conformance. No edits to Canvas or main branch.
