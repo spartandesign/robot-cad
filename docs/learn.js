@@ -40,7 +40,7 @@
       html += `<fieldset class="quiz__q" data-i="${i}"><legend><span class="quiz__n">${i + 1}</span> ${it.q}</legend>
         <div class="quiz__opts">${it.options.map((o, j) =>
           `<button type="button" class="quiz__opt" data-j="${j}"><span class="quiz__l">${"ABCD"[j]}</span><span>${o}</span></button>`).join("")}</div>
-        <p class="quiz__fb" aria-live="polite"></p></fieldset>`;
+        <p class="quiz__fb" aria-live="polite" tabindex="-1"></p></fieldset>`;
     });
     html += `<div class="quiz__foot"><span class="quiz__score" aria-live="polite"></span>
       <button type="button" class="sim__btn quiz__reset">Start over</button></div>`;
@@ -55,18 +55,26 @@
     };
     $$(".quiz__q", el).forEach(fs => {
       const i = +fs.dataset.i, it = items[i];
-      $$(".quiz__opt", fs).forEach(b => b.addEventListener("click", () => {
+      const choices = $$(".quiz__opt", fs);
+      choices.forEach(b => b.addEventListener("click", () => {
         if (fs.classList.contains("is-done")) return;
         const j = +b.dataset.j, ok = j === it.answer;
         if (first[i] === null) first[i] = ok;
         const fb = $(".quiz__fb", fs);
+        const hadFocus = document.activeElement === b;
         if (ok) {
           b.classList.add("is-right"); fs.classList.add("is-done");
-          $$(".quiz__opt", fs).forEach(x => x.disabled = true);
           fb.className = "quiz__fb is-right"; fb.innerHTML = `<strong>Yes!</strong> ${it.why}`;
+          if (hadFocus) fb.focus();
+          choices.forEach(x => x.disabled = true);
         } else {
-          b.classList.add("is-wrong"); b.disabled = true;
+          b.classList.add("is-wrong");
           fb.className = "quiz__fb is-wrong"; fb.innerHTML = `<strong>Not quite.</strong> ${it.hint || "Look again and try another answer."}`;
+          if (hadFocus) {
+            const next = choices.slice(j + 1).concat(choices.slice(0, j)).find(choice => !choice.disabled);
+            next?.focus();
+          }
+          b.disabled = true;
         }
         score();
       }));
