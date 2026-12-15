@@ -5,6 +5,10 @@
 - Nine original SVG engineering schematics. These are illustrations, not measured CAD or real Onshape screen captures.
 - Calendar Module 2 checkpoint updates and corrections to CNC-only Delrin/POM and polycarbonate policy.
 
+## Course-wide build standard
+- Default structure is 1 × 2 × 1 aluminum C-channel; other widths are permitted when required by the robot design.
+- Updated the introductory pages, V5 quick facts, Modules 1, 2, 4 and 7. The older Module 1 frame screencast still demonstrates the 1 × 5 × 1 channel; its caption tells students to select 1 × 2 × 1 instead. Preserve the original transcript for accessibility; replace the screencast in the media production pass.
+
 ## [CHECK] Before production
 - Canvas assignment URL, official deadline, value and team milestones; 8 rubric points and Feb 5 are provisional.
 - Confirm the 47/81-minute Monday/Wednesday/Friday instructional schedule and January/February event conflicts.
@@ -13,7 +17,7 @@
 - Verify the current Override manual before manufacturing or inspection. Teacher operates all laser/CNC equipment.
 
 ## Authentic teacher CAD captures (added)
-- Onshape teacher-owned demo uses V5 12T and 60T gears, a fixed C-channel, two revolute mates and a 5:1 reduction relation. Two gear axes are spaced three mounting-hole intervals apart (1.5 in). In this simplified demonstration, shafts and bearings are not modeled, and offsets are for visual clearance. This is not a production-ready assembly or a complete student deliverable.
+- Onshape teacher-owned demo uses V5 12T and 60T gears, a fixed 1 × 2 × 1 × 10 aluminum C-channel (5 in long, 276-2289), two revolute mates and a 5:1 reduction relation. Two gear axes are spaced three mounting-hole intervals apart in the same lengthwise row (1.5 in). The previous 1 × 5 × 1 rail was replaced, both revolute mates reassigned, and motion retested. In this simplified demonstration, shafts and bearings are not modeled, and offsets are for visual clearance. This is not a production-ready assembly or a complete student deliverable.
 - Confirmed by Animate mate: driver-first selection needs a relation value of 0.2 for this pair, and Reverse direction is checked for these particular connector orientations. A 30° input visibly produced approximately 6° in the opposite direction. No physical test or exact metrology claimed.
 - Five authentic screenshots added to Module 2: example, top view, revolute settings, corrected gear relation, and animation. Cropped to omit account header; all have descriptive nearby captions and alt text. Full-size image links are available. No private teacher document URL published.
 - Remaining: capture insert workflow, actual fully fitted shafts/bearings, measurement/dimensioned drawing, and coach physical example. Silent captioned clips and narration still pending.
