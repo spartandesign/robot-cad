@@ -17,23 +17,24 @@
 - Verify the current Override manual before manufacturing or inspection. Teacher operates all laser/CNC equipment.
 
 ## Authentic teacher CAD captures (added)
-- Onshape teacher-owned demo uses V5 12T and 60T gears, a fixed 1 × 2 × 1 × 10 aluminum C-channel (5 in long, 276-2289), two revolute mates and a 5:1 reduction relation. Two gear axes are spaced three mounting-hole intervals apart in the same lengthwise row (1.5 in). The previous 1 × 5 × 1 rail was replaced, both revolute mates reassigned, and motion retested. In this simplified demonstration, shafts and bearings are not modeled, and offsets are for visual clearance. This is not a production-ready assembly or a complete student deliverable.
+- Onshape teacher-owned demo uses V5 12T and 60T gears, a fixed 1 × 2 × 1 × 10 aluminum C-channel (5 in long, 276-2289), two revolute mates and a 5:1 reduction relation. Two gear axes are spaced three mounting-hole intervals apart in the staggered center row (1.5 in). The previous 1 × 5 × 1 rail was replaced, both revolute mates reassigned, and motion retested. Two actual 2-inch standard square shafts (276-1149) are fastened to the gears; two flat bearings (276-1209) are fastened to the stationary channel. No mounting screws, shaft collars or spacers are modeled, and exact clearance has not been verified. This is not a production-ready assembly or a complete student deliverable.
 - Confirmed by Animate mate: driver-first selection needs a relation value of 0.2 for this pair, and Reverse direction is checked for these particular connector orientations. A 30° input visibly produced approximately 6° in the opposite direction. No physical test or exact metrology claimed.
-- Five authentic screenshots added to Module 2: example, top view, revolute settings, corrected gear relation, and animation. Cropped to omit account header; all have descriptive nearby captions and alt text. Full-size image links are available. No private teacher document URL published.
-- Remaining: capture insert workflow, actual fully fitted shafts/bearings, measurement/dimensioned drawing, and coach physical example. Silent captioned clips and narration still pending.
+- Seven authentic screenshots added to Module 2: updated example, top view, revolute settings, corrected gear relation, animation, shaft/bearing side view, and four-view assembly drawing start. Cropped to omit account header; all have descriptive nearby captions and alt text. Full-size image links are available. No private teacher document URL published.
+- An ANSI A four-view drawing has been created, but it is not yet dimensioned. Remaining: capture insert workflow, exact clearance check and dimensioned drawing, mounting/retention hardware and coach physical example. Silent captioned clips and narration still pending.
 
 ## Media production manifest (remaining items and captured references)
 Capture actual teacher-made school Onshape screens. Keep personal details out of captures. Do not simulate the Onshape UI.
 
 | Asset basename | Actual shot | Caption and descriptive text |
 |---|---|---|
-| rc2-example.jpg / rc2-top.jpg | Captured actual simplified real model | Teacher example: two gears, shaft axes and mounting metal; physical shafts and bearings still needed. |
+| rc2-example.jpg / rc2-top.jpg | Captured actual center-mounted model | Teacher example: two gears, square shafts, flat bearings and mounting metal. Retention hardware still needed. |
 | rc2-step-1-insert | V5 library and inserted gears/shafts | 1. Insert the two chosen gears, shafts and mounting metal. |
 | rc2-step-2-position | Actual shaft centers aligned to mounting holes | 2. Position the shafts on valid hole centers. |
 | rc2-revolute.jpg (captured) | Actual revolute dialog, mate connectors and offset | 3. Apply a revolute mate to each rotating assembly. Verify rotation. |
 | rc2-relation.jpg / rc2-motion.jpg (captured) | Corrected actual relation settings and motion test | 4. Select both revolute mates. Verify direction and relative speed. |
+| rc2-hardware-side.jpg (captured) | Real side view of shafts passing through fixed bearings | Check each shaft passes through its bearing and is retained appropriately. |
 | rc2-step-5-mesh | Top view, center measurement and tooth engagement | 5. Measure the shaft centers and check the mesh and clearance. |
-| rc2-step-6-drawing | Real Onshape assembly drawing with dimensions | 6. Label the shaft center distance and critical mounting dimensions. |
+| rc2-step-6-drawing | Real Onshape assembly drawing with dimensions; undimensioned drawing start captured as rc2-drawing.jpg | 6. Label the shaft center distance and critical mounting dimensions. |
 | rc2-step-7-validation | Teacher actual physical gear setup (photo or real test clip) | 7. Compare your prediction with real hardware and record actual observations. |
 
 For every video: 30–120 seconds, MP4, poster JPG, timed WebVTT (for narrated media), and descriptive step-by-step transcript. Silent visuals require equivalent text. Do not invent observations or fill student notebook entries. The existing figure.rc-slot can surface a verified rc2-onshape-gears.mp4 when it exists.
