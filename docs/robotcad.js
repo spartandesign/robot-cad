@@ -95,9 +95,9 @@
         <label>Driving (on motor) <select class="gr-a">${opt(36)}</select></label><label>Driven <select class="gr-b">${opt(60)}</select></label></div>
       <div class="rc-row"><label><input type="checkbox" class="gr-c"> Add a second stage</label><label>Driving 2 <select class="gr-a2" disabled>${opt(12)}</select></label><label>Driven 2 <select class="gr-b2" disabled>${opt(36)}</select></label>
         <label>Wheel <select class="gr-w"><option value="2.75">2.75 in</option><option value="3.25" selected>3.25 in</option><option value="4">4 in</option></select></label></div>
-      <div class="rc-out"><div><b>Gear ratio</b><span class="gr-r"></span></div><div><b>Output speed</b><span class="gr-rpm"></span></div><div><b>Torque</b><span class="gr-t"></span></div><div><b>Wheel speed</b><span class="gr-v"></span></div></div>
-      <p class="sim__say gr-say" aria-live="polite"></p>`;
-    const svg = $("svg", el); let ang = 0, last = performance.now(), live = true;
+      <div class="rc-out"><div><b>Gear ratio</b><span class="gr-r"></span></div><div><b>Output speed</b><span class="gr-rpm"></span></div><div><b>Ideal torque multiplier</b><span class="gr-t"></span></div><div><b>Wheel speed</b><span class="gr-v"></span></div></div>
+      <div class="rc-row"><button type="button" class="sim__btn gr-motion" aria-pressed="false">Play gear animation</button></div><p class="sim__say gr-say" aria-live="polite"></p>`;
+    const svg = $("svg", el); let ang = 0, last = performance.now(), live = true, playing = false;
     const io = new IntersectionObserver(e => { live = e[0].isIntersecting; }); io.observe(el);
     function gearPath(cx, cy, T, a) {
       const r = T * 1.7 + 14, ro = r + 6; let d = "";
@@ -117,7 +117,7 @@
       const R = v.ratio >= 1 ? `${f2(v.ratio)} : 1` : `1 : ${f2(1 / v.ratio)}`;
       $(".gr-r", el).textContent = R; $(".gr-rpm", el).textContent = `${Math.round(v.rpm)} RPM`; $(".gr-t", el).textContent = `${f2(v.ratio)} ×`;
       $(".gr-v", el).textContent = `${f2(v.ips / 12)} ft/s`;
-      $(".gr-say", el).innerHTML = v.ratio > 1 ? `<strong>Torque gearing:</strong> the output turns ${f2(v.ratio)}× slower with ${f2(v.ratio)}× the torque. Good for arms and lifts.`
+      $(".gr-say", el).innerHTML = v.ratio > 1 ? `<strong>Torque gearing:</strong> the output turns ${f2(v.ratio)}× slower with ${f2(v.ratio)}× the ideal torque. Useful when turning force is needed.`
         : v.ratio < 1 ? `<strong>Speed gearing:</strong> the output turns ${f2(1 / v.ratio)}× faster with less torque. Watch out: too fast can be hard to control.`
         : `<strong>1 : 1.</strong> Same speed and torque. The gears only move the motion to a new place.`;
       $(".gr-say", el).innerHTML += ` <span style="color:${C.gray}">(Ideal numbers: real robots lose some to friction.)</span>`;
@@ -125,7 +125,7 @@
     function frame(now) {
       const dt = Math.min(.05, (now - last) / 1000); last = now; const v = vals();
       if (live) {
-        ang += dt * (v.m / 60) * 2 * Math.PI * .15;
+        if (playing && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) ang += dt * (v.m / 60) * 2 * Math.PI * .15;
         const ra = v.a * 1.7 + 20, rb = v.b * 1.7 + 20, cy = 0, xa = 0, xb = ra + rb - 3;
         const sc = Math.min(1, 600 / (2 * ra + 2 * rb + 30), 175 / (2 * Math.max(ra, rb) + 40));
         const ox = 320 - (xa - ra + xb + rb) / 2 * sc, oy = 100;
@@ -137,7 +137,7 @@
       }
       requestAnimationFrame(frame);
     }
-    $$("select,input", el).forEach(x => x.addEventListener("input", text)); text(); requestAnimationFrame(frame);
+    const motion = $(".gr-motion", el); motion.addEventListener("click", () => { playing = !playing; motion.textContent = playing ? "Pause gear animation" : "Play gear animation"; motion.setAttribute("aria-pressed", String(playing)); }); if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { motion.disabled = true; motion.textContent = "Animation off (reduced motion)"; } $("select,input", el).forEach(x => x.addEventListener("input", text)); text(); requestAnimationFrame(frame);
   });
 
   // ---------- 4. Four-bar linkage ----------
