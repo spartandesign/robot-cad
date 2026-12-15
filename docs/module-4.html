@@ -2,56 +2,202 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Module 4 · Mechanisms in Motion — Robot CAD</title><link rel="stylesheet" href="styles.css"></head>
 <body data-chapter="4">
+<a class="skip-link" href="#module-main">Skip to module content</a>
 <header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
 <span class="topbar__school">Spartan Design Robotics · Team 2822</span><button class="menu-btn" id="menuBtn" aria-label="Toggle contents">Contents</button></div></header>
 <div class="book"><nav class="toc" id="toc" aria-label="Table of contents"></nav>
-<main class="main">
+<main class="main" id="module-main" tabindex="-1">
 <div class="chead"><div class="chead__in"><div class="chead__num">04</div><div><p class="chead__eyebrow">Module 4 of 7</p><h1 class="chead__title">Mechanisms in Motion</h1></div></div></div>
-<div class="lede"><p>A robot scores with its mechanisms: lifts, claws, and intakes. This module models a mechanism that moves in Onshape, so you can check its reach and catch collisions before you build.</p></div>
+<div class="lede"><p>Model a moving VEX V5 lift in Onshape. Find where it reaches, where it mounts, and where parts might collide before you build it.</p></div>
 <article class="prose wrap">
-<div class="listen" data-src="media/rc4-mechanisms-listen.mp3" data-min="2"></div>
-<div class="card card--learn"><p class="card__title"><span class="ic">🎓</span> Homework · Weeks 9–11</p><p>Do these lessons at home, before that week’s build sessions. Class time is for applying them to our V5 robots. Full schedule: <a href="calendar.html">Semester calendar</a>.</p><ul><li><strong>Week 9:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 2: Versions and Branching</li><li><strong>Week 10:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 3: Communicating <em>(optional)</em></li><li><strong>Week 11:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 4: Working with Large Assemblies <em>(optional)</em></li></ul><p><strong>When a lesson asks you to copy its Onshape document, use this one:</strong></p><ul><li>Collaboration: <a class="ext" href="https://cad.onshape.com/documents/178723c75cd3058166ce233a/w/1c809be0f61f8333cb372ec1/e/74b848b68084f08cd8cdf1d8" target="_blank" rel="noopener">lesson document</a></li></ul><p class="cad-note">Sign in to the Onshape Learning Center with your school account so your progress saves.</p></div><div class="card card--tip"><p class="card__title"><span class="ic">💬</span> Build-session opener (5 minutes)</p><p>Start the week’s first build session by talking through these, from Onshape’s unit guides. If you can’t answer them, finish the homework first.</p><ul><li><strong>Versions and Branching</strong><ul><li>What will our versioning plan be?</li><li>When will we use branches, and who decides when to merge?</li></ul></li><li><strong>Communicating</strong><ul><li>What happens when a comment is assigned to someone?</li><li>How fast should we answer comments?</li><li>What resources should we keep in our documents?</li></ul></li><li><strong>Working with Large Assemblies</strong><ul><li>Single-document or multi-document robot: which fits our squad, and why?</li><li>Who keeps track of documents and references?</li></ul></li></ul></div><p><strong>Key terms:</strong> <abbr title="Lets others view, edit, or copy a document.">Share</abbr> · <abbr title="A snapshot or save point you create.">Version</abbr> · <abbr title="A separate workspace for trying a different design.">Branch</abbr> · <abbr title="An active, editable modeling space in a document.">Workspace</abbr>. See the <a href="glossary.html">Onshape glossary</a>.</p><details class="transcript"><summary>Stuck? Extra Onshape Learning Center courses</summary><ul><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-branching-and-merging" target="_blank" rel="noopener">Branching and Merging</a></li><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-document-history-and-versions" target="_blank" rel="noopener">Document History and Versions</a></li><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-document-management" target="_blank" rel="noopener">Document Management</a></li></ul></details>
+<h2>What to deliver</h2>
+<p>Use your <a href="https://dusd.onshape.com/">DUSD Onshape account</a>. Canvas is the source for points, deadlines, and submission instructions.</p>
+<ul>
+  <li>A named Onshape version of your four-bar lift mounted to your Module 1 frame, with four revolute pivots and angle limits on the driving mate.</li>
+  <li>Engineering notebook evidence showing the lift’s reach, clearance checks, mounting points, and what changed.</li>
+</ul>
 
-<div class="card card--tip"><p class="card__title"><span class="ic">📺</span> Short how-to videos</p><p><strong>From Onshape</strong>, a minute or two each. Some are a few years old, so a button may look a little different now.</p><ul><li><a class="ext" href="https://www.youtube.com/watch?v=U-Kp7z_xPUs" target="_blank" rel="noopener">Designing linkages in context</a></li><li><a class="ext" href="https://www.youtube.com/watch?v=eYloq-FRvxQ" target="_blank" rel="noopener">Limit positions in an assembly</a> · 0:22</li><li><a class="ext" href="https://www.youtube.com/watch?v=B1xAQS1bBUg" target="_blank" rel="noopener">Mirror an assembly</a> · 0:32</li></ul><p><strong>From the VEX and teacher community</strong> (not Onshape). Helpful, but if a video and this book disagree, follow the book and ask your teacher.</p><ul><li><a class="ext" href="https://www.youtube.com/watch?v=eOIzoNTV52k" target="_blank" rel="noopener">How to CAD competitive VEX claws (pistons, ratchets, and more). Long: watch the part you need.</a> · Afshin Engineers · 32:59</li></ul></div>
+<h2>Engineering notebook evidence</h2>
+<ul>
+  <li>Readable, dated CAD screenshots at low, middle, and high positions. Label the pivot and tower mounting points and show where parts come close.</li>
+  <li>Your actual Onshape version name and its share link. Check that your coach can open the version.</li>
+  <li>Pivot-to-pivot link lengths, any named variables, and the minimum and maximum mate angles with your reasons for choosing them. Report maximum modeled reach in inches from a labeled reference, such as the floor plane to the claw tip.</li>
+  <li>Materials and hardware where applicable. Record the motor, cartridge or gear ratio, and mounting location if used. Label planned or unmodeled parts, such as a motor, battery, or claw.</li>
+  <li>The parts and positions you checked for interference, what changed from the last version and why, and any checks still open. Cite the applicable rule from the <a href="https://manuals.vex.com/v5/">current V5RC game manual</a>. For size and expansion, start with R3, SG2, and SG3.</li>
+</ul>
 
+<h2 id="dusd-lift">Open the DUSD Onshape example</h2>
+<p><a href="https://dusd.onshape.com/documents/17612bf32c0d9126452de248/v/ca9e01c9204f77de9e9affbd/e/14203f121e2128038c6e992b">V4 - Tower and standoff mount</a></p>
+<p>In <strong>Four-Bar Lift - Kinematic Demo</strong>, find the four aluminum links, four <strong>Pivot Hardware - VEX #8-32</strong> stacks, and <strong>Revolute 1–4</strong>. Compare it with <a href="https://dusd.onshape.com/documents/17612bf32c0d9126452de248/v/9bf72e4fdfc7c505dbe98300/e/14203f121e2128038c6e992b">V3 - Four fitted pivot stacks</a>. V4 added the 21-hole tower, two ½ in standoffs, and four ¼ in screws. Find those mounting points before you plan your own.</p>
+<p>Open <strong>Revolute 1 → Animate</strong> to see the demo’s 40° to 140° animation range. Use the example to trace how the links move, then choose limits for your own frame. The demo leaves the motor drive unmodeled. Your team needs to check its own clearance and test the physical mechanism with your coach.</p>
 
-      <section class="mission" aria-label="Mission card">
-        <div class="mission__head"><span class="apb apb--activity">🧩 PLTW Activity</span><span class="mission__when">Module 4 · set by your coach</span></div>
-        <p class="mission__apb">A <strong>PLTW Activity</strong> teaches a skill step by step. Follow the steps closely; the goal is to learn the tool.</p>
-        <div class="mission__grid">
-          <div class="mission__box mission__box--goal"><h3>🎯 Your goal</h3><ul><li>I can use revolute and slider mates, with limits, to model motion.</li><li>I can explain why a parallel four-bar keeps its end level.</li><li>I can check a mechanism for interference through its whole range.</li></ul></div>
-          <div class="mission__box"><h3>🧰 You’ll need</h3><ul><li>Onshape, the V5 library, and your Module 1 frame</li><li>The four-bar tool on this page</li><li>Your notebook</li></ul></div>
-          <div class="mission__box"><h3>⏳ Time and limits</h3><ul><li><strong>3 weeks of class build time (Weeks 9–11), plus the Onshape homework below.</strong></li><li>The mechanism must stay inside your robot’s size limit at every position. Check the current game manual.</li><li>Check for collisions at the bottom, middle, and top of the motion.</li></ul></div>
-        </div>
-      </section>
-      <h2>Step-by-step plan</h2>
-      <p class="plan__intro">Follow the steps in order. The minutes are a guide. Check off each checkpoint before you move on.</p>
-      <div class="plan">
-        <div class="session"><p class="session__head">Build session 1</p><ol class="steps"><li><span class="steps__min">10 min</span><span>Watch the video.</span></li><li><span class="steps__min">15 min</span><span>Play with the four-bar tool. Make it parallel, then break it.</span></li><li><span class="steps__min">20 min</span><span>Sketch your lift on paper: tower height, arm length, top and bottom positions.</span></li><li><span class="steps__min">15 min</span><span>Insert the tower and arms from the library onto your frame.</span></li></ol><p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> Lift parts on the frame, matching your sketch.</p></div>
-        <div class="session"><p class="session__head">Build session 2</p><ol class="steps"><li><span class="steps__min">20 min</span><span>Add revolute mates at all four pivots. Set limits for the top and bottom.</span></li><li><span class="steps__min">10 min</span><span>Animate the lift.</span></li><li><span class="steps__min">15 min</span><span>Check for interference at the bottom, middle, and top. Measure the reach.</span></li><li><span class="steps__min">15 min</span><span>Screenshots of both positions. Take the self-check.</span></li></ol><p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> A lift that moves, stays level, and doesn’t collide.</p></div>
-      </div>
-      <h2>Laptop or iPad?</h2>
-      <div class="tablewrap"><table class="dtable devtable"><thead><tr><th>Task</th><th>💻 Laptop</th><th>📱 iPad</th></tr></thead><tbody><tr><th scope="row">Mate limits</th><td>Edit the mate → turn on Limits → type the min and max.</td><td>Same dialog in the app. Use the number pad for angles.</td></tr><tr><th scope="row">Animate</th><td>Right-click the mate → Animate.</td><td>Two-finger tap the mate → Animate.</td></tr><tr><th scope="row">Interference check</th><td>Move the mechanism, then look for overlaps from several views.</td><td>Drag the mechanism with one finger. Use the View Cube to check each view.</td></tr></tbody></table></div>
-      <p class="plan__more">More device help: <a href="devices.html">Laptop or iPad? The full guide</a>.</p>
+<h2 id="module4-project">Project requirements</h2>
+<section class="mission" aria-labelledby="module4-project">
+  <div class="mission__head"><span class="apb apb--activity">🧩 PLTW Activity</span><span class="mission__when">Module 4 · set by your coach</span></div>
+  <div class="mission__grid">
+    <div class="mission__box mission__box--goal"><h3>🎯 Your goal</h3><ul><li>Use revolute mates and limits to model motion.</li><li>Explain how parallel links keep the outer link at the same angle.</li><li>Check reach and clearance at several positions.</li></ul></div>
+    <div class="mission__box"><h3>🧰 You’ll need</h3><ul><li>Your DUSD Onshape account and Module 1 frame</li><li>The official VEX V5 parts library and your notebook</li></ul></div>
+    <div class="mission__box"><h3>⏳ Time and limits</h3><ul><li>Plan for Weeks 9–11 and complete the <a href="#module4-homework">Onshape homework</a>.</li><li>Check starting size under R3 and in-match expansion under SG2 and SG3 of the current game manual.</li><li>Keep hands clear of pinch points. Turn off robot power before adjusting the lift.</li></ul></div>
+  </div>
+</section>
 
-<h2>Watch first</h2><figure class="video"><video controls preload="metadata" playsinline poster="media/rc4-mechanisms-poster.jpg" aria-label="Narrated walkthrough of Mechanisms in Motion, with captions on screen"><source src="media/rc4-mechanisms.mp4" type="video/mp4">Your browser can't play this video. <a href="media/rc4-mechanisms.mp4">Download it here</a>.</video><figcaption>Narrated walkthrough (about 1 minute). Captions are built into the video.</figcaption></figure><details class="transcript"><summary>Read the transcript</summary><p>Robots score with mechanisms: lifts, claws, and intakes. In Onshape, you can make them move before you build them. A revolute mate spins around one axis. Use it for pivots and wheels. A slider mate moves along a line. And limits stop the motion where the real robot stops. Many VEX lifts are parallel four-bars. When the opposite links are the same length, the top link stays level the whole way up, so a claw on it stays level too. A lift can look fine at the bottom. But halfway up, it might crash into the frame. Check the bottom, the middle, and the top. In CAD, fixing it is free. Keep heavy parts like motors and the battery low, so the robot doesn't tip. Then save screenshots and the reach for your notebook.</p></details>
+<h2>Step-by-step plan</h2>
+<div class="plan">
+  <div class="session">
+    <p class="session__head">Build session 1</p>
+    <ol class="steps">
+      <li><span class="steps__min">10 min</span><span>Watch the <a href="#mechanisms-overview">mechanisms overview</a> and open the <a href="#dusd-lift">DUSD lift example</a>.</span></li>
+      <li><span class="steps__min">15 min</span><span>Try the <a href="#four-bar-tool">four-bar tool</a>. Match opposite link lengths, then change one and compare the motion.</span></li>
+      <li><span class="steps__min">20 min</span><span>Sketch the tower mount, pivot spacing, arm lengths, and low and high positions.</span></li>
+      <li><span class="steps__min">15 min</span><span>Place the tower and links on your frame. Check the hole centers against your sketch.</span></li>
+    </ol>
+    <p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> The tower and all moving links are on the frame.</p>
+  </div>
+  <div class="session">
+    <p class="session__head">Build session 2</p>
+    <ol class="steps">
+      <li><span class="steps__min">20 min</span><span>Mate all four pivots and set limits on the driving mate.</span></li>
+      <li><span class="steps__min">10 min</span><span>Move the lift through its full modeled range and look for close passes.</span></li>
+      <li><span class="steps__min">15 min</span><span>Check interference at low, middle, high, and any close passes. Measure reach in inches from a labeled reference.</span></li>
+      <li><span class="steps__min">15 min</span><span>Save a named version, copy its share link, and capture notebook evidence. Check Canvas for submission instructions.</span></li>
+    </ol>
+    <p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> A moving assembly with a version link, reach measurement, and recorded clearance checks.</p>
+  </div>
+</div>
+
+<h2 id="mechanisms-overview">Watch the mechanisms overview</h2>
+<figure class="video">
+  <video controls preload="metadata" playsinline poster="media/rc4-mechanisms-poster.jpg" aria-label="Mechanisms in Motion overview with on-screen captions">
+    <source src="media/rc4-mechanisms.mp4" type="video/mp4">
+    Your browser can’t play this video. <a href="media/rc4-mechanisms.mp4">Download the mechanisms overview</a>.
+  </video>
+  <figcaption>Mechanisms in Motion overview, about 54 seconds. Captions are built into the video.</figcaption>
+</figure>
+<details class="transcript"><summary>Read the mechanisms overview transcript</summary><p>Robots score with mechanisms: lifts, claws, and intakes. In Onshape, you can make them move before you build them. A revolute mate spins around one axis. Use it for pivots and wheels. A slider mate moves along a line. And limits stop the motion where the real robot stops. Many VEX lifts are parallel four-bars. When the opposite links are the same length, the top link stays level the whole way up, so a claw on it stays level too. A lift can look fine at the bottom. But halfway up, it might crash into the frame. Check the bottom, the middle, and the top. In CAD, fixing it is free. Keep heavy parts like motors and the battery low, so the robot doesn't tip. Then save screenshots and the reach for your notebook.</p></details>
 
 <h2>Mates that move</h2>
-<ul><li><strong>Revolute:</strong> spins around one axis. Use it for arm pivots, wheels, and claw fingers.</li>
-<li><strong>Slider:</strong> moves along one line. Use it for linear lifts and telescoping parts.</li>
-<li><strong>Limits:</strong> set the top and bottom of the motion, so the CAD can’t do what the real robot can’t.</li></ul>
-<h2>The parallel four-bar lift</h2>
-<p>A four-bar is four links joined at four pivots: the tower, two arms, and the top link. When the two arms are the same length and the top link matches the tower, it’s a <strong>parallel four-bar</strong>. The top link stays at the same angle the whole way up, so a claw or intake on it stays level. That’s why so many VEX lifts use it.</p>
-<h2>Try it: the four-bar</h2>
-<p>Press <em>Play</em>. Then change the link lengths and watch the top link tilt.</p>
+<ul>
+  <li><strong>Revolute</strong> rotates around one axis. Use it for pivots, wheels, and claw fingers.</li>
+  <li><strong>Slider</strong> moves along one line. Use it for linear lifts and telescoping parts.</li>
+  <li><strong>Limits</strong> bound the modeled motion. Choose them to fit your design.</li>
+</ul>
+
+<h2 id="four-bar-tool">Try the four-bar tool</h2>
+<p>A four-bar has a fixed tower, two arms, and an outer link. When the arms match each other and the outer link matches the tower, the outer link stays parallel to the tower. A claw mounted on it keeps its starting angle.</p>
+<p>Set the lengths with the sliders or use <strong>Parallel four-bar</strong>. Move the input angle by hand, or use Play and Pause. Lengths in the tool use model units.</p>
 <div class="sim fourbarsim"></div>
-<h2>Interference: the silent robot-killer</h2>
-<p>A lift that looks fine at the bottom can crash into the frame halfway up. In CAD you can check every position for free. Move the mechanism to the bottom, middle, and top, and look for parts in the same space.</p>
-<div class="card card--note"><p><strong>Keep it low.</strong> Heavy parts high up make a robot tip. When you can, mount motors and batteries low.</p></div>
-<h2>Model a lift</h2><figure class="video rc-slot" data-src="media/rc4-onshape-lift.mp4" data-label="Follow-along screencast: a four-bar lift in Onshape" hidden><figcaption>Follow-along screencast: a four-bar lift in Onshape. Captions are on screen.</figcaption></figure><div class="tut"><div class="tut__step"><p class="tut__goal">Goal: the lift’s skeleton</p><h3>Place the tower and arms</h3><p>On your Module 1 frame, insert a tower and two equal arms from the library. Match your sketch.</p><p class="tut__check"><strong>✅ Check it:</strong> both arms are the same length, in holes.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="L_1ndQyKPBU" data-title="VEX Tech Tip: inserting V5 parts"></div><figcaption>VEX Tech Tip: inserting V5 parts · Onshape · 1:21 · <a class="ext" href="https://www.youtube.com/watch?v=L_1ndQyKPBU" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details></div><div class="tut__step"><p class="tut__goal">Goal: it moves</p><h3>Mate the pivots</h3><p>Add revolute mates at all four pivots.</p><p class="tut__check"><strong>✅ Check it:</strong> drag an arm. The whole four-bar moves together.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="D5FXHJ5jCc0" data-start="73" data-title="Every Onshape Mate Explained: Revolute"></div><figcaption>Every Onshape Mate Explained: Revolute · Aviv Makes Robots · starts at 1:13 · <a class="ext" href="https://www.youtube.com/watch?v=D5FXHJ5jCc0&t=73s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="VvsQF6-1Tuk" data-title="Mating in Onshape"></div><figcaption>Mating in Onshape · Onshape · 2:13 · <a class="ext" href="https://www.youtube.com/watch?v=VvsQF6-1Tuk" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details></div><div class="tut__step"><p class="tut__goal">Goal: it stops where the robot stops</p><h3>Add limits</h3><p>Edit the bottom pivot’s mate. Turn on limits and set the lowest and highest angles.</p><p class="tut__check"><strong>✅ Check it:</strong> you can’t drag past the top or bottom.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="ObG1nutLIig" data-title="Using the Revolute Mate (offsets and limits)"></div><figcaption>Using the Revolute Mate (offsets and limits) · FTC 4717 · 6:53 · <a class="ext" href="https://www.youtube.com/watch?v=ObG1nutLIig" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="VHLlT32BVWI" data-title="Mate limits, quick look"></div><figcaption>Mate limits, quick look · Onshape · 0:12 · <a class="ext" href="https://www.youtube.com/watch?v=VHLlT32BVWI" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">This 12-second clip is from 2016, so the dialog looks older. Limits are in the mate’s dialog: turn on Limits, then set the min and max angle.</p></div></details></div><div class="tut__step"><p class="tut__goal">Goal: no crashes</p><h3>Animate and check</h3><p>Animate the lift. Pause at the bottom, middle, and top. Look for overlaps, and measure the highest reach.</p><p class="tut__check"><strong>✅ Check it:</strong> no overlaps anywhere, and the reach is in your notebook.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="D5FXHJ5jCc0" data-start="468" data-title="Every Onshape Mate Explained: Animate"></div><figcaption>Every Onshape Mate Explained: Animate · Aviv Makes Robots · starts at 7:48 · <a class="ext" href="https://www.youtube.com/watch?v=D5FXHJ5jCc0&t=468s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="WvyDh6h_KHs" data-start="595" data-title="CAD and animate a cascade + DR4B: DR4B lift, advanced"></div><figcaption>CAD and animate a cascade + DR4B: DR4B lift, advanced · Afshin Engineers · starts at 9:55 · <a class="ext" href="https://www.youtube.com/watch?v=WvyDh6h_KHs&t=595s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">The videos before this note come from VEX and robotics creators, not Onshape. A full Robot CAD screencast for this module is coming.</p><figure class="seeit__clip"><div class="yt" data-yt="MxTHK3pmBqQ" data-title="Animating mates in an assembly"></div><figcaption>Animating mates in an assembly · Onshape · 0:29 · <a class="ext" href="https://www.youtube.com/watch?v=MxTHK3pmBqQ" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="U-Kp7z_xPUs" data-title="Designing linkages in context"></div><figcaption>Designing linkages in context · Onshape · 5:10 · <a class="ext" href="https://www.youtube.com/watch?v=U-Kp7z_xPUs" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">Linkages in context is longer (5 min). Watch it if your lift needs custom arms.</p></div></details></div></div><div class="card card--note"><p class="card__title"><span class="ic">📓</span> For your engineering notebook</p><ul><li>Screenshots at the bottom and top, with the reach in inches.</li><li>Your limit angles, and why you chose them.</li><li>Any interference you found, and how you fixed it.</li></ul></div>
+
+<h2>Model and check your lift</h2>
+<figure class="video rc-slot" data-src="media/rc4-onshape-lift.mp4" data-label="Follow-along screencast: a four-bar lift in Onshape" hidden><figcaption>Follow-along screencast: a four-bar lift in Onshape. Captions are on screen.</figcaption></figure>
+<div class="tut">
+  <div class="tut__step">
+    <h3>Place the tower and links</h3>
+    <p>Fasten the tower to your Module 1 frame. Place both arms and the outer link, matching pivot centers to your sketch. Start with the <a href="https://www.onshape.com/en/blog/vex-iq-vex-v5-parts-libraries">official VEX V5 parts library</a> for official VEX parts. Use Robosource only for genuinely non-VEX hardware.</p>
+    <p class="tut__check"><strong>Check it.</strong> The two arms have equal pivot-to-pivot lengths, and the spacing on the outer link matches the tower.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch clips on inserting parts</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="L_1ndQyKPBU" data-title="VEX Tech Tip: inserting V5 parts"></div><figcaption>VEX Tech Tip: inserting V5 parts · Onshape · 1:21 · <a class="ext" href="https://www.youtube.com/watch?v=L_1ndQyKPBU" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details>
+  </div>
+  <div class="tut__step">
+    <h3>Mate the pivots</h3>
+    <p>Add a revolute mate at each of the four pivots. Center each mate on the pivot axis.</p>
+    <p class="tut__check"><strong>Check it.</strong> Drag the driving arm. The links move together while the tower stays fixed to the frame.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch clips on mating pivots</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="D5FXHJ5jCc0" data-start="73" data-title="Every Onshape Mate Explained: Revolute"></div><figcaption>Every Onshape Mate Explained: Revolute · Aviv Makes Robots · starts at 1:13 · <a class="ext" href="https://www.youtube.com/watch?v=D5FXHJ5jCc0&t=73s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="VvsQF6-1Tuk" data-title="Mating in Onshape"></div><figcaption>Mating in Onshape · Onshape · 2:13 · <a class="ext" href="https://www.youtube.com/watch?v=VvsQF6-1Tuk" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details>
+  </div>
+  <div class="tut__step">
+    <h3>Set the angle limits</h3>
+    <p>Edit the driving mate and turn on Limits. Set the minimum and maximum angles for your planned motion. Drag the lift to both ends to check which position each angle gives you.</p>
+    <p class="tut__check"><strong>Check it.</strong> The driving mate stops at the angles you recorded.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch clips on setting mate limits</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="ObG1nutLIig" data-title="Using the Revolute Mate (offsets and limits)"></div><figcaption>Using the Revolute Mate (offsets and limits) · FTC 4717 · 6:53 · <a class="ext" href="https://www.youtube.com/watch?v=ObG1nutLIig" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="VHLlT32BVWI" data-title="Mate limits, quick look"></div><figcaption>Mate limits, quick look · Onshape · 0:12 · <a class="ext" href="https://www.youtube.com/watch?v=VHLlT32BVWI" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">This 12-second clip is from 2016, so the dialog looks older. Limits are in the mate’s dialog: turn on Limits, then set the min and max angle.</p></div></details>
+  </div>
+  <div class="tut__step">
+    <h3>Check interference and measure reach</h3>
+    <p>Watch the lift move and look for tight spots. Stop at low, middle, high, and any close passes. At each position, run <a href="https://cad.onshape.com/help/Content/View/interference_detection.htm">Interference detection</a> on the links and nearby parts you modeled, including the frame and mounting hardware. Include standard content if used, and review any overlaps reported for screws or spacers.</p>
+    <p>Measure the highest modeled reach from your labeled reference. Keep heavy equipment, such as motors and batteries, low when the design allows. Before powered testing, have your coach check the build and review the pinch points.</p>
+    <p class="tut__check"><strong>Check it.</strong> Record the positions, reach, and any fixes or unresolved clearances. Mark any checks that still need a physical test.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch clips on animating assemblies</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="D5FXHJ5jCc0" data-start="468" data-title="Every Onshape Mate Explained: Animate"></div><figcaption>Every Onshape Mate Explained: Animate · Aviv Makes Robots · starts at 7:48 · <a class="ext" href="https://www.youtube.com/watch?v=D5FXHJ5jCc0&t=468s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="WvyDh6h_KHs" data-start="595" data-title="CAD and animate a cascade + DR4B: DR4B lift, advanced"></div><figcaption>CAD and animate a cascade + DR4B: DR4B lift, advanced · Afshin Engineers · starts at 9:55 · <a class="ext" href="https://www.youtube.com/watch?v=WvyDh6h_KHs&t=595s" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="MxTHK3pmBqQ" data-title="Animating mates in an assembly"></div><figcaption>Animating mates in an assembly · Onshape · 0:29 · <a class="ext" href="https://www.youtube.com/watch?v=MxTHK3pmBqQ" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="U-Kp7z_xPUs" data-title="Designing linkages in context"></div><figcaption>Designing linkages in context · Onshape · 5:10 · <a class="ext" href="https://www.youtube.com/watch?v=U-Kp7z_xPUs" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">Linkages in context is longer (5 min). Watch it if your lift needs custom arms.</p></div></details>
+  </div>
+</div>
+
+<h2>Laptop or iPad?</h2>
+<div class="tablewrap">
+  <table class="dtable devtable devtable--wrap">
+    <thead><tr><th scope="col">Task</th><th scope="col">Laptop</th><th scope="col">iPad</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Mate limits</th><td>Edit the mate, turn on Limits, and enter the minimum and maximum angles.</td><td>Open the mate dialog and use the number pad to enter angles.</td></tr>
+      <tr><th scope="row">Animate</th><td>Right-click the driving mate and choose <a href="https://cad.onshape.com/help/Content/Assembly/mates.htm">Animate</a>. Choose Single if you want one pass.</td><td>Drag the driving arm to inspect the motion. Use a laptop for the Animate dialog if needed.</td></tr>
+      <tr><th scope="row">Check interference</th><td>At each pose, choose Show analysis tools, then Interference detection.</td><td>Use the View Cube to inspect several views at each pose. Use a laptop to run Interference detection.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="plan__more"><a href="devices.html">More Onshape device help</a></p>
+
 <h2>Check your understanding</h2>
-<div class="quiz"><script type="application/json">[{"q": "Which mate lets an arm spin around a pivot?", "options": ["Fastened", "Revolute", "Slider", "Planar"], "answer": 1, "why": "Revolute allows rotation around one axis.", "hint": "Spin = ?"}, {"q": "Why do VEX lifts often use a parallel four-bar?", "options": ["It’s the lightest", "The top link stays level, so the claw stays level", "It needs no motors", "It’s the fastest"], "answer": 1, "why": "Equal opposite links keep the top link at the same angle through the whole motion.", "hint": "Try the tool above."}, {"q": "Why set mate limits?", "options": ["So the CAD can’t move past where the real robot stops", "To make it print", "To change the color", "Onshape requires it"], "answer": 0, "why": "Limits make the CAD behave like the real mechanism.", "hint": "Real lifts have a top and a bottom."}, {"q": "When should you check for interference?", "options": ["Only at the bottom", "At the bottom, middle, and top of the motion", "Never. CAD can’t show it", "After the robot is built"], "answer": 1, "why": "Collisions can happen partway through a motion, so check several positions.", "hint": "The crash may be in the middle."}]</script></div>
-<p class="sources"><strong>Sources:</strong> VEX Library (kb.vex.com) for V5 hardware facts; Onshape Help and the Onshape blog “Using the VEX IQ and VEX V5 Parts Libraries” for Onshape steps. Main course: Onshape Learning Center, <em>CAD for Robotics Competitions</em>. TinkerCAD Help Center for SVG export; FLUX Help Center for Beam Studio; Dremel LC40 FAQ. Game rules: always the current V5RC game manual. See <a href="v5-facts.html">V5 Quick Facts</a>.</p>
+<div class="quiz"><script type="application/json">
+[
+  {
+    "q": "Which mate lets an arm spin around a pivot?",
+    "options": [
+      "Fastened",
+      "Revolute",
+      "Slider",
+      "Planar"
+    ],
+    "answer": 1,
+    "why": "Revolute allows rotation around one axis.",
+    "hint": "Spin = ?"
+  },
+  {
+    "q": "Why do VEX lifts often use a parallel four-bar?",
+    "options": [
+      "It’s the lightest",
+      "The outer link keeps its orientation, so the claw keeps its angle",
+      "It needs no motors",
+      "It’s the fastest"
+    ],
+    "answer": 1,
+    "why": "Equal opposite links keep the outer link parallel to the fixed tower as the lift moves.",
+    "hint": "Try the tool above."
+  },
+  {
+    "q": "Why set mate limits?",
+    "options": [
+      "To bound the modeled motion to the planned range",
+      "To make it print",
+      "To change the color",
+      "Onshape requires it"
+    ],
+    "answer": 0,
+    "why": "Use your design constraints to set the limits. Verify the finished robot separately.",
+    "hint": "Real lifts have a top and a bottom."
+  },
+  {
+    "q": "When should you check for interference?",
+    "options": [
+      "Only at the bottom",
+      "At low, middle, and high positions and at close passes",
+      "Never. CAD can’t show it",
+      "After the robot is built"
+    ],
+    "answer": 1,
+    "why": "Watch the full motion and inspect specific positions where parts come close.",
+    "hint": "The crash may be in the middle."
+  }
+]
+</script></div>
+
+<h2 id="module4-homework">Homework and reference</h2>
+<details class="transcript">
+  <summary>Weeks 9–11 homework and coaching resources</summary>
+<div class="card card--learn"><p class="card__title"><span class="ic">🎓</span> Homework · Weeks 9–11</p><p>Do these lessons at home, before that week’s build sessions. Class time is for applying them to our V5 robots. Full schedule: <a href="calendar.html">Semester calendar</a>.</p><ul><li><strong>Week 9:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 2: Versions and Branching</li><li><strong>Week 10:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 3: Communicating <em>(optional)</em></li><li><strong>Week 11:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-collaboration" target="_blank" rel="noopener">Collaboration</a> · Lesson 4: Working with Large Assemblies <em>(optional)</em></li></ul><p><strong>When a lesson asks you to copy its Onshape document, use this one:</strong></p><ul><li>Collaboration: <a class="ext" href="https://cad.onshape.com/documents/178723c75cd3058166ce233a/w/1c809be0f61f8333cb372ec1/e/74b848b68084f08cd8cdf1d8" target="_blank" rel="noopener">Collaboration lesson document</a></li></ul><p class="cad-note">Sign in to the Onshape Learning Center with your DUSD Onshape account so your progress saves.</p></div>
+<div class="card card--tip"><p class="card__title"><span class="ic">💬</span> Build-session opener (5 minutes)</p><p>Start the week’s first build session by talking through these, from Onshape’s unit guides. If you can’t answer them, finish the homework first.</p><ul><li><strong>Versions and Branching</strong><ul><li>What will our versioning plan be?</li><li>When will we use branches, and who decides when to merge?</li></ul></li><li><strong>Communicating</strong><ul><li>What happens when a comment is assigned to someone?</li><li>How fast should we answer comments?</li><li>What resources should we keep in our documents?</li></ul></li><li><strong>Working with Large Assemblies</strong><ul><li>Single-document or multi-document robot: which fits our squad, and why?</li><li>Who keeps track of documents and references?</li></ul></li></ul></div><p><strong>Key terms:</strong> <abbr title="Lets others view, edit, or copy a document.">Share</abbr> · <abbr title="A snapshot or save point you create.">Version</abbr> · <abbr title="A separate workspace for trying a different design.">Branch</abbr> · <abbr title="An active, editable modeling space in a document.">Workspace</abbr>. See the <a href="glossary.html">Onshape glossary</a>.</p><details class="transcript"><summary>Stuck? Extra Onshape Learning Center courses</summary><ul><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-branching-and-merging" target="_blank" rel="noopener">Branching and Merging</a></li><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-document-history-and-versions" target="_blank" rel="noopener">Document History and Versions</a></li><li><a class="ext" href="https://learn.onshape.com/courses/fundamentals-document-management" target="_blank" rel="noopener">Document Management</a></li></ul></details>
+
+<div class="card card--tip"><p class="card__title"><span class="ic">📺</span> Short how-to videos</p><p><strong>From Onshape</strong>, a minute or two each. Some are a few years old, so a button may look a little different now.</p><ul><li><a class="ext" href="https://www.youtube.com/watch?v=U-Kp7z_xPUs" target="_blank" rel="noopener">Designing linkages in context</a></li><li><a class="ext" href="https://www.youtube.com/watch?v=eYloq-FRvxQ" target="_blank" rel="noopener">Limit positions in an assembly</a> · 0:22</li><li><a class="ext" href="https://www.youtube.com/watch?v=B1xAQS1bBUg" target="_blank" rel="noopener">Mirror an assembly</a> · 0:32</li></ul><p><strong>From the VEX and teacher community</strong> (not Onshape). Helpful, but if a video and this book disagree, follow the book and ask your teacher.</p><ul><li><a class="ext" href="https://www.youtube.com/watch?v=eOIzoNTV52k" target="_blank" rel="noopener">How to CAD competitive VEX claws (pistons, ratchets, and more). Long: watch the part you need.</a> · Afshin Engineers · 32:59</li></ul></div>
+</details>
+<details class="transcript">
+  <summary>Listen to the Module 4 lesson overview</summary>
+  <p>Review the same topics in <a href="#mechanisms-overview">the captioned overview</a>, <a href="#four-bar-tool">the four-bar activity</a>, and the modeling steps above.</p>
+  <div class="listen" data-src="media/rc4-mechanisms-listen.mp3" data-min="2" data-label="Module 4 lesson overview"></div>
+</details>
+<p class="sources"><a href="v5-facts.html">V5 Quick Facts</a> · <a href="https://manuals.vex.com/v5/">Current V5RC game manual</a></p>
 </article>
 <nav class="pager" id="pager" aria-label="Chapter navigation"></nav>
 </main></div>
