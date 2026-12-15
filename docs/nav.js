@@ -72,6 +72,18 @@ const BOOK = [
   // ----- Mobile menu toggle -----
   const btn = document.getElementById("menuBtn");
   if (btn && toc) {
-    btn.addEventListener("click", () => toc.classList.toggle("open"));
+    btn.setAttribute("aria-controls", toc.id);
+    btn.setAttribute("aria-expanded", "false");
+    const setOpen = open => {
+      toc.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", String(open));
+    };
+    btn.addEventListener("click", () => setOpen(!toc.classList.contains("open")));
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || !toc.classList.contains("open") ||
+          (event.target !== btn && !toc.contains(event.target))) return;
+      setOpen(false);
+      btn.focus();
+    });
   }
 })();
