@@ -54,13 +54,42 @@
   // ---------- 2. Bracket designer ----------
   $$(".bracketsim").forEach(el => {
     const COLS = 9, ROWS = 5, S = 52;
-    el.innerHTML = `<svg class="rc-svg" viewBox="0 0 ${COLS * S + 40} ${ROWS * S + 40}" role="img" aria-label="A grid of hole positions 0.5 inch apart. Tap to place screw holes."></svg>
-      <div class="rc-row"><label>Edge margin <select class="bk-m"><option value="0.25" selected>0.25 in (half a hole)</option><option value="0.375">0.375 in</option><option value="0.5">0.5 in</option></select></label>
+    const width = COLS * S + 40, height = ROWS * S + 40;
+    const cellsMarkup = Array.from({ length: COLS * ROWS }, (_, i) =>
+      `<button type="button" tabindex="${i === 0 ? 0 : -1}" aria-label="Column ${i % COLS + 1}, row ${Math.floor(i / COLS) + 1}" aria-pressed="false"></button>`).join("");
+    el.innerHTML = `<div class="bk-layout">
+      <svg class="rc-svg" viewBox="0 0 ${width} ${height}" aria-hidden="true"></svg>
+      <div class="bk-grid" role="group" aria-label="Hole positions spaced 0.5 in apart" style="inset:${2000 / height}% ${2000 / width}%;grid-template:repeat(${ROWS},1fr)/repeat(${COLS},1fr)">${cellsMarkup}</div>
+      </div>
+      <div class="rc-row"><label>Edge margin <select class="bk-m"><option value="0.25" selected>0.25 in (half the pitch)</option><option value="0.375">0.375 in</option><option value="0.5">0.5 in</option></select></label>
         <label>Screw hole Ø <select class="bk-d"><option value="0.170">0.170 in</option><option value="0.180" selected>0.180 in</option><option value="0.190">0.190 in</option></select></label>
         <button type="button" class="sim__btn bk-clear">Clear</button></div>
       <div class="rc-out"><div><b>Plate size</b><span class="bk-size">—</span></div><div><b>Screw holes</b><span class="bk-n">0</span></div><div><b>Hole Ø</b><span class="bk-dia"></span></div></div>
-      <p class="sim__say bk-say" aria-live="polite"></p><div class="rc-list bk-list" aria-label="Hole centers for Onshape"></div>`;
-    const svg = $("svg", el); let on = new Set(["1,1", "4,1"]);
+      <p class="sim__say bk-say" aria-live="polite"></p><div class="rc-list bk-list"></div>`;
+    const svg = $("svg", el), cells = $$(".bk-grid button", el);
+    const on = new Set(["1,1", "4,1"]);
+    let tabStop = cells[0];
+    const directions = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+    cells.forEach((cell, i) => {
+      const col = i % COLS, row = Math.floor(i / COLS), key = `${col},${row}`;
+      cell.addEventListener("focus", () => {
+        tabStop.tabIndex = -1;
+        cell.tabIndex = 0;
+        tabStop = cell;
+      });
+      cell.addEventListener("click", () => {
+        if (on.has(key)) on.delete(key);
+        else on.add(key);
+        draw();
+      });
+      cell.addEventListener("keydown", event => {
+        const direction = directions[event.key];
+        if (!direction) return;
+        event.preventDefault();
+        const x = col + direction[0], y = row + direction[1];
+        if (x >= 0 && x < COLS && y >= 0 && y < ROWS) cells[y * COLS + x].focus();
+      });
+    });
     function draw() {
       let s = ""; const m = +$(".bk-m", el).value, d = +$(".bk-d", el).value;
       const pts = [...on].map(k => k.split(",").map(Number));
@@ -75,14 +104,17 @@
         if (pts.length === 1) say.innerHTML = `<strong style="color:${C.red}">One screw is a hinge.</strong> The bracket can spin around it. Add a second hole.`;
         else if (new Set(ys).size === 1 || new Set(xs).size === 1) say.innerHTML = `<strong style="color:${C.green}">Holds.</strong> Two or more holes in a line stop spinning. Add a hole out of line if the bracket will be pushed sideways.`;
         else say.innerHTML = `<strong style="color:${C.green}">Strong.</strong> Holes in two directions lock the bracket in place.`;
-      } else { $(".bk-size", el).textContent = "—"; $(".bk-list", el).textContent = ""; $(".bk-say", el).textContent = "Tap grid points to place screw holes."; }
-      for (let c = 0; c < COLS; c++) for (let r = 0; r < ROWS; r++) {
-        const k = `${c},${r}`, x = 20 + c * S + S / 2, y = 20 + r * S + S / 2, sel = on.has(k);
-        s += `<g data-k="${k}" style="cursor:pointer"><rect x="${x - S / 2}" y="${y - S / 2}" width="${S}" height="${S}" fill="transparent"/>` +
-          (sel ? `<circle cx="${x}" cy="${y}" r="${d / P * S / 2}" fill="#fff" stroke="${C.navy}" stroke-width="2.5"/>` : `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" fill="${C.steel2}"/>`) + `</g>`;
-      }
+      } else { $(".bk-size", el).textContent = "—"; $(".bk-list", el).textContent = ""; $(".bk-say", el).textContent = "Choose grid points to place screw holes."; }
+      cells.forEach((cell, i) => {
+        const col = i % COLS, row = Math.floor(i / COLS);
+        const x = 20 + col * S + S / 2, y = 20 + row * S + S / 2;
+        const selected = on.has(`${col},${row}`);
+        cell.setAttribute("aria-pressed", String(selected));
+        s += selected
+          ? `<circle cx="${x}" cy="${y}" r="${d / P * S / 2}" fill="#fff" stroke="${C.navy}" stroke-width="2.5"/>`
+          : `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" fill="${C.gray}"/>`;
+      });
       svg.innerHTML = s; $(".bk-n", el).textContent = on.size; $(".bk-dia", el).textContent = `${f3(d)} in`;
-      $$("g[data-k]", svg).forEach(g => g.addEventListener("click", () => { const k = g.dataset.k; on.has(k) ? on.delete(k) : on.add(k); draw(); }));
     }
     $$("select", el).forEach(x => x.addEventListener("change", draw)); $(".bk-clear", el).addEventListener("click", () => { on.clear(); draw(); }); draw();
   });
