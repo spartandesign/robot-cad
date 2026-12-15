@@ -269,6 +269,7 @@ a.ext::after{content:"\2197";font-size:.78em;margin-left:2px;color:var(--blue);v
 .tnote{font-size:13px;color:var(--gray);margin:2px 0 18px;}
 @media (max-width:880px){
   .dtable{display:block;overflow-x:auto;white-space:nowrap;}
+  .devtable--wrap{display:table;white-space:normal;overflow-wrap:anywhere;}
 }
 
 /* inline mono for short math fragments (added Ch. 4) */

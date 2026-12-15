@@ -34,21 +34,46 @@
   $$(".pitchsim").forEach(el => {
     el.innerHTML = `<svg class="rc-svg" viewBox="0 0 640 120" role="img" aria-label="A strip of VEX metal with square holes every 0.5 inch"></svg>
       <div class="rc-row"><label>Length in holes <input type="range" class="pt-n" min="2" max="35" value="15"></label><span class="sim__phase pt-v"></span></div>
-      <div class="rc-out"><div><b>Overall length</b><span class="pt-len"></span></div><div><b>First to last hole</b><span class="pt-cc"></span></div><div><b>Two holes you tapped</b><span class="pt-sel">—</span></div></div>
-      <p class="sim__say">Tap any two holes to measure center to center. Every hole is 0.5 in from the next one.</p>`;
-    const svg = $("svg", el), n = $(".pt-n", el); let pick = [];
+      <div class="rc-row"><label>First hole <select></select></label><label>Second hole <select></select></label></div>
+      <div class="rc-out"><div><b>Nominal overall length</b><span class="pt-len"></span></div><div><b>First to last hole centers</b><span class="pt-cc"></span></div><div role="status"><b>Selected center span</b><span class="pt-sel">—</span></div></div>`;
+    const svg = $("svg", el), length = $(".pt-n", el), selectors = $$("select", el);
+    let pick = [null, null];
+    const resetOptions = () => {
+      const options = Array.from({ length: Number(length.value) }, (_, i) =>
+        `<option value="${i}">Hole ${i + 1}</option>`).join("");
+      selectors.forEach(select => select.innerHTML = '<option value="">Choose a hole</option>' + options);
+      pick = [null, null];
+      draw();
+    };
     function draw() {
-      const k = +n.value, w = Math.min(600 / k, 34), x0 = (640 - w * k) / 2; let s = `<rect x="${x0}" y="35" width="${w * k}" height="${w * 1.1}" rx="3" fill="${C.steel}" stroke="${C.steel2}" stroke-width="2"/>`;
+      const k = +length.value, w = Math.min(600 / k, 34), x0 = (640 - w * k) / 2; let s = `<rect x="${x0}" y="35" width="${w * k}" height="${w * 1.1}" rx="3" fill="${C.steel}" stroke="${C.steel2}" stroke-width="2"/>`;
       for (let i = 0; i < k; i++) { const on = pick.includes(i), cx = x0 + w * (i + .5);
         s += `<rect data-i="${i}" x="${cx - w * .2}" y="${35 + w * .35}" width="${w * .4}" height="${w * .4}" fill="${on ? C.orange : "#fff"}" stroke="${C.ink}" stroke-width="1" style="cursor:pointer"/>`; }
-      if (pick.length === 2) { const [a, b] = pick.sort((p, q) => p - q), xa = x0 + w * (a + .5), xb = x0 + w * (b + .5);
+      const hasPair = pick.every(i => i !== null);
+      if (hasPair) { const [a, b] = pick, xa = x0 + w * (a + .5), xb = x0 + w * (b + .5);
         s += `<line x1="${xa}" y1="25" x2="${xb}" y2="25" stroke="${C.orange}" stroke-width="2.5"/><line x1="${xa}" y1="18" x2="${xa}" y2="32" stroke="${C.orange}" stroke-width="2"/><line x1="${xb}" y1="18" x2="${xb}" y2="32" stroke="${C.orange}" stroke-width="2"/>`; }
       svg.innerHTML = s;
       $(".pt-v", el).textContent = `${k} holes`; $(".pt-len", el).textContent = `${f2(k * P)} in`; $(".pt-cc", el).textContent = `${f2((k - 1) * P)} in`;
-      $(".pt-sel", el).textContent = pick.length === 2 ? `${f2(Math.abs(pick[1] - pick[0]) * P)} in` : "—";
-      $$("rect[data-i]", svg).forEach(r => r.addEventListener("click", () => { const i = +r.dataset.i; pick = pick.length >= 2 ? [i] : pick.includes(i) ? pick.filter(x => x !== i) : [...pick, i]; draw(); }));
+      $(".pt-sel", el).textContent = hasPair ? `${f2(Math.abs(pick[1] - pick[0]) * P)} in` : "—";
+      selectors.forEach((select, slot) => {
+        select.value = pick[slot] ?? "";
+        const other = pick[1 - slot];
+        for (const option of select.options) option.disabled = option.value === String(other);
+      });
+      $$("rect[data-i]", svg).forEach(hole => hole.addEventListener("click", () => {
+        const i = Number(hole.dataset.i);
+        if (hasPair) pick = [i, null];
+        else if (pick.includes(i)) pick[pick.indexOf(i)] = null;
+        else pick[pick.indexOf(null)] = i;
+        draw();
+      }));
     }
-    n.addEventListener("input", () => { pick = []; draw(); }); draw();
+    selectors.forEach((select, slot) => select.addEventListener("change", () => {
+      pick[slot] = select.value === "" ? null : Number(select.value);
+      draw();
+    }));
+    length.addEventListener("input", resetOptions);
+    resetOptions();
   });
 
   // ---------- 2. Bracket designer ----------
