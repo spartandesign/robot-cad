@@ -14,9 +14,10 @@
   // ---------- 1. Listen bar ----------
   $$(".listen").forEach(el => {
     const src = el.dataset.src, min = el.dataset.min;
+    const label = esc(el.dataset.label || "Listen to this chapter");
     el.innerHTML = `<div class="listen__head"><span class="listen__ic" aria-hidden="true">🔊</span>
-      <strong>Listen to this chapter</strong>${min ? `<span class="listen__len">about ${esc(min)} min</span>` : ""}</div>
-      <audio controls preload="none" src="${esc(src)}"></audio>
+      <strong>${label}</strong>${min ? `<span class="listen__len">about ${esc(min)} min</span>` : ""}</div>
+      <audio controls preload="none" src="${esc(src)}" aria-label="${label}"></audio>
       <div class="listen__speed" role="group" aria-label="Playback speed">
         <span>Speed:</span>
         <button type="button" data-r="0.85">Slower</button>
