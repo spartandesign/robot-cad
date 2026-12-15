@@ -14,13 +14,14 @@
     const id = box.dataset.yt;
     const start = parseInt(box.dataset.start || "0", 10);
     const title = box.dataset.title || "Onshape video";
+    const startLabel = start ? `from ${fmt(start)}` : "";
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "yt__play";
-    btn.setAttribute("aria-label", `Play video: ${title}`);
+    btn.setAttribute("aria-label", startLabel ? `Play video: ${title} ${startLabel}` : `Play video: ${title}`);
     btn.innerHTML = `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` +
       `<span class="yt__btn" aria-hidden="true">▶</span>` +
-      (start ? `<span class="yt__from">from ${fmt(start)}</span>` : "");
+      (startLabel ? `<span class="yt__from">${startLabel}</span>` : "");
     btn.addEventListener("click", () => {
       const f = document.createElement("iframe");
       f.src = `https://www.youtube-nocookie.com/embed/${id}?rel=0&autoplay=1${start ? "&start=" + start : ""}`;

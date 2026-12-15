@@ -199,40 +199,110 @@
 
   // ---------- 4. Four-bar linkage ----------
   $$(".fourbarsim").forEach(el => {
-    el.innerHTML = `<svg class="rc-svg" viewBox="0 0 640 300" role="img" aria-label="A four-bar linkage: ground, input arm, top link, and output arm"></svg>
-      <div class="rc-row"><label>Input arm angle <input type="range" class="fb-t" min="-60" max="80" value="20"></label><span class="sim__phase fb-tv"></span></div>
-      <div class="rc-row"><label>Top link <input type="range" class="fb-c" min="40" max="160" value="110"></label><label>Output arm <input type="range" class="fb-r" min="70" max="200" value="150"></label></div>
-      <div class="rc-row"><button type="button" class="sim__btn sim__btn--go fb-par">Parallel four-bar (lift)</button><button type="button" class="sim__btn fb-play">Play</button></div>
+    el.innerHTML = `<svg class="rc-svg" viewBox="0 -48 520 448" role="img" aria-label="Four-bar lift diagram with a fixed tower, two arms, and an outer link between the arm tips"></svg>
+      <div class="rc-row"><label>Input arm angle <input type="range" class="fb-t" min="-60" max="80" value="20"></label><span class="fb-tv" aria-hidden="true"></span></div>
+      <div class="rc-row"><label>Outer link length <input type="range" class="fb-c" min="40" max="160" value="110"></label><span class="fb-cv" aria-hidden="true"></span></div>
+      <div class="rc-row"><label>Output arm length <input type="range" class="fb-r" min="70" max="200" value="150"></label><span class="fb-rv" aria-hidden="true"></span></div>
+      <div class="rc-row"><button type="button" class="sim__btn sim__btn--go fb-par">Parallel four-bar</button><button type="button" class="sim__btn fb-play">Play</button><span class="fb-motion-note" hidden>Use the angle slider with reduced motion.</span></div>
       <p class="sim__say fb-say" aria-live="polite"></p>`;
-    const svg = $("svg", el), g = 90, a = 130; let playing = false, dir = 1;
+
+    const svg = $("svg", el);
+    const angle = $(".fb-t", el), outerLink = $(".fb-c", el), outputArm = $(".fb-r", el);
+    const play = $(".fb-play", el), status = $(".fb-say", el);
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const towerLength = 90, inputLength = 130;
+    const lowerPivot = [230, 262], upperPivot = [230, 262 - towerLength];
+    const settings = [
+      [angle, $(".fb-tv", el), "°", " degrees"],
+      [outerLink, $(".fb-cv", el), " units", " units"],
+      [outputArm, $(".fb-rv", el), " units", " units"]
+    ];
+    let timer, direction = 1;
+
     function draw() {
-      const t = +$(".fb-t", el).value * Math.PI / 180, c = +$(".fb-c", el).value, r = +$(".fb-r", el).value;
-      const O2 = [230, 262], O4 = [230, 262 - g]; // vertical ground link (tower), like a VEX lift
-      const A = [O2[0] + a * Math.cos(-t), O2[1] + a * Math.sin(-t)];
-      const dx = O4[0] - A[0], dy = O4[1] - A[1], d = Math.hypot(dx, dy);
-      let s = `<rect x="215" y="${O4[1] - 16}" width="30" height="${g + 40}" fill="${C.steel}" stroke="${C.steel2}" stroke-width="2"/><line x1="40" y1="286" x2="600" y2="286" stroke="${C.ink}" stroke-width="3"/>`;
-      if (d > c + r || d < Math.abs(c - r)) {
-        s += `<line x1="${O2[0]}" y1="${O2[1]}" x2="${A[0]}" y2="${A[1]}" stroke="${C.blue}" stroke-width="10" stroke-linecap="round"/>`;
-        svg.innerHTML = s; $(".fb-say", el).innerHTML = `<strong style="color:${C.red}">Can't connect.</strong> These link lengths don't reach at this angle. Change a length or the angle.`; return;
+      for (const [input, readout, unit, spokenUnit] of settings) {
+        const accessibleValue = input.value + spokenUnit;
+        if (input.getAttribute("aria-valuetext") !== accessibleValue) {
+          input.setAttribute("aria-valuetext", accessibleValue);
+          readout.textContent = input.value + unit;
+        }
       }
-      const aa = (c * c - r * r + d * d) / (2 * d), h = Math.sqrt(Math.max(0, c * c - aa * aa));
-      const Pm = [A[0] + aa * dx / d, A[1] + aa * dy / d], B = [Pm[0] - h * dy / d, Pm[1] + h * dx / d];
-      const cang = Math.atan2(B[1] - A[1], B[0] - A[0]) * 180 / Math.PI, level = Math.abs(((cang % 360) + 360) % 360 - 270) < 2 || Math.abs(((cang % 360) + 360) % 360 - 90) < 2;
-      s += `<line x1="${O2[0]}" y1="${O2[1]}" x2="${A[0]}" y2="${A[1]}" stroke="${C.blue}" stroke-width="10" stroke-linecap="round"/>`;
-      s += `<line x1="${O4[0]}" y1="${O4[1]}" x2="${B[0]}" y2="${B[1]}" stroke="${C.blue}" stroke-width="10" stroke-linecap="round" opacity=".75"/>`;
-      s += `<line x1="${A[0]}" y1="${A[1]}" x2="${B[0]}" y2="${B[1]}" stroke="${C.orange}" stroke-width="12" stroke-linecap="round"/>`;
-      [O2, O4, A, B].forEach(p => s += `<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2.5"/>`);
-      const tip = [ (A[0] + B[0]) / 2 + 60, (A[1] + B[1]) / 2 ];
-      svg.innerHTML = s;
-      const par = Math.abs(c - g) < 1 && Math.abs(r - a) < 1;
-      $(".fb-tv", el).textContent = `${$(".fb-t", el).value}°`;
-      $(".fb-say", el).innerHTML = par ? `<strong style="color:${C.green}">Parallel four-bar.</strong> The orange link stays vertical the whole way up, so whatever you mount on it (a claw or an intake) stays level. That's why VEX lifts use this.`
-        : `The orange link tilts as the arm moves. Set the top link equal to the tower (${g}) and the output arm equal to the input arm (${a}) to make it parallel.`;
+
+      const radians = Number(angle.value) * Math.PI / 180;
+      const outerLength = Number(outerLink.value), outputLength = Number(outputArm.value);
+      const inputTip = [
+        lowerPivot[0] + inputLength * Math.cos(radians),
+        lowerPivot[1] - inputLength * Math.sin(radians)
+      ];
+      const dx = upperPivot[0] - inputTip[0], dy = upperPivot[1] - inputTip[1];
+      const distance = Math.hypot(dx, dy);
+      const link = (from, to, color, width) =>
+        `<line x1="${from[0]}" y1="${from[1]}" x2="${to[0]}" y2="${to[1]}" stroke="${color}" stroke-width="${width}" stroke-linecap="round"/>`;
+
+      const tower = `<rect x="215" y="${upperPivot[1] - 16}" width="30" height="${towerLength + 40}" fill="${C.steel}" stroke="${C.gray}" stroke-width="2"/>`;
+      let drawing = tower + link(lowerPivot, inputTip, C.blue, 10);
+      const pivots = [lowerPivot, upperPivot, inputTip];
+      let message = "The links cannot connect at this angle. Change the angle or a link length.";
+
+      if (distance <= outerLength + outputLength && distance >= Math.abs(outerLength - outputLength)) {
+        // The output tip lies at the intersection of circles around the input tip and upper pivot.
+        const offset = (outerLength ** 2 - outputLength ** 2 + distance ** 2) / (2 * distance);
+        const height = Math.sqrt(Math.max(0, outerLength ** 2 - offset ** 2));
+        const outputTip = [
+          inputTip[0] + (offset * dx - height * dy) / distance,
+          inputTip[1] + (offset * dy + height * dx) / distance
+        ];
+        drawing += link(upperPivot, outputTip, C.blue, 10) + link(inputTip, outputTip, C.orange, 12);
+        pivots.push(outputTip);
+        message = outerLength === towerLength && outputLength === inputLength
+          ? "Parallel four-bar. The outer link stays parallel to the tower as the arms move."
+          : `The outer link changes angle as the arms move. Match the outer link to the tower (${towerLength}) and the output arm to the input arm (${inputLength}) to make it parallel.`;
+      }
+      for (const [x, y] of pivots) {
+        drawing += `<circle cx="${x}" cy="${y}" r="7" fill="#fff" stroke="${C.ink}" stroke-width="2.5"/>`;
+      }
+      svg.innerHTML = drawing;
+      if (status.textContent !== message) status.textContent = message;
     }
-    $$("input", el).forEach(x => x.addEventListener("input", draw));
-    $(".fb-par", el).addEventListener("click", () => { $(".fb-c", el).value = g; $(".fb-r", el).value = a; draw(); });
-    $(".fb-play", el).addEventListener("click", e => { playing = !playing; e.target.textContent = playing ? "Pause" : "Play";
-      const step = () => { if (!playing) return; const s = $(".fb-t", el); let v = +s.value + dir; if (v > 80 || v < -60) { dir *= -1; v += 2 * dir; } s.value = v; draw(); requestAnimationFrame(step); }; step(); });
+
+    function stop() {
+      window.clearInterval(timer);
+      timer = undefined;
+      play.textContent = "Play";
+    }
+
+    function updateMotionPreference() {
+      if (reducedMotion.matches) stop();
+      play.hidden = reducedMotion.matches;
+      $(".fb-motion-note", el).hidden = !reducedMotion.matches;
+    }
+
+    settings.forEach(([input]) => input.addEventListener("input", () => {
+      stop();
+      draw();
+    }));
+    $(".fb-par", el).addEventListener("click", () => {
+      stop();
+      outerLink.value = towerLength;
+      outputArm.value = inputLength;
+      draw();
+    });
+    play.addEventListener("click", () => {
+      if (timer !== undefined) {
+        stop();
+        return;
+      }
+      play.textContent = "Pause";
+      timer = window.setInterval(() => {
+        const current = Number(angle.value);
+        if (current >= Number(angle.max)) direction = -1;
+        if (current <= Number(angle.min)) direction = 1;
+        angle.value = current + direction;
+        draw();
+      }, 35);
+    });
+    reducedMotion.addEventListener("change", updateMotionPreference);
+    updateMotionPreference();
     draw();
   });
 
