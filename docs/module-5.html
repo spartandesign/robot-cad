@@ -2,58 +2,226 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Module 5 · Cut Plates (Laser + X-Carve) — Robot CAD</title><link rel="stylesheet" href="styles.css"></head>
 <body data-chapter="5">
+<a class="skip-link" href="#module-main">Skip to module content</a>
 <header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
 <span class="topbar__school">Spartan Design Robotics · Team 2822</span><button class="menu-btn" id="menuBtn" aria-label="Toggle contents">Contents</button></div></header>
 <div class="book"><nav class="toc" id="toc" aria-label="Table of contents"></nav>
-<main class="main">
+<main class="main" id="module-main" tabindex="-1">
 <div class="chead"><div class="chead__in"><div class="chead__num">05</div><div><p class="chead__eyebrow">Module 5 of 7</p><h1 class="chead__title">Cut Plates (Laser + X-Carve)</h1></div></div></div>
-<div class="lede"><p>Flat parts, like mounting plates, spacers, and guards, are fast to make on a laser cutter. This module covers modeling a flat part, compensating for the kerf, and exporting a file your coach can cut.</p></div>
+<div class="lede"><p>Model a VEX V5 mounting plate in Onshape. Use the parts it mounts to, the stock you measured, and a test cut to size your plate before fabrication.</p></div>
 <article class="prose wrap">
-<div class="listen" data-src="media/rc5-plates-listen.mp3" data-min="3"></div>
-<div class="card card--learn"><p class="card__title"><span class="ic">🎓</span> Homework · Weeks 12–13</p><p>Do these lessons at home, before that week’s build sessions. Class time is for applying them to our V5 robots. Full schedule: <a href="calendar.html">Semester calendar</a>.</p><ul><li><strong>Week 12:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-manufacturing" target="_blank" rel="noopener">Manufacturing</a> · Lesson 2: 2D Cutting (Laser)</li><li><strong>Week 13:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-manufacturing" target="_blank" rel="noopener">Manufacturing</a> · Lesson 3: CNC Routing and Milling (required: our X-Carve cuts Delrin and polycarbonate)</li></ul><p><strong>When a lesson asks you to copy its Onshape document, use this one:</strong></p><ul><li>Manufacturing: <a class="ext" href="https://cad.onshape.com/documents/a56427ed51d033776d73ebe3/w/577da1c52961a3cdf7ee24db/e/d9dd58eacc3477d093ee6da2" target="_blank" rel="noopener">lesson document</a></li></ul><p class="cad-note">Sign in to the Onshape Learning Center with your school account so your progress saves.</p></div><div class="card card--tip"><p class="card__title"><span class="ic">💬</span> Build-session opener (5 minutes)</p><p>Start the week’s first build session by talking through these, from Onshape’s unit guides. If you can’t answer them, finish the homework first.</p><ul><li><strong>2D Cutting (Laser)</strong><ul><li>What materials will we use for prototypes? For competition parts?</li><li>What parts should we make on the laser?</li><li>What materials can you NEVER put in a laser?</li></ul></li><li><strong>CNC Routing and Milling</strong><ul><li>What kinds of parts suit a CNC router? A mill?</li><li>Which of our parts go on the X-Carve instead of the laser, and why?</li></ul></li></ul></div><p><strong>Key terms:</strong> <abbr title="Turning a 3D model into printer instructions.">Slicing</abbr> · <abbr title="A common 3D file of a part’s shape.">STL</abbr> · <abbr title="The width of material a laser burns away.">Kerf</abbr> · <abbr title="A common 2D vector file for laser and CNC cutting.">DXF</abbr>. See the <a href="glossary.html">Onshape glossary</a>.</p><details class="transcript"><summary>Stuck? Extra Onshape Learning Center courses</summary><ul><li><a class="ext" href="https://learn.onshape.com/courses/designing-for-digital-fabrication-in-onshape" target="_blank" rel="noopener">Designing for Digital Fabrication in Onshape</a></li></ul></details>
+<h2>What to deliver</h2>
+<p>Use your <a href="https://dusd.onshape.com/">DUSD Onshape account</a>. Canvas is the source for points, deadlines, and submission instructions.</p>
+<ul>
+  <li>A named Onshape version of your mounting plate with a dimensioned sketch, measured sheet thickness, and a fit check in your robot assembly.</li>
+  <li>A full-size cut file for the machine your coach approves, plus engineering notebook evidence of your measurements and fit.</li>
+</ul>
 
-<div class="card card--tip"><p class="card__title"><span class="ic">📺</span> Short how-to videos</p><p><strong>From the VEX and teacher community</strong> (not Onshape). Helpful, but if a video and this book disagree, follow the book and ask your teacher.</p><ul><li><a class="ext" href="https://www.youtube.com/watch?v=W7MCHuBN__g" target="_blank" rel="noopener">Exporting parts as DXF for laser cutting (the face-export way, for the Ador)</a> · Jared Faint · 2:44</li><li><a class="ext" href="https://www.youtube.com/watch?v=Xycx3u2GjQg" target="_blank" rel="noopener">Making a drawing for DXF export (the drawing way)</a> · Jared Faint</li><li><a class="ext" href="https://www.youtube.com/watch?v=C8UOCrwr7Ao" target="_blank" rel="noopener">Sheet material in Onshape (optional, advanced)</a> · Afshin Engineers · 11:38</li><li><a class="ext" href="https://www.youtube.com/playlist?list=PL97IZXQ17KZ9TGEOv-dDAI1U2v2Zy2kHZ" target="_blank" rel="noopener">Beam Studio in 7 short lessons. Watch 4-4 Importing Files, 4-5 Layers, 4-6 Cut Settings, and 4-7 Preview & Send.</a> · FLUX, maker of our Ador · 1–2 min each</li></ul></div>
-<div class="card card--learn"><p class="card__title"><span class="ic">🔥</span> How our lasers work</p><p>The shared Lab Guide has a page for each laser: a parts diagram, the software steps, common problems, and safety. See the <a class="ext" href="https://spartandesign.github.io/model-and-make/lab-lc40.html" target="_blank" rel="noopener">Dremel LC40</a> and the <a class="ext" href="https://spartandesign.github.io/model-and-make/lab-ador.html" target="_blank" rel="noopener">Flux Ador</a>. For printed parts, see <a class="ext" href="https://spartandesign.github.io/model-and-make/lab-printers.html" target="_blank" rel="noopener">3D printers</a> and <a class="ext" href="https://spartandesign.github.io/model-and-make/lab-filament.html" target="_blank" rel="noopener">filament</a> (TPU is great for bumpers and grips).</p></div>
+<h2>Engineering notebook evidence</h2>
+<ul>
+  <li>Readable, dated CAD screenshots of the sketch and assembly. Label mounting points and identify planned or unmodeled parts.</li>
+  <li>Your actual Onshape version name and its share link. Check that your coach can open it.</li>
+  <li>Plate dimensions, hole diameters and center-to-center spacing, and named variables such as <code>#pitch</code> and <code>#thick</code>. Record the material, three thickness readings, and their average. Include fasteners and any motor mounted to the plate.</li>
+  <li>The machine, export format and scale, and the measured kerf or router test result. Record drawn and measured hole diameters, screw fit, and photos of the prototype and final part if cut. Mark any physical test still pending.</li>
+  <li>What changed since the last version and why. Cite the applicable rule from the <a href="https://manuals.vex.com/v5/">current V5RC game manual</a>. For a custom plastic match part, start with R24 and record the material, measured size, and piece count.</li>
+</ul>
 
-      <section class="mission" aria-label="Mission card">
-        <div class="mission__head"><span class="apb apb--activity">🧩 PLTW Activity</span><span class="mission__when">Module 5 · set by your coach</span></div>
-        <p class="mission__apb">A <strong>PLTW Activity</strong> teaches a skill step by step. Follow the steps closely; the goal is to learn the tool.</p>
-        <div class="mission__grid">
-          <div class="mission__box mission__box--goal"><h3>🎯 Your goal</h3><ul><li>I can model a flat plate with holes on the 0.5 in pattern.</li><li>I can size cut holes using a measured kerf or bit test.</li><li>I can export the right file for each machine and pick a legal material.</li></ul></div>
-          <div class="mission__box"><h3>🧰 You’ll need</h3><ul><li>Onshape and calipers</li><li>A sample of the sheet material (measure its thickness)</li><li>Your coach runs the laser</li><li>The hole calculator on this page</li></ul></div>
-          <div class="mission__box"><h3>⏳ Time and limits</h3><ul><li><strong>2 weeks of class build time (Weeks 12–13), plus cut time and the Onshape homework below.</strong></li><li>Prototype in 1/16 in basswood plywood on the LC40 and test-fit it. Final robot plates: Delrin on the LC40 (teacher-approved: filtration on, teacher in the room) or on the X-Carve. Polycarbonate (Lexan) goes on the X-Carve only, never the laser.</li><li>Robot-legal custom plastic (Override R24): at most 12 pieces per robot, each within 4 × 8 × 0.070 in. Caliper the sheet.</li><li>Check the current game manual for which materials are legal on the robot.</li><li>Measure the kerf on a test cut before trusting any hole size.</li></ul></div>
-        </div>
-      </section>
-      <h2>Step-by-step plan</h2>
-      <p class="plan__intro">Follow the steps in order. The minutes are a guide. Check off each checkpoint before you move on.</p>
-      <div class="plan">
-        <div class="session"><p class="session__head">Build session 1</p><ol class="steps"><li><span class="steps__min">10 min</span><span>Watch the video.</span></li><li><span class="steps__min">15 min</span><span>Caliper the sheet thickness. Get the kerf from a test cut (or your class kerf card).</span></li><li><span class="steps__min">15 min</span><span>Use the hole calculator to find your drawn hole size.</span></li><li><span class="steps__min">20 min</span><span>Model the plate: sketch, holes on #pitch, extrude to the measured thickness.</span></li></ol><p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> A plate model with compensated holes.</p></div>
-        <div class="session"><p class="session__head">Build session 2</p><ol class="steps"><li><span class="steps__min">10 min</span><span>Export the laser file: DXF for the Ador, or a 1:1 PDF drawing for the LC40. Name it with your team and part.</span></li><li><span class="steps__min">10 min</span><span>Your coach cuts it.</span></li><li><span class="steps__min">20 min</span><span>Test-fit it on the robot with real screws. Log the fit.</span></li><li><span class="steps__min">20 min</span><span>Adjust if needed. Take the self-check.</span></li></ol><p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> A cut plate that bolts on, with the fit logged.</p></div>
-      </div>
-      <h2>Laptop or iPad?</h2>
-      <div class="tablewrap"><table class="dtable devtable"><thead><tr><th>Task</th><th>💻 Laptop</th><th>📱 iPad</th></tr></thead><tbody><tr><th scope="row">Laser file export</th><td>Ador: right-click the flat face → Export as DXF/DWG. LC40: 1:1 drawing → Export → PDF.</td><td>Two-finger tap the face → Export. If it isn’t offered, use a laptop.</td></tr><tr><th scope="row">Typing small decimals</th><td>Type 0.162 in normally.</td><td>Use the 123 key. Double-check the leading zero and the decimal point.</td></tr></tbody></table></div>
-      <p class="plan__more">More device help: <a href="devices.html">Laptop or iPad? The full guide</a>.</p>
+<h2 id="dusd-plate">Open the DUSD Onshape example</h2>
+<p><a href="https://dusd.onshape.com/documents/a53164769b8affb7a875317b/w/dce73125cc2ceaa829346f52/e/958cf9ea2e1ad4593925784e">Robot CAD M5 - Cut Plate - Demo · Main workspace</a></p>
+<p>In <strong>Part Studio 1</strong>, find <code>#pitch = 0.5 in</code>, <code>#thick = 0.118 in</code>, <strong>Sketch 1</strong>, and <strong>Extrude 1</strong>. The plate is 3 × 1 in. It has three 0.170 in holes spaced 1 in apart, with the first center 0.5 in from the end. Follow <a href="#plate-screencast">the captioned modeling screencast</a> if the workspace asks for access.</p>
+<p>Use this example to follow the modeling steps. The 0.118 in demo thickness exceeds the current R24 limit. Use your actual stock measurements and test results for your team’s plate.</p>
 
-<h2>Watch first</h2><figure class="video"><video controls preload="metadata" playsinline poster="media/rc5-plates-poster.jpg" aria-label="Narrated walkthrough of Laser-Cut Plates, with captions on screen"><source src="media/rc5-plates.mp4" type="video/mp4">Your browser can't play this video. <a href="media/rc5-plates.mp4">Download it here</a>.</video><figcaption>Narrated walkthrough (about 1 minute). Captions are built into the video.</figcaption></figure><details class="transcript"><summary>Read the transcript</summary><p>Flat parts like mounting plates, spacers, and guards are fast to make on a laser cutter. Your coach decides which materials go in the laser. Never laser polycarbonate. It cuts badly and gives off harmful fumes. And check the current game manual for which materials are allowed on the robot. The beam burns away a thin strip called the kerf, so a laser cut hole comes out a little bigger than you drew it. Draw the hole smaller, by the kerf. For example, point one seven zero minus point zero zero eight is point one six two. Caliper the sheet in three spots and use the average. Then extrude your plate to that measured thickness, so the CAD matches the real part. For the Ador, right-click the flat face and export a D X F. Beam Studio opens it. The LC40 takes S V G or P D F, so export a one-to-one drawing as a P D F. Your coach runs the laser.</p></details>
+<h2 id="module5-project">Project requirements</h2>
+<section class="mission" aria-labelledby="module5-project">
+  <div class="mission__head"><span class="apb apb--activity">🧩 PLTW Activity</span><span class="mission__when">Module 5 · set by your coach</span></div>
+  <div class="mission__grid">
+    <div class="mission__box mission__box--goal"><h3>🎯 Your goal</h3><ul><li>Model holes on the VEX 0.5 in pattern.</li><li>Use a coupon to check hole fit.</li><li>Export a full-size file for the assigned machine.</li></ul></div>
+    <div class="mission__box"><h3>🧰 You’ll need</h3><ul><li>Your DUSD Onshape account and robot assembly</li><li>Calipers, a sample of your stock, and the real mounting hardware</li></ul></div>
+    <div class="mission__box"><h3>⏳ Time and limits</h3><ul><li>Plan for Weeks 12–13 and complete the <a href="#module5-homework">Onshape homework</a>.</li><li>Your coach approves the stock, checks the export, and operates the machines.</li></ul></div>
+  </div>
+</section>
 
-<h2>Laser or X-Carve?</h2>
-<p>A laser is great for flat shapes with lots of holes: mounting plates, spacers, sensor guards, and quick prototypes. Prototype a plate in basswood plywood on the LC40 first. Cut the robot version in <strong>Delrin</strong> on the LC40 (teacher-approved: filtration on, teacher in the room) or on the X-Carve, or in <strong>polycarbonate</strong> on the X-Carve. <strong>Never laser polycarbonate (Lexan)</strong>: it cuts badly and gives off harmful fumes. The X-Carve’s bit leaves round inside corners, so use round holes with bearing flats, or add dog-bones to square shaft holes. And always check the current game manual for which materials are allowed on the robot.</p>
-<h2>Kerf: laser holes come out big</h2>
-<p>The beam burns away a thin strip, called the <strong>kerf</strong>. A cut-out part comes out a little <em>smaller</em> than drawn, and a hole comes out a little <em>bigger</em>. So draw holes smaller by the kerf: <strong>drawn hole = hole you need − kerf</strong>. Measure your kerf on a test cut. Every material and machine is different.</p>
-<h2>Try it: hole calculator</h2>
+<h2 id="machine-guide">Choose the material and machine</h2>
+<ul>
+  <li><strong>Classroom prototype.</strong> Use coach-approved, laser-safe 1/16 in basswood plywood on the Dremel LC40 to check the fit.</li>
+  <li><strong>Delrin (POM) or polycarbonate (Lexan).</strong> Use the X-Carve under the lab procedures. Keep both plastics out of the lasers. Dremel lists both as prohibited for the LC40. Follow the <a href="https://www.dremel.com/us/en/binaries/content/assets/dremel/us/digilab/digilab-support/lc40/lc40_manual.pdf#page=10">LC40 material instructions</a> and the <a href="https://spartandesign.github.io/model-and-make/lab-ador.html">Ador lab guide</a> for laser work. Use the required ventilation and keep each cut attended.</li>
+  <li><strong>V5RC match part.</strong> Under current Override R24, check the approved plastic type, 4 × 8 × 0.070 in maximum per piece, and 12-piece limit per robot. Use printed parts as classroom prototypes, test coupons, or off-robot tools under current rules. Ask your coach before making any competition part.</li>
+</ul>
+
+<h2>Step-by-step plan</h2>
+<div class="plan">
+  <div class="session">
+    <p class="session__head">Build session 1</p>
+    <ol class="steps">
+      <li><span class="steps__min">10 min</span><span>Open the <a href="#dusd-plate">DUSD example</a> and watch the <a href="#plate-screencast">modeling screencast</a>.</span></li>
+      <li><span class="steps__min">15 min</span><span>Measure the sheet and locate the mounting holes on the robot. With your coach, use a test coupon for the assigned material and machine.</span></li>
+      <li><span class="steps__min">15 min</span><span>Choose a hole size from the fit test. Use the <a href="#hole-calculator">hole calculator</a> for laser kerf.</span></li>
+      <li><span class="steps__min">20 min</span><span>Sketch the plate, place hole centers on the pattern, and extrude to the measured thickness.</span></li>
+    </ol>
+    <p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> The sketch and thickness match your measurements.</p>
+  </div>
+  <div class="session">
+    <p class="session__head">Build session 2</p>
+    <ol class="steps">
+      <li><span class="steps__min">15 min</span><span>Insert the plate into your assembly. Check the mounting holes, screw access, and clearance.</span></li>
+      <li><span class="steps__min">15 min</span><span>Export for your assigned machine and check scale with your coach before the cut.</span></li>
+      <li><span class="steps__min">15 min</span><span>When cut, measure the plate and test-fit it with the actual hardware. Record the result and adjust the design if needed.</span></li>
+      <li><span class="steps__min">15 min</span><span>Save a named version, copy its share link, and capture notebook evidence. Check Canvas for submission instructions.</span></li>
+    </ol>
+    <p class="checkpoint"><span aria-hidden="true">✔</span> <strong>Checkpoint:</strong> A fitted CAD model, a checked export, and a recorded fit result or pending test.</p>
+  </div>
+</div>
+
+<h2 id="hole-calculator">Size holes for the cut</h2>
+<p>Kerf is the width of the material a laser removes. A laser-cut hole grows by about one kerf, so subtract the measured kerf from the finished diameter you want. For example, 0.170 in − 0.008 in = 0.162 in. Measure on a coupon made from the same material and machine setup.</p>
+<p>For an X-Carve job, check a routed coupon and use the coach’s toolpath settings. The router bit leaves rounded inside corners. Use the coupon to check any square shaft opening or inside corner that must fit.</p>
 <div class="sim holecomp"></div>
-<h2>Model and export a plate</h2><p class="screencast-lead">Watch the whole build once, then do it step by step below. The orange rings and boxes show where to click.</p>
-<figure class="video"><video controls preload="metadata" playsinline poster="media/rc5-onshape-plate-poster.jpg" aria-label="Follow-along screencast: a thickness variable, a plate sketch with holes at the drawn size, extruding to the measured thickness, and exporting a DXF or starting a drawing in Onshape. Captions are on screen."><source src="media/rc5-onshape-plate.mp4" type="video/mp4"><track kind="captions" src="media/rc5-onshape-plate.vtt" srclang="en" label="English">Your browser can't play this video. <a href="media/rc5-onshape-plate.mp4">Download it here</a>.</video><figcaption>Follow along · about 1 min 20 s · thickness, sketch, extrude, export for the Ador or LC40</figcaption></figure>
-<details class="transcript"><summary>Read the transcript</summary><p>Caliper the sheet in three spots and average them. In a new Part Studio, make a variable named thick with that number. Add pitch = 0.5 in too. This demo plate is 0.118 in (3 mm) polycarbonate. Sketch on the Top plane. Press G for the outline and dimension it with #pitch: 6*#pitch by 2*#pitch. Draw each hole at the drawn size from the hole calculator, not the screw size. Here: 0.170 in. Put the hole centers on the pattern: #pitch from the edges and 2*#pitch apart. Every line black means fully defined. Press Shift+E, click the plate, and type #thick for the depth. The CAD part now matches the real sheet. Green check. Test-fit it in your robot assembly before anyone cuts. For the Ador: right-click the flat top face and choose Export as DXF/DWG. Format DXF. Name it with your team and part, then Export. Beam Studio opens the DXF. For the LC40: right-click the face → Create Drawing. Pick a template, then set the view to 1:1 scale with no border, and export a PDF.</p></details>
-<div class="tut"><div class="tut__step"><p class="tut__goal">Goal: the true thickness</p><h3>Measure the sheet</h3><p>Caliper the sheet in three spots and use the average. Nominal sizes are rarely exact.</p><p class="tut__check"><strong>✅ Check it:</strong> your thickness is written to three decimals.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><p class="seeit__note">New to calipers? <a href="https://spartandesign.github.io/model-and-make/chapter-01.html">Model &amp; Make Chapter 1</a> has a calipers walkthrough.</p></div></details></div><div class="tut__step"><p class="tut__goal">Goal: holes in the right places, at the right size</p><h3>Sketch the plate</h3><p>Sketch the outline. Put hole centers on <code>#pitch</code>. Draw each hole at the size from the calculator.</p><p class="tut__check"><strong>✅ Check it:</strong> every hole is on the pattern, at the drawn size.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="xvn9hD7KMVs" data-title="Basic sketch geometry"></div><figcaption>Basic sketch geometry · Onshape · 4:29 · <a class="ext" href="https://www.youtube.com/watch?v=xvn9hD7KMVs" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details></div><div class="tut__step"><p class="tut__goal">Goal: a real plate</p><h3>Extrude</h3><p>Extrude to your measured thickness, so the CAD assembly matches the real part.</p><p class="tut__check"><strong>✅ Check it:</strong> test-fit it in your robot assembly. No interference.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="aJbS-0U_Ilc" data-title="The Extrude dialog"></div><figcaption>The Extrude dialog · Onshape · 0:47 · <a class="ext" href="https://www.youtube.com/watch?v=aJbS-0U_Ilc" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details></div><div class="tut__step"><p class="tut__goal">Goal: a file the laser can read</p><h3>Export for your laser</h3><p><strong>Flux Ador:</strong> right-click the flat face and choose <em>Export as DXF/DWG</em>. Beam Studio opens DXF files. <strong>Dremel LC40:</strong> its software takes SVG or PDF, not DXF, so make a 1:1 drawing of the plate (no border or title block) and export it as PDF. For simple flat parts, you can also rebuild the plate in TinkerCAD and export an SVG (Module 6). <strong>X-Carve (Easel):</strong> Easel imports SVG, so rebuild simple plates in TinkerCAD and export an SVG (Module 6), or ask your coach to convert your file. Name files like <code>Team2822X_PlateName</code>.</p><p class="tut__check"><strong>✅ Check it:</strong> your coach opens it and it’s the right size.</p><details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>See it in Onshape</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="W7MCHuBN__g" data-title="Exporting parts as DXF for laser cutting"></div><figcaption>Exporting parts as DXF for laser cutting · Jared Faint · 2:44 · <a class="ext" href="https://www.youtube.com/watch?v=W7MCHuBN__g" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="Xycx3u2GjQg" data-title="Making a drawing for DXF export"></div><figcaption>Making a drawing for DXF export · Jared Faint · 6:28 · <a class="ext" href="https://www.youtube.com/watch?v=Xycx3u2GjQg" target="_blank" rel="noopener">YouTube</a></figcaption></figure><p class="seeit__note">These two are from a teacher, not Onshape. The first is the face-export way (Ador); the second is the drawing way (LC40 PDF).</p></div></details></div></div><div class="card card--note"><p class="card__title"><span class="ic">📓</span> For your engineering notebook</p><ul><li>Your sheet thickness and kerf measurements.</li><li>Drawn vs. cut hole sizes, and how the screws fit.</li><li>A photo of the basswood prototype and the final plate on the robot, with the R24 size check.</li></ul></div>
-<h2>Exporting for our two lasers</h2>
-<p class="screencast-lead">A closer look at both exports: a DXF for the Flux Ador, and a clean 1:1 PDF for the Dremel LC40, with no border, title block, or center marks.</p>
-<figure class="video"><video controls preload="metadata" playsinline poster="media/rc5-onshape-laser-export-poster.jpg" aria-label="Narrated screencast: modeling a 3 by 2 inch plate with two 0.17 inch holes, exporting a DXF for the Flux Ador, and making a 1:1 PDF drawing for the Dremel LC40 in Onshape. Captions available."><source src="media/rc5-onshape-laser-export.mp4" type="video/mp4"><track kind="captions" src="media/rc5-onshape-laser-export.vtt" srclang="en" label="English" default>Your browser can't play this video. <a href="media/rc5-onshape-laser-export.mp4">Download it here</a>.</video><figcaption>Narrated · about 6 min · plate, DXF for the Ador, 1:1 PDF for the LC40</figcaption></figure>
-<p class="seeit__note">This demo draws the holes at 0.17 in. On your plate, use your kerf-corrected size from the hole calculator above.</p>
-<details class="transcript"><summary>Read the transcript</summary><p>In this video, you’ll model a small plate with two holes in Onshape. Then you’ll export it two ways: a DXF for the Flux Ador, and a PDF for the Dremel LC40. Here’s the plate. It’s 3 inches by 2 inches. It has two holes, each 0.17 in across. Their centers are 0.5 in apart. The plate is 0.125 in thick. Start in an empty Part Studio. Select the Top plane and click Sketch. Press N to look straight at the sketch, then press R for a corner rectangle. Click the origin, then click the opposite corner. Type 3 and press Enter for the width. Type 2 and press Enter for the height. Press Esc, then F to fit. Press C for a center-point circle. Click a center near the middle. Then type 0.17 and press Enter. That number is the diameter: the distance straight across the circle. Make a second circle to the right. Give it 0.17 too. Press D for the dimension tool. Click both circle centers, and place the dimension above them. Type 0.5 and press Enter. This is the center-to-center spacing: from the middle of one hole to the middle of the other. Don’t mix these up. Diameter is the width of one hole: 0.17 in. Spacing is measured from center to center: 0.5 in. Select both center points and click Horizontal, so the holes line up. Then press Esc, and click the green check to finish the sketch. Press Shift + E for Extrude. Type 0.125 in the Depth box and press Tab. That’s the plate’s thickness, one eighth of an inch. Click inside the rectangle, but outside both circles. That leaves the circles as holes. Click the check. Right-click a plane, choose Hide all planes, and press F to fit. Pause and try it. Make the plate with two holes, and extrude it 0.125 in thick. First, the Flux Ador. It uses a DXF. A DXF is a flat drawing file that laser software can read. Right-click the flat top face of the plate. Choose Export as DXF/DWG. Check that Format says DXF, and Options says Download. Name it Flux Ador, Plate FINAL, and click Export. Next, the Dremel LC40. For this laser, we make a PDF drawing at 1:1 scale. Right-click Part 1 in the Parts list. Choose Create Drawing of Part 1. Pick Custom template. Use ANSI, size A, and Inches. For Border, choose Do not include. For Titleblock, choose Do not include too. Then pick No views, and click OK. A border, a title block, or extra views would all become extra laser lines. We only want the plate. Open View orientation and choose Top. Keep View scale at 1:1. One to one means actual size. One inch on the drawing is one inch on the plate. Turn off Show annotations from model, and click once near the middle of the sheet. Press Esc to stop placing views. See the little crosses in the holes? Those are center marks. The laser would cut them too. Right-click inside the view. Open Show/hide, and choose Hide auto centermarks. Now only the outline and the two holes are left. Right-click the drawing tab at the bottom, and choose Export. Check that Format says PDF, and Options says Download. Name it Dremel LC40, Plate FINAL, and click Export. Here’s the finished drawing: one outline and two holes. So, which file goes to which laser? The Flux Ador gets the DXF. The Dremel LC40 gets the PDF, at 1:1 scale. A common mistake is leaving the border, the title block, or the center marks in the PDF. The LC40 would cut them as extra lines. Also make sure the view scale is 1:1. Pause and try it, then check your work. Your plate is 3 inches by 2 inches, and 0.125 in thick. It has two 0.17 in holes, 0.5 in apart. You have a DXF for the Flux Ador, and a PDF for the LC40 with only the Top view, at 1:1. Compare your files with the example files that come with this video.</p></details>
+
+<h2 id="plate-screencast">Model the plate in Onshape</h2>
+<figure class="video">
+  <video controls preload="metadata" playsinline poster="media/rc5-onshape-plate-poster.jpg" aria-label="Onshape screencast of the parametric three-hole plate">
+    <source src="media/rc5-onshape-plate.mp4" type="video/mp4">
+    <track kind="captions" src="media/rc5-onshape-plate.vtt" srclang="en" label="English" default>
+    Your browser can’t play this video. <a href="media/rc5-onshape-plate.mp4">Download the plate modeling screencast</a>.
+  </video>
+  <figcaption>Three-hole demo, about 1 min 20 s. English captions are available.</figcaption>
+</figure>
+<details class="transcript"><summary>Read the plate modeling transcript</summary><p>Caliper the sheet in three spots and average them. In a new Part Studio, make a variable named thick with that number. Add pitch = 0.5 in too. This demo plate is 0.118 in (3 mm) polycarbonate. Sketch on the Top plane. Press G for the outline and dimension it with #pitch: 6*#pitch by 2*#pitch. Draw each hole at the drawn size from the hole calculator, not the screw size. Here: 0.170 in. Put the hole centers on the pattern: #pitch from the edges and 2*#pitch apart. Every line black means fully defined. Press Shift+E, click the plate, and type #thick for the depth. The CAD part now matches the real sheet. Green check. Test-fit it in your robot assembly before anyone cuts.</p><p>For the Ador: right-click the flat top face and choose Export as DXF/DWG. Format DXF. Name it with your team and part, then Export. Beam Studio opens the DXF. For the LC40: right-click the face → Create Drawing. Pick a template, then set the view to 1:1 scale with no border, and export a PDF.</p></details>
+
+<div class="tut">
+  <div class="tut__step">
+    <h3>Measure the sheet</h3>
+    <p>Take three caliper readings and use their average for <code>#thick</code>. For a match part, check the finished piece against the thickness limit.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Caliper walkthrough</summary><div class="seeit__body"><p class="seeit__note">New to calipers? <a href="https://spartandesign.github.io/model-and-make/chapter-01.html">Model &amp; Make Chapter 1</a> has a calipers walkthrough.</p></div></details>
+  </div>
+  <div class="tut__step">
+    <h3>Sketch the plate</h3>
+    <p>Sketch the outline and dimension the hole centers using <code>#pitch = 0.5 in</code> where the plate mounts to VEX metal. For official VEX parts, use the <a href="https://www.onshape.com/en/blog/vex-iq-vex-v5-parts-libraries">official VEX V5 parts library</a>. Use Robosource only for genuinely non-VEX hardware.</p>
+    <p class="tut__check"><strong>Check it.</strong> Measure spacing center to center, and compare the hole diameter with the test coupon results.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch a sketching clip</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="xvn9hD7KMVs" data-title="Basic sketch geometry"></div><figcaption>Basic sketch geometry · Onshape · 4:29 · <a class="ext" href="https://www.youtube.com/watch?v=xvn9hD7KMVs" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details>
+  </div>
+  <div class="tut__step">
+    <h3>Extrude and check the fit</h3>
+    <p>Use <code>#thick</code> for the extrusion. Insert the plate into the robot assembly and line up its mounting points.</p>
+    <p class="tut__check"><strong>Check it.</strong> Look for clearance around the plate and room to insert and tighten the screws. Record any parts still missing from the assembly.</p>
+    <details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch an extrusion clip</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="aJbS-0U_Ilc" data-title="The Extrude dialog"></div><figcaption>The Extrude dialog · Onshape · 0:47 · <a class="ext" href="https://www.youtube.com/watch?v=aJbS-0U_Ilc" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details>
+  </div>
+</div>
+
+<h2 id="plate-export">Export the cut file</h2>
+<p>Name the file for your team, plate, and version. Open the export with your coach and check a known dimension in the destination software before sending it to the machine.</p>
+<div class="tablewrap">
+  <table class="dtable devtable devtable--wrap">
+    <thead><tr><th scope="col">Machine</th><th scope="col">File and check</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Flux Ador</th><td>Right-click the flat face in Onshape and choose Export as DXF/DWG. Save a DXF and confirm the size in <a href="https://support.flux3dp.com/hc/en-us/articles/9909522977039-1-1-Beam-Studio-Interface">Beam Studio</a>.</td></tr>
+      <tr><th scope="row">Dremel LC40</th><td>Export a 1:1 PDF from an Onshape drawing with a top view of the plate. Remove the border, title block, annotations, and center marks.</td></tr>
+      <tr><th scope="row">X-Carve</th><td>Use the file format your coach specifies for <a href="https://support.easel.com/hc/en-us/articles/35388639766163-File-Import-Guide">Easel</a>. For a simple plate, you can use the <a href="module-6.html">Module 6 SVG workflow</a>. Check dimensions before the toolpath is set up.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="plan__more"><strong>Laptop or iPad?</strong> Use a laptop for setting up the 1:1 drawing and checking the export. You can sketch and measure on either device. <a href="devices.html">Onshape device help</a></p>
+
+<figure class="video">
+  <video controls preload="metadata" playsinline poster="media/rc5-onshape-laser-export-poster.jpg" aria-label="Onshape screencast of a face DXF and a full-size drawing PDF">
+    <source src="media/rc5-onshape-laser-export.mp4" type="video/mp4">
+    <track kind="captions" src="media/rc5-onshape-laser-export.vtt" srclang="en" label="English" default>
+    Your browser can’t play this video. <a href="media/rc5-onshape-laser-export.mp4">Download the laser export screencast</a>.
+  </video>
+  <figcaption>DXF for the Ador and 1:1 PDF for the LC40, about 6 min. English captions are available.</figcaption>
+</figure>
+<p class="seeit__note">The export screencast uses a separate 3 × 2 in, two-hole demo that is 0.125 in thick. Reuse the export steps with your own dimensions and stock.</p>
+<details class="transcript"><summary>Read the laser export transcript</summary><p>In this video, you’ll model a small plate with two holes in Onshape. Then you’ll export it two ways: a DXF for the Flux Ador, and a PDF for the Dremel LC40. Here’s the plate. It’s 3 inches by 2 inches. It has two holes, each 0.17 in across. Their centers are 0.5 in apart. The plate is 0.125 in thick.</p><p>Start in an empty Part Studio. Select the Top plane and click Sketch. Press N to look straight at the sketch, then press R for a corner rectangle. Click the origin, then click the opposite corner. Type 3 and press Enter for the width. Type 2 and press Enter for the height. Press Esc, then F to fit. Press C for a center-point circle. Click a center near the middle. Then type 0.17 and press Enter. That number is the diameter: the distance straight across the circle. Make a second circle to the right. Give it 0.17 too. Press D for the dimension tool. Click both circle centers, and place the dimension above them. Type 0.5 and press Enter. This is the center-to-center spacing: from the middle of one hole to the middle of the other. Don’t mix these up. Diameter is the width of one hole: 0.17 in. Spacing is measured from center to center: 0.5 in. Select both center points and click Horizontal, so the holes line up. Then press Esc, and click the green check to finish the sketch.</p><p>Press Shift + E for Extrude. Type 0.125 in the Depth box and press Tab. That’s the plate’s thickness, one eighth of an inch. Click inside the rectangle, but outside both circles. That leaves the circles as holes. Click the check. Right-click a plane, choose Hide all planes, and press F to fit. Pause and try it. Make the plate with two holes, and extrude it 0.125 in thick.</p><p>First, the Flux Ador. It uses a DXF. A DXF is a flat drawing file that laser software can read. Right-click the flat top face of the plate. Choose Export as DXF/DWG. Check that Format says DXF, and Options says Download. Name it Flux Ador, Plate FINAL, and click Export.</p><p>Next, the Dremel LC40. For this laser, we make a PDF drawing at 1:1 scale. Right-click Part 1 in the Parts list. Choose Create Drawing of Part 1. Pick Custom template. Use ANSI, size A, and Inches. For Border, choose Do not include. For Titleblock, choose Do not include too. Then pick No views, and click OK. A border, a title block, or extra views would all become extra laser lines. We only want the plate. Open View orientation and choose Top. Keep View scale at 1:1. One to one means actual size. One inch on the drawing is one inch on the plate. Turn off Show annotations from model, and click once near the middle of the sheet. Press Esc to stop placing views. See the little crosses in the holes? Those are center marks. The laser would cut them too. Right-click inside the view. Open Show/hide, and choose Hide auto centermarks. Now only the outline and the two holes are left. Right-click the drawing tab at the bottom, and choose Export. Check that Format says PDF, and Options says Download. Name it Dremel LC40, Plate FINAL, and click Export. Here’s the finished drawing: one outline and two holes.</p><p>So, which file goes to which laser? The Flux Ador gets the DXF. The Dremel LC40 gets the PDF, at 1:1 scale. A common mistake is leaving the border, the title block, or the center marks in the PDF. The LC40 would cut them as extra lines. Also make sure the view scale is 1:1. Pause and try it, then check your work. Your plate is 3 inches by 2 inches, and 0.125 in thick. It has two 0.17 in holes, 0.5 in apart. You have a DXF for the Flux Ador, and a PDF for the LC40 with only the Top view, at 1:1. Compare your files with the example files that come with this video.</p></details>
+<details class="seeit"><summary><span class="seeit__ic" aria-hidden="true">▶</span>Watch clips on face and drawing exports</summary><div class="seeit__body"><figure class="seeit__clip"><div class="yt" data-yt="W7MCHuBN__g" data-title="Exporting parts as DXF for laser cutting"></div><figcaption>Exporting parts as DXF for laser cutting · Jared Faint · 2:44 · <a class="ext" href="https://www.youtube.com/watch?v=W7MCHuBN__g" target="_blank" rel="noopener">YouTube</a></figcaption></figure><figure class="seeit__clip"><div class="yt" data-yt="Xycx3u2GjQg" data-title="Making a drawing for DXF export"></div><figcaption>Making a drawing for DXF export · Jared Faint · 6:28 · <a class="ext" href="https://www.youtube.com/watch?v=Xycx3u2GjQg" target="_blank" rel="noopener">YouTube</a></figcaption></figure></div></details>
+
 <h2>Check your understanding</h2>
-<div class="quiz"><script type="application/json">[{"q": "A laser-cut hole comes out...", "options": ["Smaller than drawn", "Bigger than drawn, by the kerf", "Exactly as drawn", "Square"], "answer": 1, "why": "The beam removes material from the hole’s edge, so the hole grows by the kerf.", "hint": "Holes grow, parts shrink."}, {"q": "You need a 0.170 in hole and the kerf is 0.008 in. What do you draw?", "options": ["0.178 in", "0.170 in", "0.162 in", "0.008 in"], "answer": 2, "why": "Drawn = needed − kerf = 0.170 − 0.008 = 0.162 in.", "hint": "Subtract the kerf."}, {"q": "Which material should never go in the laser?", "options": ["Plywood", "Acrylic your coach approved", "Polycarbonate (Lexan)", "Cardboard"], "answer": 2, "why": "Polycarbonate cuts badly and gives off harmful fumes. Your coach decides which materials are allowed.", "hint": "It gives off harmful fumes."}, {"q": "Why measure the sheet thickness?", "options": ["So the CAD matches the real part, and slots fit", "It’s required for export", "To pick a color", "You don’t need to"], "answer": 0, "why": "Nominal thickness is rarely exact. Measured numbers make the CAD and the fits match reality.", "hint": "Same lesson as calipers in Week 1."}]</script></div>
-<p class="sources"><strong>Sources:</strong> VEX Library (kb.vex.com) for V5 hardware facts; Onshape Help and the Onshape blog “Using the VEX IQ and VEX V5 Parts Libraries” for Onshape steps. Main course: Onshape Learning Center, <em>CAD for Robotics Competitions</em>. TinkerCAD Help Center for SVG export; FLUX Help Center for Beam Studio; Dremel LC40 FAQ. Game rules: always the current V5RC game manual. See <a href="v5-facts.html">V5 Quick Facts</a>.</p>
+<div class="quiz"><script type="application/json">
+[
+  {
+    "q": "A laser-cut hole comes out...",
+    "options": [
+      "Smaller than drawn",
+      "Bigger than drawn, by the kerf",
+      "Exactly as drawn",
+      "Square"
+    ],
+    "answer": 1,
+    "why": "The beam removes material from the hole’s edge, so the hole grows by the kerf.",
+    "hint": "Holes grow, parts shrink."
+  },
+  {
+    "q": "You need a 0.170 in hole and the kerf is 0.008 in. What do you draw?",
+    "options": [
+      "0.178 in",
+      "0.170 in",
+      "0.162 in",
+      "0.008 in"
+    ],
+    "answer": 2,
+    "why": "Drawn = needed − kerf = 0.170 − 0.008 = 0.162 in.",
+    "hint": "Subtract the kerf."
+  },
+  {
+    "q": "Which lab machine does the coach use for Delrin or polycarbonate?",
+    "options": [
+      "Dremel LC40",
+      "Flux Ador",
+      "X-Carve",
+      "Either laser"
+    ],
+    "answer": 2,
+    "why": "Use the X-Carve for these materials under the lab procedures. The Dremel LC40 manual lists both Delrin and polycarbonate as prohibited.",
+    "hint": "Check the material and machine guide."
+  },
+  {
+    "q": "Why measure the sheet thickness?",
+    "options": [
+      "So the CAD matches the real part, and slots fit",
+      "It’s required for export",
+      "To pick a color",
+      "You don’t need to"
+    ],
+    "answer": 0,
+    "why": "Nominal thickness is rarely exact. Measured numbers make the CAD and the fits match reality.",
+    "hint": "Same lesson as calipers in Week 1."
+  }
+]
+</script></div>
+
+<h2 id="module5-homework">Homework and reference</h2>
+<details class="transcript">
+  <summary>Weeks 12–13 homework and coaching resources</summary>
+<div class="card card--learn"><p class="card__title"><span class="ic" aria-hidden="true">🎓</span> Homework · Weeks 12–13</p><p>Do these lessons at home, before that week’s build sessions. Class time is for applying them to our V5 robots. Full schedule: <a href="calendar.html">Semester calendar</a>.</p><ul><li><strong>Week 12:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-manufacturing" target="_blank" rel="noopener">Manufacturing</a> · Lesson 2: 2D Cutting (Laser)</li><li><strong>Week 13:</strong> <a class="ext" href="https://learn.onshape.com/learn/article/cad-for-robotics-manufacturing" target="_blank" rel="noopener">Manufacturing</a> · Lesson 3: CNC Routing and Milling (required: our X-Carve cuts Delrin and polycarbonate)</li></ul><p><strong>When a lesson asks you to copy its Onshape document, use this one:</strong></p><ul><li>Manufacturing: <a class="ext" href="https://cad.onshape.com/documents/a56427ed51d033776d73ebe3/w/577da1c52961a3cdf7ee24db/e/d9dd58eacc3477d093ee6da2" target="_blank" rel="noopener">Manufacturing lesson document</a></li></ul><p class="cad-note">Sign in to the Onshape Learning Center with your DUSD Onshape account so your progress saves.</p></div>
+<div class="card card--tip"><p class="card__title"><span class="ic" aria-hidden="true">💬</span> Build-session opener (5 minutes)</p><p>Start the week’s first build session by talking through these, from Onshape’s unit guides. If you can’t answer them, finish the homework first.</p><ul><li><strong>2D Cutting (Laser)</strong><ul><li>What materials will we use for prototypes? For competition parts?</li><li>What parts should we make on the laser?</li><li>What materials can you NEVER put in a laser?</li></ul></li><li><strong>CNC Routing and Milling</strong><ul><li>What kinds of parts suit a CNC router? A mill?</li><li>Which of our parts go on the X-Carve instead of the laser, and why?</li></ul></li></ul></div><p>Review unfamiliar tools and file formats in the <a href="glossary.html">Onshape glossary</a>.</p>
+<details class="transcript"><summary>Extra Onshape Learning Center course</summary><ul><li><a class="ext" href="https://learn.onshape.com/courses/designing-for-digital-fabrication-in-onshape" target="_blank" rel="noopener">Designing for Digital Fabrication in Onshape</a></li></ul></details>
+  <ul>
+    <li><a href="https://www.youtube.com/watch?v=C8UOCrwr7Ao">Sheet material in Onshape</a> · Afshin Engineers · optional</li>
+    <li><a href="https://www.youtube.com/playlist?list=PL97IZXQ17KZ9TGEOv-dDAI1U2v2Zy2kHZ">FLUX Beam Studio lessons</a> · Lessons 4-4 through 4-7 cover imports, layers, settings, and preview.</li>
+    <li><a href="https://spartandesign.github.io/model-and-make/lab-printers.html">3D printer lab guide</a> · <a href="https://spartandesign.github.io/model-and-make/lab-filament.html">Filament guide</a></li>
+  </ul>
+</details>
+<details class="transcript">
+  <summary>Watch the narrated cut plate overview</summary>
+  <figure class="video">
+    <video controls preload="metadata" playsinline poster="media/rc5-plates-poster.jpg" aria-label="Cut plates overview with on-screen captions">
+      <source src="media/rc5-plates.mp4" type="video/mp4">
+      Your browser can’t play this video. <a href="media/rc5-plates.mp4">Download the cut plate overview</a>.
+    </video>
+    <figcaption>Cut plates overview, about 1 minute. Captions are built into the video.</figcaption>
+  </figure>
+  <details class="transcript"><summary>Read the cut plate overview transcript</summary><p>Flat parts like mounting plates, spacers, and guards are fast to make on a laser cutter. Your coach decides which materials go in the laser. Never laser polycarbonate. It cuts badly and gives off harmful fumes. And check the current game manual for which materials are allowed on the robot. The beam burns away a thin strip called the kerf, so a laser cut hole comes out a little bigger than you drew it. Draw the hole smaller, by the kerf. For example, point one seven zero minus point zero zero eight is point one six two. Caliper the sheet in three spots and use the average. Then extrude your plate to that measured thickness, so the CAD matches the real part. For the Ador, right-click the flat face and export a D X F. Beam Studio opens it. The LC40 takes S V G or P D F, so export a one-to-one drawing as a P D F. Your coach runs the laser.</p></details>
+</details>
+<details class="transcript">
+  <summary>Listen to the Module 5 lesson overview</summary>
+  <div class="listen" data-src="media/rc5-plates-listen.mp3" data-min="3" data-label="Module 5 lesson overview"></div>
+  <details class="transcript">
+    <summary>Read the lesson overview</summary>
+    <p>Flat parts such as mounting plates, spacers, and sensor guards are good projects for a laser cutter. The coach chooses the material and machine. Keep polycarbonate out of the laser and check the current game manual before using a part on the robot.</p>
+    <p>Kerf is the material removed by the laser. Subtract the measured kerf from the finished hole diameter you need. Test it on a coupon first. Measure the sheet thickness in three places and use the average. Place the hole centers on the pitch, draw the holes at the calculated size, and extrude the plate to match the stock. Fit the plate in your robot assembly and check for interference.</p>
+    <p>Export the flat face as a DXF for the Ador, or export a 1:1 drawing with just the plate and holes as a PDF for the LC40. Module 6 shows a TinkerCAD SVG option for simple plates. Your coach checks the file size before cutting. Record the thickness, kerf, drawn and finished hole sizes, and screw fit. Photograph the plate on the robot if it’s fitted.</p>
+  </details>
+</details>
+<p class="sources"><a href="v5-facts.html">V5 Quick Facts</a> · <a href="https://cad.onshape.com/help/Content/File/exporting_files.htm">Onshape export help</a> · <a href="https://manuals.vex.com/v5/">Current V5RC game manual</a></p>
 </article>
 <nav class="pager" id="pager" aria-label="Chapter navigation"></nav>
 </main></div>
