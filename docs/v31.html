@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V31 two-speed drivetrain · Team 2822 | Robot CAD</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v31.css"></head>
+<body data-chapter="31">
+<header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
+<span class="topbar__school">Spartan Design Robotics · Team 2822</span><button class="menu-btn" id="menuBtn" aria-label="Toggle contents">Contents</button></div></header>
+<div class="book"><nav class="toc" id="toc" aria-label="Table of contents"></nav>
+<main class="main">
+<section class="hero"><div class="hero__in"><p class="hero__eyebrow">Team 2822 · Build guide 31</p><h1>Two-speed drivetrain</h1>
+<p>Build one rail pair first. Prove the 5:1 reduction and direct drive by hand before copying the gearbox to the other side.</p>
+<a class="cta" href="https://dusd.onshape.com/documents/a3d69409353336931abc7a33/v/a0596473bfd575cc65484aef/e/0cc65af61d51be2b75408c18">02 · Mounting view ↗</a>
+<a class="cta" href="https://dusd.onshape.com/documents/a3d69409353336931abc7a33/v/a0596473bfd575cc65484aef/e/9e6b43543352ccd4010a21e4">01 · Full robot ↗</a></div></section>
+<section class="toc-full prose guide">
+<nav class="jump"><a href="#parts">Bill of materials</a><a href="media/v31/bom.csv" download>Download CSV</a><a href="#map">Hole map</a><a href="#build">Assembly</a><a href="#check">Tests</a><button onclick="window.print()">Print guide</button></nav>
+<figure><a href="media/v31/mounts.jpg"><img src="media/v31/mounts.jpg" alt="V31 mounting view · The blue goal guides mark the front at left. The battery sits at right. The removable valve tray spans the rails behind the red tank."></a><figcaption>V31 mounting view · The blue goal guides mark the front at left. The battery sits at right. The removable valve tray spans the rails behind the red tank.</figcaption></figure>
+<p>Both links open the saved V31 version. Sign in with an account that has document access. Tab 01 still carries the earlier V30 battery label. Use tab 02 to see beneath the rack, then tab 01 for cable and hose paths. Select any screenshot to enlarge it.</p>
+<aside><strong>Before cutting a batch</strong><br>These are CAD dimensions. The wheel and compound couplings, selector collar, final fastener lengths and gauge mount need a sample fit. Have a mentor review the first side and any machining. Record the actual spacers and hardware in the team notebook.</aside>
+<h2 id="map">Read the rail from the goal end</h2>
+<p>Set four 35-hole rails side by side with the front ends flush. Number the first square H1 on every rail. The pitch is ½″. H7 to H11 is four intervals, or 2″. Mark the same holes on both sides even when turning the second gearbox over.</p>
+<figure><a href="media/v31/side.jpg"><img src="media/v31/side.jpg" alt="Side elevation · Follow the wheel, idler, compound, selector, compound, idler and wheel from left to right."></a><figcaption>Side elevation · Follow the wheel, idler, compound, selector, compound, idler and wheel from left to right.</figcaption></figure>
+<div class="stations"><b>07<small>Wheel</small></b><b>11<small>Idler</small></b><b>15<small>Pair</small></b><b>18<small>Slide</small></b><b>21<small>Pair</small></b><b>25<small>Idler</small></b><b>29<small>Wheel</small></b></div>
+<p>From H7 to H29 the wheelbase is 11″. H15 and H21 are each 1½″ from H18. The 35-hole rails are 17½″ long. Check the complete width over screw heads against the team’s 15″ limit.</p>
+<h2 id="build">Build the first side</h2>
+<h3>1 · Lay out the rotating stacks</h3>
+<p>Place the outside rail on the bench with its channel opening outward. Lay the inside rail opposite it. Fit the 2″ front tie at H1. At H7, H11, H15, H21, H25 and H29 use fixed round posts between the webs with screws entering both ends. Leave the inside rail loose until the gear stacks are in place.</p>
+<p>Check each bore on its own post. A wheel or gear must turn without rocking, even with the rail screws tight. Check the wheel’s modeled 0.257″ bore against the actual hub before modifying it. Do not use bore play to correct a tight mesh.</p>
+<h3>2 · Put the outputs and idlers on their posts</h3>
+<p>At H7 and H29 place the stock 36T gear outboard, then the hub spacer and omni toward the center of the robot. Secure gear and wheel together through compatible mounting holes. At H11 and H25 fit a 60T idler. Check that the rollers miss both flanges and that the gear faces overlap across their working width.</p>
+<h3>3 · Couple the two gear banks</h3>
+<p>At both H15 and H21 install a 36T outboard and a 60T inboard. They must turn as a rigid pair around the fixed post. Check that the chosen coupling clears the slider throughout its stroke. Mark a line across the hubs and verify it stays aligned when you restrain the wheel and turn the pair gently.</p>
+<details open><summary>Spacer and gear setup for the first side</summary>
+<p>Measure inward from the inside face of the outer rail. The nominal gear center planes are 0.335″ for the wheel gear, 0.510″ for the idlers and bank 36T, and 1.755″ for the low 60T. The motor input plane lies beyond the inner rail at 2.900″. Use a straightedge to check the overlap.</p>
+<p>The stock-width ½″ bank 36T uses nominal 0.240″, 0.850″ and 0.100″ spacer lengths in order from outside to inside. For a ¼″ bank the first two become 0.365″ and 0.975″. Idlers use 0.360″ and 1.340″. Check the real stack before choosing shims. Preserve a little end float without letting gears drift out of mesh.</p>
+<p>The CAD has an optional width setting for the bank 36T. Measure it and the two motor gears in tab 02 before turning stock. Keep wheel gears full width. The selector model calls for a 0.015″ entry bevel on both sliding gears. Its optional 0.001″ tooth relief is a trial setting. Hand-roll stock teeth first and investigate any tight spot before removing material.</p></details>
+<h3>4 · Install the selector and input gears</h3>
+<p>Support the ⅛″ square shaft at H18. Slide the 36T onto the outer side and the 12T toward the inside with the stepped collar between them as shown. Both gears must rotate with the shaft and slide together freely. Capture the shaft axially. Fit the fixed common 36T on its inboard end.</p>
+<p>Move the slider outward for high and inward for low. Rotate the common input slightly to seat the teeth. Both banks must engage together. If one bank meets tooth tips, check its clocking relative to the other bank before tightening the couplings. Never force engagement.</p>
+<figure><a href="media/v31/shift.jpg"><img src="media/v31/shift.jpg" alt="Looking down at one side · The red cylinder acts toward the outer rail. The three gears just inside the rail form the motor input stage. The slider runs between the two wide gear stacks."></a><figcaption>Looking down at one side · The red cylinder acts toward the outer rail. The three gears just inside the rail form the motor input stage. The slider runs between the two wide gear stacks.</figcaption></figure>
+<h3>5 · Fit the aluminum motor carrier</h3>
+<p>Center a 15-hole 1×3×1 channel on H18. Transfer the H15 and H21 pilots from tab 02 and check the return flanges against both cases. Fit the four carrier pillars, then two 600 RPM motors with ports toward H35. Each drives its own 36T into the common 36T. Keep the motor shafts separate from the coaxial fixed posts. Spin each input by hand before installing motors.</p>
+<h3>6 · Prove both ratios, then mirror</h3>
+<p>Mark the center input and an omni. In high, one input revolution should give one wheel revolution through the 36T to 36T mesh. In low, five input revolutions should give one wheel revolution through the 12T to 60T mesh. The 36T → 60T idler → 36T output preserves that speed. Check both wheels throughout a complete turn.</p>
+<p>At 600 RPM input the theoretical outputs are <strong>600 RPM high</strong> and <strong>120 RPM low</strong>. Record the successful spacer stack and repeat on the opposite side. Mirror the rails and gears, keeping all four motor ports rearward.</p>
+<h2>Join the sides and fit the shifters</h2>
+<figure><a href="media/v31/plan.jpg"><img src="media/v31/plan.jpg" alt="Top view · The two long ties cross the frame at H9 and H27. The cylinders point away from the shared center bridge."></a><figcaption>Top view · The two long ties cross the frame at H9 and H27. The cylinders point away from the shared center bridge.</figcaption></figure>
+<h3>7 · Square the frame</h3>
+<p>Fit the 24-hole rear brace against the inner rails at the battery end. Set the 29-hole braces flat side up over H9 and H27. Use the 2″ risers and 9/16″ stacks at the rails. Attach the 19-hole center bridge below the ties using the center stacks. Compare both diagonals, snug opposite corners in turn and roll all four wheels again.</p>
+<h3>8 · Set the cylinder stops</h3>
+<p>With air disconnected and vented, assemble the clevis ears on the shared bridge. Center each cylinder eye with three ⅛″ spacers and two washers per side of the eye. The modeled pivot is 0.159″ across. A 0.164″ screw can bind. Check for free rotation in the actual eye before tightening.</p>
+<p>Stack four selector plates per side around the collar thrust face. Connect the rod end, install both guides and fit the travel stops. Check that only the collar face takes the push and the shaft turns freely. The modeled stop positions differ by about 0.762″ (19.35 mm). Set the stops by full tooth engagement and clearance of the other pair. Do not drive through the full 25 mm stroke against the gears.</p>
+<h2>Fill the lower compartments</h2>
+<h3>9 · Mount the tank and goal guides</h3>
+<p>Shim the 5×19 tank bed below the inner rails at H6 and H10. Bolt the four ¾″ saddle spacers to the plate, two on each side of the tank. Set the reservoir transversely with its outlet clear and secure it with two ties. Check that neither fitting carries the weight.</p>
+<p>Trace the four guide profiles from tab 02. Check scale against two adjacent holes before cutting. Keep the 3.4″ radius arcs concentric. Mount upper and lower tabs at H2 and H3, then link each pair with two 1″ standoffs at the H2 and H4 stations. Test a goal against both levels and check the tank stays clear.</p>
+<h3>10 · Attach the valve plate</h3>
+<p>Set four 2″ posts on the inner flanges at H11 and H14. Transfer the four tie slots to the second 5×19 plate. Secure the solenoid with two ties and restrain the three tees individually. Label supply, A and B before fitting the plate. Keep its four top fasteners accessible.</p>
+<figure><a href="media/v31/underside.jpg"><img src="media/v31/underside.jpg" alt="Underside · The long flat bars support the forward tracking pod at the rear. The short bars carry the lateral pod at 90°. The front tank bed is at left."></a><figcaption>Underside · The long flat bars support the forward tracking pod at the rear. The short bars carry the lateral pod at 90°. The front tank bed is at left.</figcaption></figure>
+<h3>11 · Install both Leafspring pods</h3>
+<p>Build two modules from the <a href="https://cad.onshape.com/documents/7460ce36cf63930672e2061e/w/816b75a7b932d3d001a01b40/e/6a854d4664a2247827ea086d">2654E Echo Leafspring CAD</a>. Use the V31 underside for the mounting changes. Fit the 19-hole bars under H33 and H35 for forward tracking. Attach the 4-hole bars at H28 and H31 for lateral tracking. Orient the wheels by rolling direction.</p>
+<p>Check the modeled 0.530″ plug relief before trimming the pod channel. Plug in the sensors and flex each pod through ⅛″. Confirm the cables stay slack, both wheels return to the floor and no bracket drags.</p>
+<h3>12 · Check the battery service path</h3>
+<p>Mount four 1½″ posts at H30 and H32. Center the rear 5×19 shelf over them. Bolt the two clips along H31, eight hole intervals apart. Snap in the battery, leave a service loop in the 500 mm lead and secure the cable clear of the pods. Unplug, release and lift the battery out. Repeat with the rack fitted. Check for at least ⅛″ to unrelated surrounding parts throughout removal and pod movement.</p>
+<h2>Connect the test rack</h2>
+<figure><a href="media/v31/rack.jpg"><img src="media/v31/rack.jpg" alt="Full V31 version · Use tab 01 for the upper rack, rear battery service loop, radio and pneumatic routing. The gauge face represents reserved space."></a><figcaption>Full V31 version · Use tab 01 for the upper rack, rear battery service loop, radio and pneumatic routing. The gauge face represents reserved space.</figcaption></figure>
+<h3>13 · Wire one device at a time</h3>
+<p>Fit the four 5×22 plates on ⅜″ spacers over the cross ties. Use the Brain flanges, mount the inertial sensor rigidly and leave the radio raised clear of metal. Label both ends of each cable. Secure the loom away from gears, piston rods and sharp edges.</p>
+<p><strong>Suggested port map</strong> — use Smart 1 and 2 for left motors, 9 and 10 for right motors, 5 for forward tracking, 6 for lateral tracking, 7 for inertial and 21 for radio. Use three-wire A for the valve driver. Match the program to the labels before powering on.</p>
+<h3>14 · Trace the air paths</h3>
+<p>With the reservoir empty, route 4 mm tube from the tank to the supply tee. Branch to the gauge and to the shutoff, then the regulator and solenoid P supply. Confirm the actual gauge bracket, readable face and hand access to the shutoff before cutting hose.</p>
+<p>Run A to one tee and both matching cylinder ends. Run B to the other tee and both opposite ends. Match ends by rod or cap, even though the cylinders are mirrored. Check unused supply ports and driver orientation against the <a href="https://kb.vex.com/hc/en-us/articles/17193212326036-Example-V5-Pneumatics-Kit-Configurations">VEX pneumatic diagrams</a>. Leave room for each tube to bend and the valve tray to come out.</p>
+<h2 id="check">Bench sign-off</h2>
+<aside>Support the chassis with all four wheels clear. Disconnect power and vent stored air before adjusting hardware. Keep hands clear during powered tests. Stop on any bind or leak.</aside>
+<label><input type="checkbox"> With motors uncoupled, both sides pass the one-turn and five-turn checks. Neither ratio locks the other mesh.</label>
+<label><input type="checkbox"> With drive disabled, cycle the valve under mentor supervision. Both selectors seat together without rubbing. Label which command gives low.</label>
+<label><input type="checkbox"> Run each side slowly, stop fully, shift and repeat. Compare output turns at the same commanded speed. High should be about five times low.</label>
+<label><input type="checkbox"> Check wire and tube clearance at both stops. Remove and refit the battery, then verify gauge visibility and shutoff access.</label>
+<label><input type="checkbox"> Roll forward, then sideways. Confirm the expected tracking sensor responds each time. Check floor clearance under load and record results.</label>
+<h2 id="parts">Bill of materials · one robot</h2>
+<p><a href="media/v31/bom.csv" download>Download inventory CSV</a> or print this page. Checks on this page reset on reload. Counts include both sides. Rack items complete the test setup. Pod internals are counted as assembled modules. Screw quantities in the notes belong to that row. Verify fit items before ordering.</p>
+<p><strong>Gear bin totals</strong> — 16 × 36T, 8 × 60T and 2 × 12T. Sort by job before changing any widths.</p>
+<h3>Frame</h3><label class="pick"><input type="checkbox"><b>4</b><span><strong>1×2×1 aluminum C-channel · 35 holes</strong><small>Two 17½″ rails per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>2</b><span><strong>1×2×1 · 29 holes</strong><small>Top cross ties at H9 and H27</small></span></label>
+<label class="pick"><input type="checkbox"><b>1</b><span><strong>1×2×1 · 24 holes</strong><small>Rear cross brace</small></span></label>
+<label class="pick"><input type="checkbox"><b>1</b><span><strong>1×2×1 · 19 holes</strong><small>Shared cylinder bridge along the centerline</small></span></label>
+<label class="pick"><input type="checkbox"><b>2</b><span><strong>1×3×1 · 15 holes · 276-4359</strong><small>Inboard motor carriers. Check flange trim and two Ø0.616″ pilots each against motors.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4 + 4</b><span><strong>2″ threaded risers + 9/16″ outer stacks</strong><small>At H9 and H27. Stage six ⅞″ top screws and four ¼″ foot screws. Add two 9/16″ center stacks. Each stack uses ½″ + 1/16″.</small></span></label>
+<label class="pick"><input type="checkbox"><b>8</b><span><strong>1½″ carrier pillars</strong><small>Four per motor carrier</small></span></label>
+<h3>Drive</h3><label class="pick"><input type="checkbox"><b>4</b><span><strong>2.75″ omni · 276-8106</strong><small>H7 and H29. Model shows Ø0.257″ wheel clearance bore.</small></span></label>
+<label class="pick"><input type="checkbox"><b>14</b><span><strong>2″ round threaded standoffs · ¼″ OD · #8-32</strong><small>McMaster style. Twelve fixed gear posts plus two H1 ties. Provide 28 end screws including four 5/16″ nose screws.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4</b><span><strong>Stock HS 36T wheel gears</strong><small>One per omni. Stage four wheel-to-gear attachment sets.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4</b><span><strong>HS 60T idlers</strong><small>H11 and H25. Model width ¼″.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4 + 4</b><span><strong>HS 36T + 60T compound pairs</strong><small>H15 and H21. ¼″ low gears. Check 36T width option. Four rigid coupling sets needed.</small></span></label>
+<label class="pick"><input type="checkbox"><b>2 + 2</b><span><strong>HS 36T + 12T sliders</strong><small>H18. Each ¼″ wide. Verify square inserts and sliding fit.</small></span></label>
+<label class="pick"><input type="checkbox"><b>6</b><span><strong>36T input gears</strong><small>Four motor gears and two center gears. Check widths against selected bank and slider.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4</b><span><strong>V5 11 W motors · 276-4840</strong><small>Four blue 600 RPM cartridges and four drive connections. Stage eight motor screws.</small></span></label>
+<label class="pick"><input type="checkbox"><b>2</b><span><strong>⅛″ square selector shafts</strong><small>3.72″ modeled span. Fit bushings and retainers at both rails before final sizing.</small></span></label>
+<label class="pick"><input type="checkbox"><b>14 + 14</b><span><strong>Joint spacer positions per side</strong><small>Six compound, four idler and four wheel positions on each side. Add four hub spacers total. Fit to measured widths.</small></span></label>
+<h3>Shift</h3><label class="pick"><input type="checkbox"><b>2 + 4</b><span><strong>V5 25 mm double-acting cylinders · 276-8642 + elbow fittings · 276-8637</strong><small>Two elbows per cylinder</small></span></label>
+<label class="pick"><input type="checkbox"><b>8</b><span><strong>Selector plates · 276-1110</strong><small>Four per side. Include two guide sets and two sets of stops.</small></span></label>
+<label class="pick"><input type="checkbox"><b>2</b><span><strong>Stepped selector collars</strong><small>Custom interface. Ø0.800″ × 0.030″ thrust flange. Confirm retention on a sample.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4 + 2</b><span><strong>1×2×1 C-channel offcuts</strong><small>Two 2-hole clevis pieces and one 3-hole stop per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>2</b><span><strong>Pivot hardware sets</strong><small>Each includes a screened 1¾″ pivot (276-4999), narrow nut, six ⅛″ spacers and four washers. Check eye fit.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4</b><span><strong>Bridge spacer positions · 0.7875″</strong><small>Eight ⅛″ offsets and four 1½″ through bolts. Verify stack with actual bridge.</small></span></label>
+<h3>Front</h3><label class="pick"><input type="checkbox"><b>2 + 2</b><span><strong>1/16″ polycarbonate guide blanks</strong><small>Two upper 2.625″ × 4.73″ and two lower 2.375″ × 4.73″. Mirror each pair.</small></span></label>
+<label class="pick"><input type="checkbox"><b>4</b><span><strong>1″ round spacers / standoffs</strong><small>Guide links. Stage 16 × 5/16″ screws across links and rail tabs.</small></span></label>
+<h3>Mounts</h3><label class="pick"><input type="checkbox"><b>3</b><span><strong>5×19 perforated aluminum plates</strong><small>One tank bed, one valve plate and one rear battery shelf</small></span></label>
+<label class="pick"><input type="checkbox"><b>4 + 4</b><span><strong>1/16″ tray shims + ¾″ tank saddles</strong><small>Four ⅜″ screws, four 1″ screws, eight nuts and two tank ties</small></span></label>
+<label class="pick"><input type="checkbox"><b>4 + 4</b><span><strong>2″ valve posts + 1½″ shelf posts</strong><small>Use 16 × 5/16″ screws across both trays</small></span></label>
+<label class="pick"><input type="checkbox"><b>1 + 2</b><span><strong>V5 battery + clips · 276-6020</strong><small>Two ⅜″ screws with nuts and one 500 mm power lead</small></span></label>
+<h3>Odometry</h3><label class="pick"><input type="checkbox"><b>2</b><span><strong>Complete Leafspring pod assemblies</strong><small>Each includes one V5 Rotation Sensor, tracking wheel, flexure and pod hardware. Use linked pod CAD.</small></span></label>
+<label class="pick"><input type="checkbox"><b>2 + 2</b><span><strong>1/16″ flat bars, one hole wide</strong><small>19 holes for forward pod, 4 for lateral. Six ¼″ and eight ⅜″ screws plus matching nuts.</small></span></label>
+<h3>Air</h3><label class="pick"><input type="checkbox"><b>1</b><span><strong>200 mL V5 reservoir</strong><small>Include fill valve and outlet fitting</small></span></label>
+<label class="pick"><input type="checkbox"><b>1 + 3</b><span><strong>Double-acting solenoid + tee fittings</strong><small>Two valve ties and three tee ties. Include one driver cable.</small></span></label>
+<label class="pick"><input type="checkbox"><b>1 each</b><span><strong>Gauge, shutoff and regulator</strong><small>Gauge is a space reservation. Match straight fittings and plugs to actual port layout.</small></span></label>
+<label class="pick"><input type="checkbox"><b>11 runs</b><span><strong>4 mm OD tubing</strong><small>Five supply and gauge runs plus six cylinder runs. Cut in place.</small></span></label>
+<h3>Rack</h3><label class="pick"><input type="checkbox"><b>4</b><span><strong>5×22 perforated plates</strong><small>Eight ⅜″ spacers and eight ¾″ screws with nuts</small></span></label>
+<label class="pick"><input type="checkbox"><b>1 + 2</b><span><strong>V5 Brain + long flanges</strong><small>Four ⅝″ screws and nuts for rack attachment</small></span></label>
+<label class="pick"><input type="checkbox"><b>1 each</b><span><strong>Robot Radio and V5 Inertial Sensor · 276-4855</strong><small>Two 2″ radio screws with supports and one 5/16″ sensor screw. Verify clearance.</small></span></label>
+<label class="pick"><input type="checkbox"><b>8</b><span><strong>Smart cables</strong><small>Four motors, two Rotation Sensors, one inertial sensor and one radio</small></span></label>
+<h3>Fit</h3><label class="pick"><input type="checkbox"><b>1 kit</b><span><strong>#8-32 fasteners, locknuts, washers, inserts, collars, shims and cable ties</strong><small>Supplement listed hardware for rail supports, linkage, gear coupling and retention. Count final lengths on first side.</small></span></label>
+</section><nav class="pager" id="pager"></nav></main></div><script src="nav.js"></script></body></html>
