@@ -7,8 +7,9 @@
 
 const BOOK = [
   { unit: "Team builds", chapters: [
+    { n: "400", title: "R4.00 lift, claw & Toggles", file: "r400.html" },
     { n: "85D", title: "R3.85D drivetrain · current", file: "r385d.html" },
-    { n: "93", title: "R3.93 cascade & claw", file: "r393.html" },
+
   ]},
   { unit: "Getting Started", chapters: [
     { n: "GS", title: "Start Here", file: "start-here.html" },
@@ -25,6 +26,7 @@ const BOOK = [
     { n: 7, title: "Subsystem project", file: "module-7.html" },
   ]},
   { unit: "Build archive", chapters: [
+    { n: "93", title: "R3.93 lift & claw · archive", file: "r393.html" },
     { n: "84", title: "R3.84 drivetrain · archive", file: "r384.html" },
     { n: "31", title: "V31 drivetrain · archive", file: "v31.html" },
   ]},
