@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R3.85D two-speed drivetrain · Team 2822 | Robot CAD</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v31.css?v=shaft-views"><style>#exploded{scroll-margin-top:92px}.guide .shaft img{height:auto}.guide .shaft>a:has(img){display:block;margin:8px 0}
+.guide [id]{scroll-margin-top:90px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide .photos figure{display:flex;flex-direction:column;margin:6px 0}.photos figure a{margin:auto}.guide .photos figcaption{min-height:5em}.guide .matrix{overflow:auto}.guide .matrix table{width:100%}.guide .pick small{color:var(--blue-ink)}.guide summary{padding:3px}.guide .pick{grid-template-columns:22px 3.3em 1fr}
+@media(max-width:560px){.photos{grid-template-columns:1fr}.guide .photos figcaption{min-height:0}.guide .pick{grid-template-columns:20px 3em 1fr}.guide .matrix{font-size:.9rem}}
+@media print{.guide iframe,.guide .jump{display:none}.guide .bom{break-inside:auto}.guide details.bom>div{display:block}.guide .shaft{break-inside:avoid}.guide .photos img{max-height:1.6in}}
+</style></head>
+<body data-chapter="85D">
+<header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
+<span class="topbar__school">Spartan Design Robotics · Team 2822</span><button class="menu-btn" id="menuBtn" aria-label="Toggle contents">Contents</button></div></header>
+<div class="book"><nav class="toc" id="toc" aria-label="Table of contents"></nav>
+<main class="main">
+
+<section class="hero"><div class="hero__in"><p class="hero__eyebrow">Team 2822 · Current drivetrain · R3.85D</p>
+<h1>Two speeds on 2″ standoffs</h1>
+<p>Build a four-omni drivetrain with 14 uncut round supports. Start with the frame view to see how the wall riders fit inside the 15″ limit.</p>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/a0231fcea23dea2e5e102ce5">Frame &amp; riders ↗</a>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/63570468bd24e93cf629cf16">120 RPM · Low ↗</a>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/b02188319172f628e5ac43c3">600 RPM · High ↗</a></div></section>
+<section class="toc-full prose guide">
+<nav class="jump"><a href="#riders">Wall riders</a><a href="#spacers">Spacer lengths</a><a href="#build">Build order</a><a href="#exploded">Exploded views</a><a href="#parts">BOM</a><a href="#shift">Shifting</a><a href="#check">Tests</a><button onclick="document.querySelectorAll('.bom').forEach(d=>d.open=true);window.print()">Print guide</button></nav>
+<figure><a href="media/r385d/chassis.webp"><img src="media/r385d/chassis.webp" alt="R3.85D high range · CAD rendering with the goal guides at right. Gold 36T gears drive the blue 60T idlers. The four dark rollers on top are the wall riders."></a><figcaption>R3.85D high range · CAD rendering with the goal guides at right. Gold 36T gears drive the blue 60T idlers. The four dark rollers on top are the wall riders.</figcaption></figure>
+<p>The links open the Onshape workspace and may require team access. The two complete assemblies show static shift positions. The frame tab is labeled R385D2-WallRider-Fit. The <a href="r384.html">R3.84 archive</a> retains the cascade model, 1.900″ supports and earlier spacer stacks.</p>
+<aside><strong>Measure the first side before making the second.</strong> The nominal drivetrain width is <strong>14.919″</strong> across the riders. That leaves 0.081″ total under 15″. Measure over the assembled hardware and repeat after adding subsystems. Each roller extends only 0.0095″ beyond the bridge foot.</aside>
+<h2 id="riders">Fit the wall riders at H4 and H32</h2>
+<p>Use one outer-rail pattern twice. Count four holes from each end of a 35-hole channel. For the shaft map below, H1 is the end opposite the goal guides, at Y −7.500″. The two rider centers are at Y −6.000″ and +8.000″.</p>
+<figure><a href="media/r385d/rider-map.svg"><img src="media/r385d/rider-map.svg" alt="Rider locations at H4 and H32. Offset each pivot 0.125 inches inward from its square hole."></a><figcaption>R3.85D hole map · The inset shows the flange opening enlarged for clarity. Use the dimensions in the CAD for fabrication.</figcaption></figure>
+<div class="photos"><figure><a href="media/r385d/slot.webp"><img src="media/r385d/slot.webp" alt="1 · Flange slot. Offset the screw center 0.125″ inward. The modeled round end is Ø0.182″."></a><figcaption>1 · Flange slot. Extend the square opening 0.125″ inward at the screw center. The modeled round end is Ø0.182″.</figcaption></figure><figure><a href="media/r385d/relief.webp"><img src="media/r385d/relief.webp" alt="2 · Inside web. The rectangular opening clears the locknut at the bend. Keep the surrounding flange intact."></a><figcaption>2 · Inside web. The rectangular opening clears the locknut at the bend. Keep the surrounding flange intact.</figcaption></figure><figure><a href="media/r385d/mounted.webp"><img src="media/r385d/mounted.webp" alt="3 · Top view. The roller sits on the upper flange with a washer on each side of its sleeve."></a><figcaption>3 · Top view. The roller sits on the upper flange with a washer on each side of its sleeve.</figcaption></figure><figure><a href="media/r385d/seat.webp"><img src="media/r385d/seat.webp" alt="4 · Inside view. Check the locknut sits flat and the roller turns freely after tightening."></a><figcaption>4 · Inside view. Check the locknut sits flat and the roller turns freely after tightening.</figcaption></figure></div>
+<ol><li>Set the inner support faces at X ±4.800″ and the outer faces at X ±6.800″. The outside rail edges span 14.700″. Rotate the opposite outer rail 180° in plan so the slots face inward.</li>
+<li>Locate each pivot at X ±6.975″, 0.125″ toward the center from the shifted flange hole. Relative to R3.84, the rail moved 0.100″ out and the pivot moved 0.025″ in. Keep every gear shaft on the original ½″ grid.</li>
+<li>Check the <a href="#ax-rider">roller stack</a> on one rail. The CAD relief uses a 0.348″-wide window along the web, from Z −3.018″ to −2.811″. Its cutter spans |X| 6.780″–6.900″. These are model coordinates. Verify the local bend and remaining metal on a sample before modifying both rails.</li>
+<li>Hold a straightedge against the two rollers on each side. Check that the bridge foot clears, the rollers spin and the screws cannot slide sideways in their slots.</li></ol>
+<h2 id="spacers">Spacer lengths for one side</h2>
+<p>Leave all 2.000″ × ¼″ OD round standoffs uncut. Each rail pair gets six gear posts and one end tie. Read from the outer rail toward the middle of the robot. Each row is used twice per side.</p>
+<div class="matrix"><table><thead><tr><th>Station</th><th>Outside</th><th>Between parts</th><th>Inside</th></tr></thead><tbody>
+<tr><th><a href="#ax-wheel">Wheel</a></th><td>0.165″</td><td>0.065″ to hub</td><td>0.250″</td></tr>
+<tr><th><a href="#ax-idler">Idler</a></th><td>0.360″</td><td>Single gear</td><td>1.340″ sleeve</td></tr>
+<tr><th><a href="#ax-bank">Compound</a></th><td>0.240″</td><td>0.850″</td><td>0.100″</td></tr>
+</tbody></table></div>
+<p>Only the outside spacer in each row gains 0.100″ from R3.84. The <a href="#ax-guide">fork guide</a> also gains a 0.100″ spacer between the foot and nut. Its 0.176″ bore fits a guide screw. Keep it separate from the 0.100″ compound spacer that fits a ¼″ post.</p>
+<h2 id="build">Build one side first</h2>
+<p>Number both rails from the same end. Wheel centers are 11″ apart. The intermediate pairs sit 1½″ on either side of the selector.</p>
+<div class="stations"><b>07<small>Wheel</small></b><b>11<small>Idler</small></b><b>15<small>Pair</small></b><b>18<small>Slide</small></b><b>21<small>Pair</small></b><b>25<small>Idler</small></b><b>29<small>Wheel</small></b></div>
+<ol>
+<li><strong>Square the frame.</strong> Align the inner rails and both 29-hole cross braces. Fit the two end ties at H35. On the upper brace, point the flanges up. At each of the four seats, pass the ⅞″ screw through the web, ½″ spacer, guide and inner rail into the retained nut. Use X ±4.500″ and Y 8.500″ and 9.000″ for the four seats. Check that the guide sits flat and the nut locks.</li>
+<li><strong>Fit the wheels at H7 and H29.</strong> Couple each 36T output to its omni. Check the 11″ wheelbase and align each gear face with its idler before locking the axial position.</li>
+<li><strong>Install free 60T idlers at H11 and H25.</strong> Turn each wheel by hand. The idler must rotate freely after the support hardware is tight.</li>
+<li><strong>Build the compounds at H15 and H21.</strong> Key a 36T and a 60T to each shaft. The outer 36T drives the idler in both ranges. Mark both gears across the hub so you can spot slipping.</li>
+<li><strong>Fit the selector at H18.</strong> Center it 1½″ from each compound. Line up the 12T with both 60T gears at low and the 36T with both 36T gears at high. Check the disengaged pair clears at each stop.</li>
+<li><strong>Mirror and connect.</strong> Repeat from the same front datum. Check the two selectors travel in opposite axial directions together. Verify both stops before fitting upper mechanisms that restrict access.</li>
+</ol>
+
+<h2 id="shafts">Follow the power through each side</h2>
+<p>Two motor gears turn the common 36T on H18. The sliding pair on that shaft selects the ratio. The front and rear compounds each drive a 60T idler and a 36T wheel gear.</p>
+<div style="overflow:auto"><table><thead><tr><th>Range</th><th>① Input</th><th>② Compound</th><th>③ Idler</th><th>④ Wheel</th></tr></thead><tbody>
+<tr><th>Low</th><td>12T</td><td>60T drives shared 36T</td><td>60T</td><td>36T · 120 RPM</td></tr>
+<tr><th>High</th><td>36T</td><td>36T drives directly</td><td>60T</td><td>36T · 600 RPM</td></tr></tbody></table></div>
+<p>At a nominal 600 RPM input, low gives 600 × 12/60 = 120 RPM and high gives 600 × 36/36 = 600 RPM. From H18 to a wheel, three external meshes reverse rotation. The preceding motor mesh adds one more reversal. Actual speed depends on load.</p>
+
+<section id="exploded"><h2>Exploded views · shaft order</h2>
+<p>For the horizontal shafts, start on the outside of the right rail and read toward the robot center. Mirror that order on the left. H7 and H29 use the same stack, as do the two idlers and the two compound pairs. Read the wall rider vertically from screw head to nut and the cylinder pivot across the bridge.</p>
+<nav class="shaft-links" aria-label="Exploded views"><a href="#ax-rider">Wall rider</a><a href="#ax-wheel">Geared omni</a><a href="#ax-idler">Free idler</a><a href="#ax-bank">Compound pair</a><a href="#ax-input">Motor input</a><a href="#ax-selector">Sliding selector</a><a href="#ax-bearing">Bearing screws</a><a href="#ax-guide">Fork guides</a><a href="#ax-clamp">Fork clamp</a><a href="#ax-rod">Cylinder rod</a><a href="#ax-pivot">Cylinder pivot</a></nav>
+<p>Each white view is an exploded rendering of the CAD solids used in R3.85D. The pale blue drawing below it uses the same numbers. Select either image to enlarge. Colors and gaps aid identification. Rail sections are cropped, and a support shown below a row belongs to that same stack. Count shared hardware only once.</p>
+<aside><strong>Leave the posts uncut.</strong> Each axle below uses one 2.000″ post between the rails. The dimensions are modeled lengths. Verify end play, coupling and retention on a sample before building the other side.</aside>
+<article class="shaft" id="ax-rider"><h3>H4 + H32 · screw head down to nut · Wall rider</h3>
+<a href="media/r385d/rider-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/rider-cad.webp" alt="Exploded CAD view of wall rider with 6 numbered groups"></a>
+<a href="media/r385d/rider.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/rider.svg" alt="Wall rider schematic, ordered as listed below"></a>
+<ol><li>Screw head</li><li>0.032″ top washer</li><li>Roller + 0.278″ sleeve</li><li>0.032″ lower washer</li><li>Offset flange slot</li><li>Locknut in web relief</li></ol>
+<p>Seat the sleeve inside the roller. Both washers bear on the sleeve. Check the roller spins freely and the nut sits flat without shifting the axle in the slot.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-wheel"><h3>H7 + H29 · Geared omni</h3>
+<a href="media/r385d/wheel-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/wheel-cad.webp" alt="Exploded CAD view of geared omni with 9 numbered groups"></a>
+<a href="media/r385d/wheel.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/wheel.svg" alt="Geared omni schematic, ordered as listed below"></a>
+<ol><li>Outer screw head</li><li>Outer rail web</li><li>0.165″ outer spacer</li><li>36T HS wheel gear · ½″</li><li>0.065″ hub spacer</li><li>2.75″ omni · 276-8106</li><li>0.250″ inner spacer</li><li>Inner rail web</li><li>Inner screw head</li></ol>
+<p>Keep the 0.165″ spacer against the outer rail and the 0.065″ spacer against the hub. The longest spacer goes between the wheel and the inner rail. Confirm the hub coupling turns the wheel with the gear and clears both rails.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-idler"><h3>H11 + H25 · Free idler</h3>
+<a href="media/r385d/idler-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/idler-cad.webp" alt="Exploded CAD view of free idler with 7 numbered groups"></a>
+<a href="media/r385d/idler.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/idler.svg" alt="Free idler schematic, ordered as listed below"></a>
+<ol><li>Outer screw head</li><li>Outer rail web</li><li>0.360″ spacer</li><li>60T idler · ¼″ face</li><li>1.340″ thin-wall sleeve</li><li>Inner rail web</li><li>Inner screw head</li></ol>
+<p>The long sleeve faces the robot center. Tighten the support, then spin the idler. Check for drag against the sleeve and contact with neighboring teeth.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-bank"><h3>H15 + H21 · Compound pair</h3>
+<a href="media/r385d/bank-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/bank-cad.webp" alt="Exploded CAD view of compound pair with 9 numbered groups"></a>
+<a href="media/r385d/bank.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/bank.svg" alt="Compound pair schematic, ordered as listed below"></a>
+<ol><li>Outer screw head</li><li>Outer rail web</li><li>0.240″ spacer</li><li>36T gear · ½″ face</li><li>0.850″ center spacer</li><li>60T gear · ¼″ face</li><li>0.100″ spacer</li><li>Inner rail web</li><li>Inner screw head</li></ol>
+<p>The 36T faces out toward the idler. The 60T faces in toward the low pinion. Mark both hubs and check they turn together. The CAD motion assumes a rigid connection. A plain round post alone cannot lock the gears together. Verify the key or coupling before cutting hardware.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-input"><h3>H15 + H21 · inboard · Motor input</h3>
+<a href="media/r385d/input-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/input-cad.webp" alt="Exploded CAD view of motor input with 4 numbered groups"></a>
+<a href="media/r385d/input.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/input.svg" alt="Motor input schematic, ordered as listed below"></a>
+<ol><li>Inner rail · reference</li><li>Motor 36T · ½″ face</li><li>Aluminum motor carrier</li><li>V5 drive motor</li></ol>
+<p>Follow the motor shaft through the carrier to the gear. It stops short of the inner rail. It shares a centerline with the compound support but remains separate. Mesh the motor gear with part 8 of the selector.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-selector"><h3>H18 · Sliding selector</h3>
+<a href="media/r385d/selector-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/selector-cad.webp" alt="Exploded CAD view of sliding selector with 8 numbered groups"></a>
+<a href="media/r385d/selector.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/selector.svg" alt="Sliding selector schematic, ordered as listed below"></a>
+<ol><li>Outboard 276-8023 bearing</li><li>Outer rail web</li><li>Sliding 36T + insert</li><li>Stepped collar</li><li>Sliding 12T + insert</li><li>0.120″ inboard bushing</li><li>Inner rail web</li><li>Common 36T + insert</li></ol>
+<p>Seat each insert inside its gear. Point the broad collar flange toward the 12T. Parts 3–5 translate together by 0.762″ from high to low. Part 8 stays inboard. Check the square shaft slides freely through both positions.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-bearing"><h3>H17 + H19 · H18 support · Bearing screws</h3>
+<a href="media/r385d/bearing-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/bearing-cad.webp" alt="Exploded CAD view of bearing screws with 4 numbered groups"></a>
+<a href="media/r385d/bearing.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/bearing.svg" alt="Bearing screws schematic, ordered as listed below"></a>
+<ol><li>Outer nut</li><li>Same H18 bearing</li><li>Outer rail web</li><li>Mounting screw · head inside</li></ol>
+<p>Install a screw through each end hole from inside the rail. Keep the center hole clear for the H18 shaft. This shows one fastening point. Repeat at the opposite end of the same bearing.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-guide"><h3>H17 + H19 · upper row · Fork guides</h3>
+<a href="media/r385d/guide-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/guide-cad.webp" alt="Exploded CAD view of fork guides with 7 numbered groups"></a>
+<a href="media/r385d/guide.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/guide.svg" alt="Fork guides schematic, ordered as listed below"></a>
+<ol><li>Guide screw head</li><li>Bridge foot web</li><li>0.100″ guide spacer · 0.176″ bore</li><li>Guide nut</li><li>Four ⅛″ spacers</li><li>Stop washer · 1/32″</li><li>Four 276-1110 plates</li></ol>
+<p>Build two parallel guides per side above the bearing screws. Both pass through the same four plates. The washer sits next to the moving stack. Test for free travel with both screws tight.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-clamp"><h3>Above H18 · center hole · Fork clamp</h3>
+<a href="media/r385d/clamp-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/clamp-cad.webp" alt="Exploded CAD view of fork clamp with 3 numbered groups"></a>
+<a href="media/r385d/clamp.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/clamp.svg" alt="Fork clamp schematic, ordered as listed below"></a>
+<ol><li>Clamp bolt</li><li>Shared four-plate stack</li><li>Clamp nut</li></ol>
+<p>Join the plates through the middle hole. Leave both side holes free for the guides and the top hole free for the rod. Center the bottom tab in the collar groove.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-rod"><h3>Above H18 · top hole · Cylinder rod</h3>
+<a href="media/r385d/rod-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/rod-cad.webp" alt="Exploded CAD view of cylinder rod with 4 numbered groups"></a>
+<a href="media/r385d/rod.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/rod.svg" alt="Cylinder rod schematic, ordered as listed below"></a>
+<ol><li>Outer rod nut</li><li>Shared four-plate stack</li><li>Inner rod nut</li><li>276-8642 cylinder body</li></ol>
+<p>Start the inner nut on the rod, pass the rod through the upper hole and install the outer nut. Set the nuts so both gear positions engage fully without pushing the fork against a rotating gear face.</p><a href="#exploded">All shaft views ↑</a></article>
+<article class="shaft" id="ax-pivot"><h3>Center bridge · across the clevis · Cylinder pivot</h3>
+<a href="media/r385d/pivot-cad.webp"><img loading="lazy" width="2160" height="760" src="media/r385d/pivot-cad.webp" alt="Exploded CAD view of cylinder pivot with 9 numbered groups"></a>
+<a href="media/r385d/pivot.svg"><img loading="lazy" width="1120" height="232" src="media/r385d/pivot.svg" alt="Cylinder pivot schematic, ordered as listed below"></a>
+<ol><li>Pivot screw head</li><li>First clevis ear</li><li>Three ⅛″ spacers</li><li>Two 1/32″ washers</li><li>Cylinder rear eye</li><li>Two 1/32″ washers</li><li>Three ⅛″ spacers</li><li>Second clevis ear</li><li>Narrow nut</li></ol>
+<p>Read from the screw head toward the nut. Keep a pair of washers against each side of the eye. Check that the cylinder pivots without binding before connecting air.</p><a href="#exploded">All shaft views ↑</a></article>
+</section>
+<h2 id="parts">Bill of materials · one drivetrain</h2>
+<p><a href="media/r385d/parts.csv" download>Download the complete BOM (CSV)</a> · <a href="media/r385d/checks.zip" download>Download the CAD checks (ZIP)</a></p>
+<p>The list covers all 297 modeled component instances, including 26 gears. Count a cylinder and its included rod as one purchase. The two gear ranges share the same hardware. The CSV source keys identify frame parts (f), selector parts (p), wheels (w) and numbered source components.</p>
+<p>Confirm coupling and retention hardware, motor fasteners, thread engagement and actual spacer fit on one side. Electronics, air supply, tubing, fittings and the lift are outside this drivetrain BOM.</p>
+<details class="bom" open><summary>Frame and supports</summary><div>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>35-hole outer C-channels · 1×2×1<small>Identical modified rails, one rotated 180°</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>35-hole inner C-channels · 1×2×1<small>Keep support faces at X ±4.800″</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>29-hole aluminum cross braces<small>14.500″ each. Upper flanges face up.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 14</b><span>2″ McMaster-Carr round standoffs<small>¼″ OD, #8-32 ends. Twelve gear posts and two ties. Leave uncut.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 24</b><span>Gear-post end screws · #8-32<small>Two per post. CAD shows the heads. Check actual thread depth.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Tie end screws · #8-32<small>Two per tie. Check 5/16″ length at fit-up.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>½″ nylon spacers · 275-1066-004<small>Upper cross brace</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>⅞″ star screws<small>Upper brace through spacers and guide</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Upper brace nuts<small>Retained at inner rails</small></span></label>
+</div></details>
+<details class="bom" open><summary>Wall riders</summary><div>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Roller · 0.969″ OD<small>One at each end of both outer rails</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Roller sleeve · 0.300″ OD<small>0.278″ long, inside the roller</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Rider screw<small>Head on top. Check ⅝″ under-head length.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Rider locknut<small>Seat in the web relief</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 8</b><span>0.032″ washers · ⅜″ OD<small>Above and below each roller</small></span></label>
+</div></details>
+<details class="bom" open><summary>Wheels and 26 gears</summary><div>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>2.75″ omni wheels · 276-8106<small>H7 and H29, two per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>36T wheel gears · ½″<small>Couple to the omni hubs</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>60T idlers · ¼″<small>Free rotation</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>36T intermediate gears · ½″<small>Outer half of each compound</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>60T intermediate gears · ¼″<small>Inner half, locked to the 36T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>36T motor gears · ½″<small>One per motor</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>36T common gears · ¼″<small>Inside H18, fixed axial position</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>36T selector gears · ¼″<small>High range</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>12T selector gears · ¼″<small>Low range</small></span></label>
+</div></details>
+<details class="bom" open><summary>Axle spacing</summary><div>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.165″ wheel spacers<small>Outside the 36T gear</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.065″ hub spacers<small>Between 36T and wheel</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.250″ wheel spacers<small>Inside, next to rail</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.360″ idler spacers<small>Outside the 60T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>1.340″ thin-wall sleeves<small>Inside the idler</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.240″ compound spacers<small>Outside the 36T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.850″ compound spacers<small>Between 36T and 60T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.100″ compound spacers<small>Inside the 60T, on ¼″ posts</small></span></label>
+</div></details>
+<details class="bom" open><summary>Motors and selector shafts</summary><div>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>V5 11 W motors · 276-4840<small>Use four 600 RPM cartridges</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>15-hole aluminum motor carriers · 1×3×1<small>Match motor pilots to the CAD</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Motor input shafts<small>Separate from the intermediate posts</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Motor shaft interfaces<small>Check retention and drive connection on each motor</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>H18 square shafts<small>3.720″ modeled length. Check before cutting.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 6</b><span>Square inserts<small>One per common, sliding 36T and sliding 12T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>0.120″ inboard bushings<small>Next to the H18 inner rail</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Stepped thrust collars<small>Broad flange toward 12T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Low-profile bearings · 276-8023<small>Center hole at H18, outboard</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Bearing screws<small>Insert from inside the rail</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Bearing nuts<small>Two per bearing</small></span></label>
+</div></details>
+<details class="bom" open><summary>Forks and guides</summary><div>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Five-hole bridge feet<small>Upper guide support</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Bridge foot screws<small>Two per foot</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Bridge foot nuts<small>Two per foot</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Guide screws<small>H17 and H19, upper row</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>0.100″ guide spacers · 0.176″ bore<small>Between foot and nut, one per guide screw</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Guide nuts<small>Between new spacer and four ⅛″ spacers</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 16</b><span>⅛″ guide spacers<small>Four per guide screw</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>1/32″ stop washers<small>Against the sliding plates</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 8</b><span>Selector plates · 276-1110<small>Four shared plates per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Clamp bolts<small>Center hole</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Clamp nuts<small>Center hole</small></span></label>
+</div></details>
+<details class="bom" open><summary>Cylinders and pivots</summary><div>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>V5 25 mm cylinders · 276-8642<small>One per side. Each includes its rod.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Cylinder rods · included<small>Modeled separately for travel. Do not purchase again.</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Rod nuts<small>Two per cylinder</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 1</b><span>19-hole cylinder bridge<small>Centerline</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Two-hole clevis sections<small>Two per pivot</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Pivot screws<small>Check eye clearance and usable length</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>Narrow pivot nuts<small>One per pivot</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 12</b><span>⅛″ pivot spacers<small>Three on each side of the eye</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 8</b><span>1/32″ pivot washers<small>Two on each side of the eye</small></span></label>
+</div></details>
+<details class="bom" open><summary>Goal guides</summary><div>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>1/16″ polycarbonate guide halves<small>Upper and lower pairs</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>1″ guide standoffs<small>Between guide layers</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 8</b><span>Guide standoff screws<small>Two per standoff</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Lower guide screws<small>Through the rail flange</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Lower guide nuts<small>Retain lower guide</small></span></label>
+</div></details>
+<h2 id="shift">Check both shift stops</h2>
+<p>Compare the high and low tabs. Both selectors move inward 0.762″ for low. The nominal neutral interval is 0.35675″–0.53175″. These imported tabs have no live gear mates. Use the inherited R3.84 tooth profiles below to explore why entry can block even when the end positions fit.</p>
+<p>Choose each ratio and try <strong>Aligned</strong> and <strong>Tip to tip</strong>. <a href="media/r385d/shift.html">Open the tooth test full screen →</a></p>
+<iframe loading="lazy" title="Tooth alignment for the R3.85D selector" style="width:100%;height:680px;border:1px solid var(--soft-line);border-radius:12px" src="media/r385d/shift.html"></iframe>
+<h2 id="check">What passed in CAD</h2>
+<p>Source-solid checks found zero common volume in 950 indexed gear-pair checks and 140 selector checks across five positions. The swept selector bounds cleared the frame by at least 0.13975″. The smallest sampled tooth-profile gap across 20 meshes and 297,620 angular samples was about 0.00094″.</p>
+<p>That gap does not establish real backlash or reliable entry under load. The rider-to-rail checks cleared. The model still shows small contacts at screw threads and washer seats. Check these on the bench. No full-robot clearance or powered shift is certified.</p>
+<h3>Bench sign-off</h3>
+<label><input type="checkbox"> Confirm width under 15″ over all hardware. Check rider projection, slot retention and free wheel movement.</label>
+
+<label><input type="checkbox"> Support the drivetrain, disconnect power and isolate stored air. Hand-turn each input and check that both wheels track together without hub slip.</label>
+<label><input type="checkbox"> With torque removed, shift high → neutral → low and back. If entry blocks, back off and re-index by hand. Never force the teeth.</label>
+<label><input type="checkbox"> Keep hands clear during powered testing. Run slowly off the ground in both directions. Confirm one wheel turn per five input turns in low and one per turn in high.</label>
+<label><input type="checkbox"> Log current, missed shifts and any shaft movement. Inspect all four brace seats and resolve binding before testing under load.</label>
+<p><a href="r384.html">R3.84 archive</a> · <a href="v31.html">Browse the archived V31 guide →</a></p>
+</section><nav class="pager" id="pager"></nav></main></div><script src="nav.js"></script></body></html>
