@@ -3,7 +3,7 @@
 <title>R3.85D two-speed drivetrain · Team 2822 | Robot CAD</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v31.css?v=shaft-views"><style>#exploded{scroll-margin-top:92px}.guide .shaft img{height:auto}.guide .shaft>a:has(img){display:block;margin:8px 0}
 .guide [id]{scroll-margin-top:90px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.guide .photos figure{display:flex;flex-direction:column;margin:6px 0}.photos figure a{margin:auto}.guide .photos figcaption{min-height:5em}.guide .matrix{overflow:auto}.guide .matrix table{width:100%}.guide .pick small{color:var(--blue-ink)}.guide summary{padding:3px}.guide .pick{grid-template-columns:22px 3.3em 1fr}
 @media(max-width:560px){.photos{grid-template-columns:1fr}.guide .photos figcaption{min-height:0}.guide .pick{grid-template-columns:20px 3em 1fr}.guide .matrix{font-size:.9rem}}
-@media print{.guide iframe,.guide .jump{display:none}.guide .bom{break-inside:auto}.guide details.bom>div{display:block}.guide .shaft{break-inside:avoid}.guide .photos img{max-height:1.6in}}
+@media print{#animation video,.guide iframe,.guide .jump{display:none}.guide .bom{break-inside:auto}.guide details.bom>div{display:block}.guide .shaft{break-inside:avoid}.guide .photos img{max-height:1.6in}}
 </style></head>
 <body data-chapter="85D">
 <header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
@@ -18,10 +18,38 @@
 <a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/63570468bd24e93cf629cf16">120 RPM · Low ↗</a>
 <a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/b02188319172f628e5ac43c3">600 RPM · High ↗</a></div></section>
 <section class="toc-full prose guide">
-<nav class="jump"><a href="#riders">Wall riders</a><a href="#spacers">Spacer lengths</a><a href="#build">Build order</a><a href="#exploded">Exploded views</a><a href="#parts">BOM</a><a href="#shift">Shifting</a><a href="#check">Tests</a><button onclick="document.querySelectorAll('.bom').forEach(d=>d.open=true);window.print()">Print guide</button></nav>
+<nav class="jump"><a href="#animation">Shift video</a><a href="#riders">Wall riders</a><a href="#spacers">Spacer lengths</a><a href="#build">Build order</a><a href="#exploded">Exploded views</a><a href="#parts">BOM</a><a href="#shift">Shifting</a><a href="#check">Tests</a><button onclick="document.querySelectorAll('.bom').forEach(d=>d.open=true);window.print()">Print guide</button></nav>
 <figure><a href="media/r385d/chassis.webp"><img src="media/r385d/chassis.webp" alt="R3.85D high range · CAD rendering with the goal guides at right. Gold 36T gears drive the blue 60T idlers. The four dark rollers on top are the wall riders."></a><figcaption>R3.85D high range · CAD rendering with the goal guides at right. Gold 36T gears drive the blue 60T idlers. The four dark rollers on top are the wall riders.</figcaption></figure>
 <p>The links open the Onshape workspace and may require team access. The two complete assemblies show static shift positions. The frame tab is labeled R385D2-WallRider-Fit. The <a href="r384.html">R3.84 archive</a> retains the cascade model, 1.900″ supports and earlier spacer stacks.</p>
 <aside><strong>Measure the first side before making the second.</strong> The nominal drivetrain width is <strong>14.919″</strong> across the riders. That leaves 0.081″ total under 15″. Measure over the assembled hardware and repeat after adding subsystems. Each roller extends only 0.0095″ beyond the bridge foot.</aside>
+<section id="animation" aria-labelledby="motion-title">
+<h2 id="motion-title">Watch the pistons shift from 120 to 600 RPM</h2>
+<p>Follow the orange rod and teal fork on the right side. The white dots mark the input shaft and the driven gear pair. Count their turns in each range.</p>
+<video style="display:block;width:100%;height:auto;aspect-ratio:16/9" width="1280" height="720" aria-label="R3.85D pneumatic shift, angled cutaway" aria-describedby="shift-description" controls playsinline preload="metadata" poster="media/r385d/shift.webp" src="media/r385d/shift.mp4"></video>
+<div class="jump" role="group" aria-label="Play from a shift position">
+<button type="button" data-time="2.5">120 RPM</button>
+<button type="button" data-time="8.5">Extend</button>
+<button type="button" data-time="10.6">Neutral</button>
+<button type="button" data-time="13.5">600 RPM</button>
+<button type="button" data-time="19.5">Both rods retract</button>
+<a href="media/r385d/shift.mp4" download="R3.85D-shift.mp4">Download MP4</a>
+</div>
+<div id="shift-description">
+<p><strong>Low.</strong> With the rods retracted, the blue 12T drives the 60T. Five input turns produce one output turn.</p>
+<p><strong>Upshift.</strong> Each fork slides its two gears 0.762″ outward along the square shaft. The 12T clears the 60T before the gold 36T engages its matching 36T. In high, five input turns produce five output turns.</p>
+<p><strong>Return.</strong> The wider view shows both rods retracting toward the center, bringing both sides back to low.</p>
+</div>
+<p>This silent, slowed animation uses the R3.85D Onshape assembly geometry. The cutaways hide the frame, motors and one bank of gears. Motion between the two CAD positions is illustrative. Actual shift time and tooth entry under load require bench testing. <a href="#shift">Check both stops before driving.</a></p>
+<script>
+document.querySelectorAll('#animation button[data-time]').forEach(button => {
+  button.addEventListener('click', () => {
+    const player = document.querySelector('#animation video');
+    player.currentTime = Number(button.dataset.time);
+    player.play().catch(() => player.focus());
+  });
+});
+</script>
+</section>
 <h2 id="riders">Fit the wall riders at H4 and H32</h2>
 <p>Use one outer-rail pattern twice. Count four holes from each end of a 35-hole channel. For the shaft map below, H1 is the end opposite the goal guides, at Y −7.500″. The two rider centers are at Y −6.000″ and +8.000″.</p>
 <figure><a href="media/r385d/rider-map.svg"><img src="media/r385d/rider-map.svg" alt="Rider locations at H4 and H32. Offset each pivot 0.125 inches inward from its square hole."></a><figcaption>R3.85D hole map · The inset shows the flange opening enlarged for clarity. Use the dimensions in the CAD for fabrication.</figcaption></figure>
