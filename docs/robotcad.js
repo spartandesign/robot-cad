@@ -22,6 +22,7 @@
   if (!document.getElementById("robotcad-css")) {
     const st = document.createElement("style"); st.id = "robotcad-css";
     st.textContent = `.rc-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:8px 0;font-size:14.5px}
+.holecomp .rc-row label{flex-wrap:wrap;max-width:100%}.holecomp .rc-row select{max-width:100%}
 .rc-row label{display:flex;align-items:center;gap:6px}.rc-row select,.rc-row input[type=text]{font:inherit;font-size:14.5px;padding:4px 8px;border:1.5px solid #d6dbe3;border-radius:8px;background:#fff}
 .rc-row input[type=range]{flex:1;min-width:140px;accent-color:${C.orange}}.rc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:8px 0}
 .rc-out div{background:#fff;border:1px solid #d6dbe3;border-radius:10px;padding:8px 10px}.rc-out b{display:block;font-size:12px;color:${C.gray};font-weight:700;text-transform:uppercase;letter-spacing:.04em}
@@ -308,18 +309,38 @@
 
   // ---------- 5. Laser hole compensation ----------
   $$(".holecomp").forEach(el => {
-    el.innerHTML = `<div class="rc-row"><label>Hole you need <select class="hc-n"><option value="0.170">#8 screw clearance · 0.170 in</option><option value="0.180">#8 screw, easier fit · 0.180 in</option><option value="custom">Custom…</option></select></label>
-      <label class="hc-cl" hidden>Custom <input type="text" class="hc-c" value="0.250" size="6"> in</label>
-      <label>Kerf (your test) <input type="text" class="hc-k" value="0.008" size="6"> in</label></div>
-      <div class="rc-out"><div><b>Draw the hole at</b><span class="hc-d"></span></div><div><b>Laser cuts it to</b><span class="hc-r"></span></div></div>
-      <p class="sim__say">A laser hole comes out bigger than drawn, by the kerf. So draw it smaller: drawn = needed − kerf. Measure your own kerf on a test coupon first.</p>`;
+    el.innerHTML = `<div class="rc-row"><label>Target diameter <select class="hc-n"><option value="0.170">#8 screw clearance · 0.170 in</option><option value="0.180">#8 screw, easier fit · 0.180 in</option><option value="custom">Custom…</option></select></label></div>
+      <div class="rc-row" hidden><label>Custom diameter (in) <input type="text" inputmode="decimal" class="hc-c" value="0.250" size="6"></label></div>
+      <div class="rc-row"><label>Measured kerf (in) <input type="text" inputmode="decimal" class="hc-k" value="0.008" size="6"></label></div>
+      <div class="rc-out" aria-live="polite" aria-atomic="true"><div><b>Draw this diameter</b><span class="hc-d"></span></div><div><b>Target cut diameter</b><span class="hc-r"></span></div></div>
+      <p class="sim__say hc-status" role="status"></p>`;
+    const target = $(".hc-n", el), custom = $(".hc-c", el), kerf = $(".hc-k", el);
+    const drawn = $(".hc-d", el), finished = $(".hc-r", el), status = $(".hc-status", el);
+    const decimal = /^\d*\.?\d+$/;
+
     function calc() {
-      const sel = $(".hc-n", el).value; $(".hc-cl", el).hidden = sel !== "custom";
-      const need = sel === "custom" ? parseFloat($(".hc-c", el).value) : +sel, k = parseFloat($(".hc-k", el).value);
-      if (isNaN(need) || isNaN(k)) { $(".hc-d", el).textContent = "—"; return; }
-      $(".hc-d", el).textContent = `${f3(need - k)} in`; $(".hc-r", el).textContent = `${f3(need)} in`;
+      const useCustom = target.value === "custom";
+      custom.closest(".rc-row").hidden = !useCustom;
+      const diameterText = useCustom ? custom.value.trim() : target.value;
+      const kerfText = kerf.value.trim();
+      const diameter = Number(diameterText), kerfWidth = Number(kerfText);
+      const validDiameter = decimal.test(diameterText) && Number.isFinite(diameter) && diameter > 0;
+      const validKerf = decimal.test(kerfText) && Number.isFinite(kerfWidth);
+      const drawnDiameter = f3(diameter - kerfWidth);
+      const validDifference = validDiameter && validKerf && Number(drawnDiameter) > 0;
+      custom.setAttribute("aria-invalid", String(useCustom && !validDiameter));
+      kerf.setAttribute("aria-invalid", String(!validKerf || (validDiameter && !validDifference)));
+      drawn.textContent = validDifference ? `${drawnDiameter} in` : "—";
+      finished.textContent = validDifference ? `${f3(diameter)} in` : "—";
+
+      let message = "Confirm the fit on a test coupon before cutting your plate.";
+      if (!validDiameter) message = "Enter a positive target diameter in inches.";
+      else if (!validKerf) message = "Enter a measured kerf of zero or more in inches.";
+      else if (!validDifference) message = "Use a kerf smaller than the target diameter. The drawn diameter must round to at least 0.001 in.";
+      if (status.textContent !== message) status.textContent = message;
     }
-    $$("select,input", el).forEach(x => x.addEventListener("input", calc)); calc();
+    [target, custom, kerf].forEach(control => control.addEventListener("input", calc));
+    calc();
   });
 
   // ---------- 7. TinkerCAD workplane → SVG export ----------
