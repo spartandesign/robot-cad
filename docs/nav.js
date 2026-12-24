@@ -6,8 +6,9 @@
    ============================================================ */
 
 const BOOK = [
-  { unit: "Current build", chapters: [
-    { n: "85D", title: "R3.85D drivetrain", file: "r385d.html" },
+  { unit: "Team builds", chapters: [
+    { n: "85D", title: "R3.85D drivetrain · current", file: "r385d.html" },
+    { n: "93", title: "R3.93 cascade & claw", file: "r393.html" },
   ]},
   { unit: "Getting Started", chapters: [
     { n: "GS", title: "Start Here", file: "start-here.html" },

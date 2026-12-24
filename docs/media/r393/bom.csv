@@ -1,0 +1,186 @@
+﻿Group,Part or CAD label,Quantity per mechanism,Fit / stock notes
+01 · Lift drive and rails,276-2289 upright,8,"Two per frame, F through C. Modeled length 13″."
+01 · Lift drive and rails,"276-4840 V5 motor, 11 W",2,Lift motors only. Count each case assembly once.
+01 · Lift drive and rails,276-7747 output gear with hub,1,Driven by the two 12T inputs. Check hub orientation.
+01 · Lift drive and rails,276-3877 HS sprocket,4,12 teeth. Two on each shaft.
+01 · Lift drive and rails,276-2252-001 HS link,142,71 regular links per loop.
+01 · Lift drive and rails,276-2252-002 attachment link,2,One per loop. Included in the 72 pitches.
+01 · Lift drive and rails,228-2500-230 IQ link,384,Four 96-link loops. Jaw chains are counted separately.
+01 · Lift drive and rails,276-8030 8T sprocket,8,Two per IQ loop.
+01 · Lift drive and rails,276-8235 insert,8,One per 8T sprocket.
+01 · Lift drive and rails,276-2169-001 input gear,2,12 teeth each.
+02 · Lift drive and chain hardware,276-3521,3,
+02 · Lift drive and chain hardware,276-3521 outer,1,
+02 · Lift drive and chain hardware,276-3521 left,1,
+02 · Lift drive and chain hardware,276-2290 left web,1,
+02 · Lift drive and chain hardware,276-2290 end bridge,1,
+02 · Lift drive and chain hardware,276-4993,10,
+02 · Lift drive and chain hardware,275-1027 locknut,10,
+02 · Lift drive and chain hardware,276-4993 cut 0.55,2,
+02 · Lift drive and chain hardware,276-4994,2,
+02 · Lift drive and chain hardware,HS 5.85,1,
+02 · Lift drive and chain hardware,276-3441 shim,4,
+02 · Lift drive and chain hardware,275-1017,3,
+02 · Lift drive and chain hardware,276-4990,16,
+02 · Lift drive and chain hardware,275-1066-001 spacer,8,
+02 · Lift drive and chain hardware,228-2500-263,2,
+02 · Lift drive and chain hardware,275-1066-004 turned OD .330,4,
+02 · Lift drive and chain hardware,276-6103 stop,2,
+02 · Lift drive and chain hardware,276-8023 pilot,2,
+02 · Lift drive and chain hardware,276-2290 motor plate,1,
+02 · Lift drive and chain hardware,276-2290 bearing plate,1,
+02 · Lift drive and chain hardware,275-1016 trim .488,4,
+02 · Lift drive and chain hardware,276-2290 web,2,
+02 · Lift drive and chain hardware,275-1022 A,5,
+02 · Lift drive and chain hardware,275-1066-002 spacer,10,
+02 · Lift drive and chain hardware,275-1066-001 spacer,10,
+02 · Lift drive and chain hardware,276-4993 screw,10,
+02 · Lift drive and chain hardware,276-2290 Stage A back,1,
+02 · Lift drive and chain hardware,276-2290 clamp,2,
+02 · Lift drive and chain hardware,276-4993 clamp,20,
+02 · Lift drive and chain hardware,275-1027 clamp,20,
+02 · Lift drive and chain hardware,275-1017 cut 1.1823,2,
+02 · Lift drive and chain hardware,HS cut 4.6,1,
+02 · Lift drive and chain hardware,276-4990 shortened,2,
+02 · Lift drive and chain hardware,275-1021 crossbar,4,
+02 · Lift drive and chain hardware,275-1066-001 seat,8,
+02 · Lift drive and chain hardware,276-4991 end,8,
+02 · Lift drive and chain hardware,276-2290 cut lug envelope,8,
+02 · Lift drive and chain hardware,276-2290 clamp envelope,8,
+02 · Lift drive and chain hardware,4-40 x .750 envelope,8,
+02 · Lift drive and chain hardware,4-40 nut envelope,8,
+02 · Lift drive and chain hardware,spacer .200 envelope,8,
+02 · Lift drive and chain hardware,228-2500-263 cut axle,4,
+02 · Lift drive and chain hardware,276-8023 bearing,8,
+02 · Lift drive and chain hardware,276-6103 retainer,14,
+02 · Lift drive and chain hardware,thin sleeve envelope,2,
+03 · Stage guides and stops,275-1015 standoff,4,
+03 · Stage guides and stops,275-1024 washer,23,
+03 · Stage guides and stops,276-4991 screw,18,
+03 · Stage guides and stops,275-1066-001 spacer,12,
+03 · Stage guides and stops,276-4992 screw,4,
+03 · Stage guides and stops,276-2290 closed travel stop 0,1,
+03 · Stage guides and stops,275-1017 cut 1.2715,1,
+03 · Stage guides and stops,276-4990 screw,6,
+03 · Stage guides and stops,33-74 shoulder envelope,3,
+03 · Stage guides and stops,275-1066-001 trim and ream spacer,3,
+03 · Stage guides and stops,275-1017 standoff,4,
+03 · Stage guides and stops,275-1066-002 spacer,9,
+03 · Stage guides and stops,276-2290 closed travel stop 1,1,
+03 · Stage guides and stops,275-1017 cut 0.9915,1,
+03 · Stage guides and stops,275-1016 standoff,4,
+03 · Stage guides and stops,276-2290 closed travel stop 2,1,
+03 · Stage guides and stops,275-1017 cut 1.3655,1,
+03 · Stage guides and stops,276-4993 screw,3,
+03 · Stage guides and stops,275-1021 standoff,1,
+03 · Stage guides and stops,275-1022 standoff,1,
+03 · Stage guides and stops,276-2290 trimmed cross strap,1,
+03 · Stage guides and stops,275-1015 outer post,2,
+03 · Stage guides and stops,276-4990 wing,4,
+03 · Stage guides and stops,276-2288 riser drilled,2,
+03 · Stage guides and stops,276-4994 screw,4,
+03 · Stage guides and stops,275-1027 locknut,4,
+04 · C carriage and lower pivots,275-1022 standoff,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,275-1066-002 spacer,4,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,275-1066-001 spacer,4,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,276-4993 screw,4,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,276-2290 drilled cheek blank,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 5,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 6,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 7,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 16,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 17,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 18,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+04 · C carriage and lower pivots,Lower pivot 19,2,Numbered lower pivot items are CAD references. Match each stack in Onshape.
+05 · Yoke and upper pivots,276-2290 formed web L,1,
+05 · Yoke and upper pivots,276-4991 yoke screw,4,
+05 · Yoke and upper pivots,275-1027 yoke locknut,4,
+05 · Yoke and upper pivots,276-4992 upper link pin,4,
+05 · Yoke and upper pivots,275-1024 steel pivot shim,6,
+05 · Yoke and upper pivots,275-1027 pivot locknut,4,
+05 · Yoke and upper pivots,276-2290 formed web R,1,
+06 · Four-bar and rear tie,275-1142 relieved front angle,2,6″ pivot centers.
+06 · Four-bar and rear tie,275-1142 bored rear angle,2,6″ pivot centers. Use R3.93 replacement links.
+06 · Four-bar and rear tie,275-1022 standoff,1,
+06 · Four-bar and rear tie,276-2290 cut web 2x3,2,
+06 · Four-bar and rear tie,276-4991 screw,4,
+06 · Four-bar and rear tie,275-1027 locknut,4,
+06 · Four-bar and rear tie,275-1066 trim .387,2,
+06 · Four-bar and rear tie,276-4994 screw,2,
+07 · B cam and splice,275-1140 B splice,1,
+07 · B cam and splice,B cam PC 2.26,1,
+07 · B cam and splice,B cam PC 7.75,1,
+07 · B cam and splice,276-4991 screw,7,
+07 · B cam and splice,275-1027 locknut,4,
+07 · B cam and splice,275-1017 standoff,3,
+07 · B cam and splice,275-1066-002 spacer,6,
+07 · B cam and splice,276-4994 screw,3,
+08 · Follower and opposite stop,276-2290 cut web,1,
+08 · Follower and opposite stop,276-2290 trimmed backing .062,1,
+08 · Follower and opposite stop,275-1016 trim .4375 standoff,2,
+08 · Follower and opposite stop,276-4990 screw,5,
+08 · Follower and opposite stop,275-1016 cut 0.5,1,
+08 · Follower and opposite stop,275-1066-002 turned follower OD .290 spacer,1,
+08 · Follower and opposite stop,276-4992 screw,1,
+08 · Follower and opposite stop,275-1016 trim .75,1,
+08 · Follower and opposite stop,275-1024 washer,2,
+08 · Follower and opposite stop,276-4991 screw,2,
+08 · Follower and opposite stop,275-1066-001 spacer,1,
+09 · R3.93 brace and foot references,R 275-1024 brace relieved .190 OD .310,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,Rear angle cut from U,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,VEX cut flange .062 seat,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,33-76 trim to half inch,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 cut .093,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,VEX 275-1027 foot,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 cut .0505,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,H27 33-76 trim 1.25,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,H27 92510A568 full,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,H27 275-1027,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,VEX 1x2x1 rear support 9H,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,33-76 bearer cut half,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 bearer .125,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,VEX 275-1027 bearer,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,Stage F U foot 1 square relief,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,33-76 F foot,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 inside bearer,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1027 F foot,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,276-4991 F clamp,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1027 F clamp,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1024 brace,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1027 heel,1,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,276-6103 remove set screw,4,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,8-32 x .5 cut stud,4,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1022 triangle,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1017 triangle,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 center cut .0132,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,8-32 x .5 cut center stud,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,92510A568 .11074 retained,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,276-4994 screw,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,275-1027 locknut,2,Includes retained mount references. Compare with the installed frame.
+09 · R3.93 brace and foot references,276-4993 screw,2,Includes retained mount references. Compare with the installed frame.
+10 · R3.34 claw and guide trial,"R3.72B flex guide, 1/16″ PC",2,One per side in the R3.93 clearance study. Check against the actual lower deck. The separate R3.34 jaw animation omits this revision.
+10 · R3.34 claw and guide trial,276-4991 extended mount positions,4,"Two per side. Replacement positions for the guide trial, not four additional screws. Confirm screw reach."
+10 · R3.34 claw and guide trial,276-4840 · V5 Smart Motor (11W),1,Stock motor assembly. 11 W. Count once.
+10 · R3.34 claw and guide trial,276-7573 · 48T High Strength Gear v2,2,Stock. 2.008 in centers. Height 6.44 in.
+10 · R3.34 claw and guide trial,"276-8030 · 8T Sprocket, 6P",4,Stock. Pair per 4 in arm.
+10 · R3.34 claw and guide trial,"276-8235 · High Strength Shaft Adapter (1/8"" Square Bore, 1/2"" Long)",10,"Stock. Use at each 48T, 8T and roller."
+10 · R3.34 claw and guide trial,228-2500-230 · VEX IQ Chain,80,Stock. Two 40-link loops. Quantity counts individual links.
+10 · R3.34 claw and guide trial,276-2169-001 · 12t Gear,2,Stock 12T trial gears.
+10 · R3.34 claw and guide trial,"276-8823 · Hubbed Compression Wheel 4-Pack Kit (2"" OD 1/4"" Square Bore Hub, 30A)",4,"Four wheels from one kit. Nominal 2 in by 0.5 in 30A rollers, simplified hub and tread."
+10 · R3.34 claw and guide trial,"276-1032 · 4"" Zip Ties",4,Four independent ties. Two left tips project 0.3776 in each and two right tips 0.3518 in each from 28S faces. Blade and loop modeled separately. Check actual fit.
+10 · R3.34 claw and guide trial,"276-1149 · 12"" Drive Shaft",3,Stock allowance. Cut 6.88 and 7.60 in drive shafts plus two 4.75 in roller shafts. Model has relieved corners. Confirm actual bearing fit.
+10 · R3.34 claw and guide trial,276-2290 · 1x5x1x25 Aluminum C-Channel,4,"Raw material allowance including spare. Three decks, four jaw rails and four 28S guide parts with original bends. Cut a fresh lower deck to S29. Check layout before cutting."
+10 · R3.34 claw and guide trial,276-8023 · Low Profile Bearing Flat,12,Stock. Four fixed and eight on jaws.
+10 · R3.34 claw and guide trial,"275-1013 · 1/4"" Standoff",32,24 bearing screw backers and four threaded guide backers. Includes four additional pieces for the two polycarbonate catch kits.
+10 · R3.34 claw and guide trial,"275-1016 · 1.00"" Standoff",4,"Two fixed inner stops plus two outer posts relocated to +/-2 in lateral, 1 in forward from pivot row. Clock flats to the fully open rails."
+10 · R3.34 claw and guide trial,"275-1017 · 1.50"" Standoff",4,Stock motor shelf posts.
+10 · R3.34 claw and guide trial,"275-1021 · 4.00"" Standoff",6,Stock jaw posts.
+10 · R3.34 claw and guide trial,"275-1022 · 5.00"" Standoff",4,Stock bridge columns.
+10 · R3.34 claw and guide trial,"276-4990 · #8-32 x 1/4"" Star Drive Screw",28,Stock 1/4 in screws for structure and stops.
+10 · R3.34 claw and guide trial,"276-4991 · #8-32 x 3/8"" Star Drive Screw",10,Four top screws through carrier flanges and two motor screws. Confirm thread depth. Includes four additional pieces for the two polycarbonate catch kits.
+10 · R3.34 claw and guide trial,"276-4992 · #8-32 x 1/2"" Star Drive Screw",28,24 bearing screws and four guide cross bolts.
+10 · R3.34 claw and guide trial,276-6103 · Star Drive Shaft Collar,28,"Stock collars. Verify set screws, axial motion and access in physical stack. Includes four additional pieces for the two polycarbonate catch kits."
+10 · R3.34 claw and guide trial,275-1089 · Synthetic Rubber Band #32,1,Proposed stretched return loop in the grip and release fixtures and playback. Test tension and retention.
+10 · R3.34 claw and guide trial,"275-1066-001 · 1/2"" OD x #8 Nylon Spacer, 0.125""",4,"One per 28S guide cross bolt, 0.125 in separation between webs."
+10 · R3.34 claw and guide trial,275-1065 · Drive Shaft Bar Lock,2,Steel key under each of the two sheet catches. Keep the center hole square.
+10 · R3.34 claw and guide trial,R24 · 1/16 in clear unreinforced polycarbonate,2,One left and one right plate. NEW 0.1263 inch square center aligned with steel key. Counts as two individual pieces. Collar centers 0.3885 in. Two #18 through bores per plate with 90 degree relief to diameter 0.203 in on top.
