@@ -4,7 +4,11 @@
 <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v31.css">
 <style>
 .guide [id]{scroll-margin-top:85px}.guide video{width:100%;height:auto;display:block;border-radius:10px}.plate{position:relative;display:block;cursor:zoom-in}.plate svg{position:absolute;inset:0;width:100%;height:100%}.guide .plate img{max-height:none}.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}.legend b{background:#113251;color:#fff;border-radius:50%;display:inline-grid;place-items:center;width:1.6em;height:1.6em}.guide summary{cursor:pointer;font-weight:700}.guide li{margin:.6em 0}.guide .bom{margin:.45em 0;padding:10px 14px}.guide .bom div,.scroll{overflow:auto}.guide table{width:100%}.bom td{overflow-wrap:anywhere}.bom td:first-child{width:43%}.guide .bom table{table-layout:fixed}.bom th:nth-child(2){width:4em}.guide h3{margin-top:2em}.guide .jump{justify-content:flex-start}.guide .jump button{min-height:40px}.guide .jump button:hover{background:#d5e9f5}
-@media print{.guide video,.guide .jump,.hero a{display:none}.guide details.bom{break-inside:auto}.guide details.bom>div{display:block}.guide tr,.guide figure{break-inside:avoid}.plate{max-width:620px;margin:auto}}
+.guide .jump button[aria-current="step"]{background:#103552;color:white;border-color:#103552}
+.guide .speed{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 20px}
+.speed select{font:inherit;color:#103552;background:white;padding:6px;border-radius:6px;border:1px solid #7292ac}
+.speed a{margin-left:auto}
+@media print{.guide .speed{display:none}.guide video,.guide .jump,.hero a{display:none}.guide details.bom{break-inside:auto}.guide details.bom>div{display:block}.guide tr,.guide figure{break-inside:avoid}.plate{max-width:620px;margin:auto}}
 </style></head>
 <body data-chapter="93">
 <header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
@@ -17,11 +21,21 @@
 <h1>Cascade lift, four-bar &amp; claw</h1>
 <p>One follower sets the reach of the four-bar as the lift rises. A separate motor drives the claw. Follow the motion, then assemble the mechanism from the mast out.</p>
 <a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/f1448fc1cb10a6e13365ce36">Open R3.93 in Onshape ↗</a>
-<a class="cta" href="#animation">Watch the lift cycle ↓</a></div></section>
+<a class="cta" href="#animation">Watch the Cup score ↓</a></div></section>
 <section class="toc-full prose guide">
-<nav class="jump" aria-label="Jump to"><a href="#exploded">Exploded views</a><a href="#cam">Cam</a><a href="#tie">Rear tie</a><a href="#claw">Claw</a><a href="#parts">BOM</a><a href="#checks">Bench checks</a></nav>
+<nav class="jump" aria-label="Jump to"><a href="#animation">Cup scoring</a><a href="#lift-cycle">Lift cycle</a><a href="#exploded">Exploded views</a><a href="#cam">Cam</a><a href="#tie">Rear tie</a><a href="#claw">Claw</a><a href="#parts">BOM</a><a href="#checks">Bench checks</a></nav>
 <aside><strong>Build reference · single-follower study</strong><br>Use the Robot Integration tab named “R3.93 V31 - single follower and brace study.” The twin cylinders in R3.53 belong to a separate design. Check the mounting holes and clearances against your chassis before combining this V31-based study with the <a href="r385d.html">R3.85D drivetrain</a>. Onshape may require team access.</aside>
-<h2 id="animation">Watch the follower change the reach</h2>
+<h2 id="animation">Cup pickup and scoring</h2>
+<video id="scoring" controls playsinline preload="metadata" width="1600" height="900" poster="media/r393/scoring.jpg" src="media/r393/scoring.mp4" aria-label="R3.93 Cup pickup and scoring with a synchronized cam follower close-up" aria-describedby="score-notes"></video>
+<div class="jump" role="group" aria-label="Cup scoring chapters">
+<button data-t="0">Approach</button><button data-t="3">Grip</button><button data-t="5">Lift</button><button data-t="10.7">Align</button><button data-t="15">Place</button><button data-t="20.5">Release</button><button data-t="23.4">Withdraw</button>
+</div>
+<div class="speed"><label for="rate">Playback speed</label>
+<select id="rate"><option value="0.25">¼×</option><option value="0.5">½×</option><option value="1" selected>1×</option></select>
+<a href="media/r393/scoring.mp4" download="R393-Cup-Scoring.mp4">Download scoring MP4</a></div>
+<p id="score-notes">Select <strong>Lift</strong> at ½× and follow the orange ring. Stage C rises faster than B, so the follower climbs the ramp and draws the claw inward. At <strong>Place</strong>, the linkage reaches forward as it lowers. The robot backs up to keep the Cup centered over the Neutral Goal, then opens the jaws and withdraws.</p>
+<p>This 28-second CAD study combines R3.93 lift positions with the R3.34 Cup trial. Only part of the chassis is shown. The driving path and grip are illustrative. Verify retention, alignment and release on the physical robot.</p>
+<h2 id="lift-cycle">Watch the follower change the reach</h2>
 <video controls playsinline preload="metadata" width="1280" height="720" poster="media/r393/poster.webp" src="media/r393/cycle.mp4" aria-label="R3.93 CAD motion and separate Cup grip trial" aria-describedby="movie-notes"></video>
 <div class="jump" role="group" aria-label="Play from">
 <button data-t="0">Deploy</button><button data-t="6.6">Rise</button><button data-t="15">Full travel</button><button data-t="16.2">Lower</button><button data-t="21">Grip &amp; release</button><a href="media/r393/cycle.mp4" download="R393-lift.mp4">Download MP4</a></div>
@@ -88,14 +102,33 @@
 <li><strong>Cam.</strong> Reproduce the deployment in the video with the tool supported. At 30″ of C travel the modeled margin to the top of the cam is only 0.0284″. Set a conservative stop below any point where the follower could come off the track. Check again under supported load before choosing a powered limit.</li>
 <li><strong>Claw.</strong> Test an upright Cup and Pin separately. Begin centered, then offset by ½″ and 1″ to each side. Record both roller contacts, pawl engagement, retention and release. Stop on a skip, jam or cracked catch.</li></ul>
 <aside><strong>What the CAD checks cover</strong><br>The R3.93 study sampled home, Cup, Pin and release poses against selected rear hardware and selector positions. Those checks exclude live cable movement, deflection, continuous tooth and follower contact, and a simultaneous Toggle sweep. Confirm the physical mechanism before running a loaded cycle.</aside>
-<p><a href="#animation">Replay the lift cycle ↑</a> · <a href="r385d.html">Current drivetrain guide</a></p>
+<p><a href="#animation">Replay Cup scoring ↑</a> · <a href="#lift-cycle">Replay the lift cycle ↑</a> · <a href="r385d.html">Current drivetrain guide</a></p>
 </section><nav class="pager" id="pager"></nav></main></div>
 <script src="nav.js"></script><script>
-const movie=document.querySelector('video');
-document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{
- movie.currentTime=Number(b.dataset.t);
- movie.play().catch(()=>movie.focus());
-});
+const players = [...document.querySelectorAll('.guide video')];
+for (const player of players) {
+ const chapters = [...player.nextElementSibling.querySelectorAll('[data-t]')];
+ const highlight = () => {
+  const active = chapters.filter(b => Number(b.dataset.t) <= player.currentTime).pop();
+  for (const b of chapters) {
+   if (b === active) b.setAttribute('aria-current', 'step');
+   else b.removeAttribute('aria-current');
+  }
+ };
+ player.addEventListener('play', () => {
+  for (const other of players) if (other !== player) other.pause();
+ });
+ player.addEventListener('timeupdate', highlight);
+ highlight();
+ for (const b of chapters) b.onclick = () => {
+  player.currentTime = Number(b.dataset.t);
+  player.play().catch(() => player.focus());
+ };
+}
+const score = document.querySelector('#scoring');
+const rate = document.querySelector('#rate');
+rate.onchange = () => { score.playbackRate = Number(rate.value); };
+score.onratechange = () => { rate.value = String(score.playbackRate); };
 const groups=[...document.querySelectorAll('details.bom')], toggle=document.querySelector('#toggle');
 function update(){toggle.textContent=groups.every(g=>g.open)?'Collapse all groups':'Expand all groups'}
 groups.forEach(g=>g.ontoggle=update);
