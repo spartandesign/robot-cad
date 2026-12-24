@@ -21,6 +21,7 @@ const BOOK = [
     { n: 7, title: "Subsystem project", file: "module-7.html" },
   ]},
   { unit: "Team builds", chapters: [
+    { n: "84", title: "R3.84 drivetrain", file: "r384.html" },
     { n: "31", title: "V31 drivetrain · archive", file: "v31.html" },
   ]},
   { unit: "Reference", chapters: [

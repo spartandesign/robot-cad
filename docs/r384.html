@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R3.84 two-speed drivetrain · Team 2822 | Robot CAD</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="v31.css?v=shaft-views"></head>
+<body data-chapter="84">
+<header class="topbar"><div class="topbar__in"><span class="topbar__mark">SPARTAN DESIGN · VEX V5</span><span class="topbar__title">Robot CAD</span>
+<span class="topbar__school">Spartan Design Robotics · Team 2822</span><button class="menu-btn" id="menuBtn" aria-label="Toggle contents">Contents</button></div></header>
+<div class="book"><nav class="toc" id="toc" aria-label="Table of contents"></nav>
+<main class="main">
+
+<section class="hero"><div class="hero__in"><p class="hero__eyebrow">Team 2822 · Current drivetrain · R3.84</p>
+<h1>Two speeds, four omnis</h1>
+<p>Open R3.84L to see the 120 RPM setup under the cascade. Compare it with R3.84 for 600 RPM. Both tabs show the same hardware at different shift stops.</p>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/7a12c823a0268bd3ea668ad0">120 RPM · Low ↗</a>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/e02c400f56bc0493294375a9">600 RPM · High ↗</a>
+<a class="cta" href="https://dusd.onshape.com/documents/1be7b79092a180846f71deed/w/0e866ddf2d0568b60b7e605c/e/c5086aa55a733bb61cc0140b">Intermediate shafts ↗</a></div></section>
+<section class="toc-full prose guide">
+<nav class="jump"><a href="#build">Build order</a><a href="#shafts">Shaft map</a><a href="#parts">Parts</a><a href="#shift">Shift test</a><a href="#check">Bench checks</a><button onclick="window.print()">Print guide</button></nav>
+<figure><a href="media/r384/base.png"><img src="media/r384/base.png" alt="Onshape low range with the perforated front deck at lower left and the exposed right gear train below the cascade"></a><figcaption>R3.84L in Onshape · Follow the exposed gears along the right side from the front omni toward the rear. The orange vertical chains belong to the lift.</figcaption></figure>
+<p><strong>Which version do I have?</strong> The current Onshape tabs still include “V31” in their names. Look for “R3.84L” or “R3.84” and “29H”. The links open live workspaces and may require team access. The <a href="v31.html">original V31 guide</a> preserves the earlier robot, exploded views and complete historical parts list.</p>
+<p>R3.84 models all four intermediate shafts turning independently with their gears locked in pairs. The shaft centers and two 29-hole braces carry over. The new motion model adds no physical gears. The wheel gears sit 0.10″ farther inboard on each side than the original reference position.</p>
+<aside><strong>Prototype status</strong><br>Check one side by hand before duplicating it. The indexed gear checks passed. Tooth alignment during entry, full-robot clearance and operation under load still need verification.</aside>
+<h2 id="build">Build one side first</h2>
+<p>Mark the first hole at the front as H1. Each interval measures ½″. The 35-hole rails run front to back. The 29-hole braces span 14½″ across the robot. Measure the finished width over the outermost hardware and wall riders separately.</p>
+<div class="stations"><b>07<small>Wheel</small></b><b>11<small>Idler</small></b><b>15<small>Pair</small></b><b>18<small>Slide</small></b><b>21<small>Pair</small></b><b>25<small>Idler</small></b><b>29<small>Wheel</small></b></div>
+<ol>
+<li><strong>Square the frame.</strong> Align the inner rails and both cross braces. On the upper brace, point the flanges up. At each of the four seats, pass the ⅞″ screw through the web, ½″ spacer, guide and inner rail into the retained nut. Check that the guide sits flat and the nut locks.</li>
+<li><strong>Fit the wheels at H7 and H29.</strong> Couple each 36T output to its omni. Check the 11″ wheelbase and align each gear face with its idler before locking the axial position.</li>
+<li><strong>Install free 60T idlers at H11 and H25.</strong> Turn each wheel by hand. The idler must rotate freely after the support hardware is tight.</li>
+<li><strong>Build the compounds at H15 and H21.</strong> Key a 36T and a 60T to each shaft. The outer 36T drives the idler in both ranges. Mark both gears across the hub so you can spot slipping.</li>
+<li><strong>Fit the selector at H18.</strong> Center it 1½″ from each compound. Line up the 12T with both 60T gears at low and the 36T with both 36T gears at high. Check the disengaged pair clears at each stop.</li>
+<li><strong>Mirror and connect.</strong> Repeat from the same front datum. Check the two selectors travel in opposite axial directions together. Verify both stops before fitting upper mechanisms that restrict access.</li>
+</ol>
+<details><summary>See the full robot and brace coordinates</summary>
+<figure><a href="media/r384/low.png"><img loading="lazy" src="media/r384/low.png" alt="Complete R3.84L assembly with upright cascade above the drivetrain"></a><figcaption>Onshape · R3.84L with the lift installed</figcaption></figure>
+<p>Upper seats are at X = ±4.50″, each at Y = 8.50″ and 9.00″ in the robot coordinate system. Check screw seating on the actual web before modifying any holes.</p></details>
+<h2 id="shafts">Trace one input to two wheels</h2>
+<p>For each side, start at H18 and read toward either end. The idler changes direction twice across the final two meshes, leaving the wheel at the compound shaft speed.</p>
+<div style="overflow:auto"><table><thead><tr><th>Range</th><th>① Input</th><th>② Compound</th><th>③ Idler</th><th>④ Wheel</th></tr></thead><tbody>
+<tr><th>Low</th><td>12T</td><td>60T drives shared 36T</td><td>60T</td><td>36T · 120 RPM</td></tr>
+<tr><th>High</th><td>36T</td><td>36T drives directly</td><td>60T</td><td>36T · 600 RPM</td></tr></tbody></table></div>
+<p>At a nominal 600 RPM input, low gives 600 × 12/60 = 120 RPM and high gives 600 × 36/36 = 600 RPM. Viewed along a common axis, three external meshes reverse rotation. Actual speed depends on load.</p>
+<details><summary>Find the four branches in the Onshape mate list</summary>
+<p>Search component numbers for the 36T + 60T pair and the idler. The final column lists Gear relation numbers in order, starting with high / low.</p>
+<div style="overflow:auto"><table><thead><tr><th>Branch</th><th>Pair</th><th>Idler</th><th>Wheel label</th><th>Gear relations</th></tr></thead><tbody>
+<tr><th>Left front</th><td>223 + 233</td><td>177</td><td>79 36T 1</td><td>14 / 18 → 10 → 6</td></tr>
+<tr><th>Left rear</th><td>155 + 253</td><td>232</td><td>79 36T 2</td><td>13 / 17 → 9 → 5</td></tr>
+<tr><th>Right front</th><td>94 + 133</td><td>530</td><td>79 36T 3</td><td>16 / 20 → 12 → 3</td></tr>
+<tr><th>Right rear</th><td>139 + 163</td><td>470</td><td>79 36T 4</td><td>15 / 19 → 11 → 4</td></tr>
+</tbody></table></div></details>
+<h2 id="parts">Parts to pull for one drivetrain</h2>
+<p><a href="media/r384/parts.csv" download>Download the drive checklist (CSV)</a> · Count 20 active gears. Skip suppressed originals and hidden REF rings. This list covers the gear train, wheels, inner rails and brace hardware. Confirm shaft inserts, retention, bearings, remaining fasteners and actuator hardware against your assembly before ordering.</p>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>35-hole 1×2×1 aluminum inner rails<small>One continuous rail per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>29-hole transverse channels<small>14½″ each across the chassis</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>⅞″ star screws<small>Upper brace</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>½″ nylon spacers · 275-1066-004<small>Under upper brace web</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>Retained nuts<small>Reuse at the four upper seats</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>12T selector gears<small>Low input, one per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 2</b><span>36T selector gears<small>High input, one per side</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>36T intermediate gears<small>Key each to its matching 60T</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>60T intermediate gears<small>Front and rear on both sides</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>60T idlers<small>One independent idler per wheel</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>36T wheel gears<small>One per driven omni</small></span></label>
+<label class="pick"><input type="checkbox"><b>× 4</b><span>2.75″ omnis · 276-8106<small>Front and rear on both sides</small></span></label>
+<h2 id="shift">Why a shift can stop halfway</h2>
+<p>Try <strong>Aligned</strong>, then <strong>Tip to tip</strong> for each range. The selector can reach the right axial position and still hit a tooth. Move the phase slider to see how a small rotation changes the contact.</p>
+<p><a href="media/r384/shift.html">Open the interactive tooth test full screen →</a></p>
+<iframe loading="lazy" title="R3.84 gear engagement by tooth phase" style="width:100%;height:690px;border:1px solid var(--soft-line);border-radius:12px" src="media/r384/shift.html"></iframe>
+<p><strong>In Onshape</strong> use the two prepared tabs. Slider 1 runs from 0″ at high to 0.762″ at low. Linear 1 mirrors Slider 2. Nominal neutral spans 0.35675″ to 0.53175″. Moving the slider alone leaves the gear relations unchanged. Each tab has 12 active mesh relations. Never enable both input sets together.</p>
+<p>In a working copy, find the first joint of Gear 13 or 15 in high, or Gear 17 or 19 in low. Right-click that input revolute and select <strong>Animate → Single</strong>. Run 360° in high or 1,800° in low. Expect one wheel revolution in either case. Return to zero before switching tests.</p>
+<h2 id="check">What the CAD checks establish</h2>
+<p>The recorded Onshape runs reached the requested input angles. Wheel turns are calculated. The interference reports listed 1,228 entries in high and 1,251 in low, with different selections and possible omissions. None named the 20 drive gears. Full-robot interference remains open.</p>
+<p>The independent <a href="media/r384/GearStops.csv">solid checks</a> found zero common volume for 190 gear pairs at each of five indexed positions. The <a href="media/r384/Phase.csv">phase trials</a> found all eight entering meshes clear when aligned and all eight overlapping at half a tooth pitch. These rigid samples exclude flex, play and lead-in effects.</p>
+<h3>Bench sign-off</h3>
+<label><input type="checkbox"> Support the drivetrain, disconnect power and isolate stored air. Hand-turn each input and check that both wheels track together without hub slip.</label>
+<label><input type="checkbox"> With torque removed, shift high → neutral → low and back. If entry blocks, back off and re-index by hand. Never force the teeth.</label>
+<label><input type="checkbox"> Keep hands clear during powered testing. Run slowly off the ground in both directions. Confirm one wheel turn per five input turns in low and one per turn in high.</label>
+<label><input type="checkbox"> Log current, missed shifts and any shaft movement. Inspect all four brace seats and resolve binding before testing under load.</label>
+<p><a href="v31.html">Browse the archived V31 guide →</a></p>
+</section><nav class="pager" id="pager"></nav></main></div><script src="nav.js"></script></body></html>
