@@ -7,6 +7,7 @@
 
 const BOOK = [
   { unit: "Team builds", chapters: [
+    { n: "13D", title: "F13D · single-Pin clamp", file: "f13d.html" },
     { n: "OS", title: "Osprey · build the ratchet claw", file: "osprey.html" },
     { n: "400", title: "R4.00 lift, claw & Toggles", file: "r400.html" },
     { n: "85D", title: "R3.85D drivetrain · current", file: "r385d.html" },
