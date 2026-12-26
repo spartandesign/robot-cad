@@ -1,0 +1,1626 @@
+stroke_in,part_A,part_B,test,common_in3
+0,139,94,separated boxes,0
+0,223,94,separated boxes,0
+0,223,139,separated boxes,0
+0,155,94,separated boxes,0
+0,155,139,separated boxes,0
+0,155,223,separated boxes,0
+0,133,94,separated boxes,0
+0,133,139,separated boxes,0
+0,133,223,separated boxes,0
+0,133,155,separated boxes,0
+0,163,94,separated boxes,0
+0,163,139,separated boxes,0
+0,163,223,separated boxes,0
+0,163,155,separated boxes,0
+0,163,133,separated boxes,0
+0,233,94,separated boxes,0
+0,233,139,separated boxes,0
+0,233,223,separated boxes,0
+0,233,155,separated boxes,0
+0,233,133,separated boxes,0
+0,233,163,separated boxes,0
+0,253,94,separated boxes,0
+0,253,139,separated boxes,0
+0,253,223,separated boxes,0
+0,253,155,separated boxes,0
+0,253,133,separated boxes,0
+0,253,163,separated boxes,0
+0,253,233,separated boxes,0
+0,177,94,separated boxes,0
+0,177,139,separated boxes,0
+0,177,223,solid intersection,0.0
+0,177,155,separated boxes,0
+0,177,133,separated boxes,0
+0,177,163,separated boxes,0
+0,177,233,separated boxes,0
+0,177,253,separated boxes,0
+0,232,94,separated boxes,0
+0,232,139,separated boxes,0
+0,232,223,separated boxes,0
+0,232,155,solid intersection,0.0
+0,232,133,separated boxes,0
+0,232,163,separated boxes,0
+0,232,233,separated boxes,0
+0,232,253,separated boxes,0
+0,232,177,separated boxes,0
+0,470,94,separated boxes,0
+0,470,139,solid intersection,0.0
+0,470,223,separated boxes,0
+0,470,155,separated boxes,0
+0,470,133,separated boxes,0
+0,470,163,separated boxes,0
+0,470,233,separated boxes,0
+0,470,253,separated boxes,0
+0,470,177,separated boxes,0
+0,470,232,separated boxes,0
+0,530,94,solid intersection,0.0
+0,530,139,separated boxes,0
+0,530,223,separated boxes,0
+0,530,155,separated boxes,0
+0,530,133,separated boxes,0
+0,530,163,separated boxes,0
+0,530,233,separated boxes,0
+0,530,253,separated boxes,0
+0,530,177,separated boxes,0
+0,530,232,separated boxes,0
+0,530,470,separated boxes,0
+0,105,94,separated boxes,0
+0,105,139,separated boxes,0
+0,105,223,separated boxes,0
+0,105,155,separated boxes,0
+0,105,133,separated boxes,0
+0,105,163,separated boxes,0
+0,105,233,separated boxes,0
+0,105,253,separated boxes,0
+0,105,177,separated boxes,0
+0,105,232,separated boxes,0
+0,105,470,separated boxes,0
+0,105,530,separated boxes,0
+0,219,94,separated boxes,0
+0,219,139,separated boxes,0
+0,219,223,separated boxes,0
+0,219,155,separated boxes,0
+0,219,133,separated boxes,0
+0,219,163,separated boxes,0
+0,219,233,separated boxes,0
+0,219,253,separated boxes,0
+0,219,177,separated boxes,0
+0,219,232,separated boxes,0
+0,219,470,separated boxes,0
+0,219,530,separated boxes,0
+0,219,105,separated boxes,0
+0,281,94,separated boxes,0
+0,281,139,separated boxes,0
+0,281,223,separated boxes,0
+0,281,155,separated boxes,0
+0,281,133,separated boxes,0
+0,281,163,separated boxes,0
+0,281,233,separated boxes,0
+0,281,253,separated boxes,0
+0,281,177,separated boxes,0
+0,281,232,separated boxes,0
+0,281,470,separated boxes,0
+0,281,530,separated boxes,0
+0,281,105,separated boxes,0
+0,281,219,separated boxes,0
+0,342,94,separated boxes,0
+0,342,139,separated boxes,0
+0,342,223,separated boxes,0
+0,342,155,separated boxes,0
+0,342,133,separated boxes,0
+0,342,163,separated boxes,0
+0,342,233,separated boxes,0
+0,342,253,separated boxes,0
+0,342,177,separated boxes,0
+0,342,232,separated boxes,0
+0,342,470,separated boxes,0
+0,342,530,separated boxes,0
+0,342,105,separated boxes,0
+0,342,219,separated boxes,0
+0,342,281,separated boxes,0
+0,362,94,separated boxes,0
+0,362,139,separated boxes,0
+0,362,223,separated boxes,0
+0,362,155,separated boxes,0
+0,362,133,separated boxes,0
+0,362,163,separated boxes,0
+0,362,233,separated boxes,0
+0,362,253,separated boxes,0
+0,362,177,separated boxes,0
+0,362,232,separated boxes,0
+0,362,470,separated boxes,0
+0,362,530,separated boxes,0
+0,362,105,separated boxes,0
+0,362,219,separated boxes,0
+0,362,281,solid intersection,0.0
+0,362,342,solid intersection,0.0
+0,468,94,separated boxes,0
+0,468,139,separated boxes,0
+0,468,223,separated boxes,0
+0,468,155,separated boxes,0
+0,468,133,separated boxes,0
+0,468,163,separated boxes,0
+0,468,233,separated boxes,0
+0,468,253,separated boxes,0
+0,468,177,separated boxes,0
+0,468,232,separated boxes,0
+0,468,470,separated boxes,0
+0,468,530,separated boxes,0
+0,468,105,solid intersection,0.0
+0,468,219,solid intersection,0.0
+0,468,281,separated boxes,0
+0,468,342,separated boxes,0
+0,468,362,separated boxes,0
+0,97,94,separated boxes,0
+0,97,139,separated boxes,0
+0,97,223,separated boxes,0
+0,97,155,separated boxes,0
+0,97,133,separated boxes,0
+0,97,163,separated boxes,0
+0,97,233,separated boxes,0
+0,97,253,separated boxes,0
+0,97,177,separated boxes,0
+0,97,232,separated boxes,0
+0,97,470,solid intersection,0.0
+0,97,530,separated boxes,0
+0,97,105,separated boxes,0
+0,97,219,separated boxes,0
+0,97,281,separated boxes,0
+0,97,342,separated boxes,0
+0,97,362,separated boxes,0
+0,97,468,separated boxes,0
+0,113,94,separated boxes,0
+0,113,139,separated boxes,0
+0,113,223,separated boxes,0
+0,113,155,separated boxes,0
+0,113,133,separated boxes,0
+0,113,163,separated boxes,0
+0,113,233,separated boxes,0
+0,113,253,separated boxes,0
+0,113,177,separated boxes,0
+0,113,232,separated boxes,0
+0,113,470,separated boxes,0
+0,113,530,solid intersection,0.0
+0,113,105,separated boxes,0
+0,113,219,separated boxes,0
+0,113,281,separated boxes,0
+0,113,342,separated boxes,0
+0,113,362,separated boxes,0
+0,113,468,separated boxes,0
+0,113,97,separated boxes,0
+0,154,94,separated boxes,0
+0,154,139,separated boxes,0
+0,154,223,separated boxes,0
+0,154,155,separated boxes,0
+0,154,133,separated boxes,0
+0,154,163,separated boxes,0
+0,154,233,separated boxes,0
+0,154,253,separated boxes,0
+0,154,177,separated boxes,0
+0,154,232,solid intersection,0.0
+0,154,470,separated boxes,0
+0,154,530,separated boxes,0
+0,154,105,separated boxes,0
+0,154,219,separated boxes,0
+0,154,281,separated boxes,0
+0,154,342,separated boxes,0
+0,154,362,separated boxes,0
+0,154,468,separated boxes,0
+0,154,97,separated boxes,0
+0,154,113,separated boxes,0
+0,211,94,separated boxes,0
+0,211,139,separated boxes,0
+0,211,223,separated boxes,0
+0,211,155,separated boxes,0
+0,211,133,separated boxes,0
+0,211,163,separated boxes,0
+0,211,233,separated boxes,0
+0,211,253,separated boxes,0
+0,211,177,solid intersection,0.0
+0,211,232,separated boxes,0
+0,211,470,separated boxes,0
+0,211,530,separated boxes,0
+0,211,105,separated boxes,0
+0,211,219,separated boxes,0
+0,211,281,separated boxes,0
+0,211,342,separated boxes,0
+0,211,362,separated boxes,0
+0,211,468,separated boxes,0
+0,211,97,separated boxes,0
+0,211,113,separated boxes,0
+0,211,154,separated boxes,0
+0,L 12T HS 9,94,separated boxes,0
+0,L 12T HS 9,139,separated boxes,0
+0,L 12T HS 9,223,separated boxes,0
+0,L 12T HS 9,155,separated boxes,0
+0,L 12T HS 9,133,separated boxes,0
+0,L 12T HS 9,163,separated boxes,0
+0,L 12T HS 9,233,separated boxes,0
+0,L 12T HS 9,253,separated boxes,0
+0,L 12T HS 9,177,separated boxes,0
+0,L 12T HS 9,232,separated boxes,0
+0,L 12T HS 9,470,separated boxes,0
+0,L 12T HS 9,530,separated boxes,0
+0,L 12T HS 9,105,separated boxes,0
+0,L 12T HS 9,219,separated boxes,0
+0,L 12T HS 9,281,separated boxes,0
+0,L 12T HS 9,342,separated boxes,0
+0,L 12T HS 9,362,separated boxes,0
+0,L 12T HS 9,468,separated boxes,0
+0,L 12T HS 9,97,separated boxes,0
+0,L 12T HS 9,113,separated boxes,0
+0,L 12T HS 9,154,separated boxes,0
+0,L 12T HS 9,211,separated boxes,0
+0,L 36T HS 10,94,separated boxes,0
+0,L 36T HS 10,139,separated boxes,0
+0,L 36T HS 10,223,solid intersection,0.0
+0,L 36T HS 10,155,solid intersection,0.0
+0,L 36T HS 10,133,separated boxes,0
+0,L 36T HS 10,163,separated boxes,0
+0,L 36T HS 10,233,separated boxes,0
+0,L 36T HS 10,253,separated boxes,0
+0,L 36T HS 10,177,separated boxes,0
+0,L 36T HS 10,232,separated boxes,0
+0,L 36T HS 10,470,separated boxes,0
+0,L 36T HS 10,530,separated boxes,0
+0,L 36T HS 10,105,separated boxes,0
+0,L 36T HS 10,219,separated boxes,0
+0,L 36T HS 10,281,separated boxes,0
+0,L 36T HS 10,342,separated boxes,0
+0,L 36T HS 10,362,separated boxes,0
+0,L 36T HS 10,468,separated boxes,0
+0,L 36T HS 10,97,separated boxes,0
+0,L 36T HS 10,113,separated boxes,0
+0,L 36T HS 10,154,separated boxes,0
+0,L 36T HS 10,211,separated boxes,0
+0,L 36T HS 10,L 12T HS 9,separated boxes,0
+0,R 12T HS 1,94,separated boxes,0
+0,R 12T HS 1,139,separated boxes,0
+0,R 12T HS 1,223,separated boxes,0
+0,R 12T HS 1,155,separated boxes,0
+0,R 12T HS 1,133,separated boxes,0
+0,R 12T HS 1,163,separated boxes,0
+0,R 12T HS 1,233,separated boxes,0
+0,R 12T HS 1,253,separated boxes,0
+0,R 12T HS 1,177,separated boxes,0
+0,R 12T HS 1,232,separated boxes,0
+0,R 12T HS 1,470,separated boxes,0
+0,R 12T HS 1,530,separated boxes,0
+0,R 12T HS 1,105,separated boxes,0
+0,R 12T HS 1,219,separated boxes,0
+0,R 12T HS 1,281,separated boxes,0
+0,R 12T HS 1,342,separated boxes,0
+0,R 12T HS 1,362,separated boxes,0
+0,R 12T HS 1,468,separated boxes,0
+0,R 12T HS 1,97,separated boxes,0
+0,R 12T HS 1,113,separated boxes,0
+0,R 12T HS 1,154,separated boxes,0
+0,R 12T HS 1,211,separated boxes,0
+0,R 12T HS 1,L 12T HS 9,separated boxes,0
+0,R 12T HS 1,L 36T HS 10,separated boxes,0
+0,R 36T HS 2,94,solid intersection,0.0
+0,R 36T HS 2,139,solid intersection,0.0
+0,R 36T HS 2,223,separated boxes,0
+0,R 36T HS 2,155,separated boxes,0
+0,R 36T HS 2,133,separated boxes,0
+0,R 36T HS 2,163,separated boxes,0
+0,R 36T HS 2,233,separated boxes,0
+0,R 36T HS 2,253,separated boxes,0
+0,R 36T HS 2,177,separated boxes,0
+0,R 36T HS 2,232,separated boxes,0
+0,R 36T HS 2,470,separated boxes,0
+0,R 36T HS 2,530,separated boxes,0
+0,R 36T HS 2,105,separated boxes,0
+0,R 36T HS 2,219,separated boxes,0
+0,R 36T HS 2,281,separated boxes,0
+0,R 36T HS 2,342,separated boxes,0
+0,R 36T HS 2,362,separated boxes,0
+0,R 36T HS 2,468,separated boxes,0
+0,R 36T HS 2,97,separated boxes,0
+0,R 36T HS 2,113,separated boxes,0
+0,R 36T HS 2,154,separated boxes,0
+0,R 36T HS 2,211,separated boxes,0
+0,R 36T HS 2,L 12T HS 9,separated boxes,0
+0,R 36T HS 2,L 36T HS 10,separated boxes,0
+0,R 36T HS 2,R 12T HS 1,separated boxes,0
+0.35675,139,94,separated boxes,0
+0.35675,223,94,separated boxes,0
+0.35675,223,139,separated boxes,0
+0.35675,155,94,separated boxes,0
+0.35675,155,139,separated boxes,0
+0.35675,155,223,separated boxes,0
+0.35675,133,94,separated boxes,0
+0.35675,133,139,separated boxes,0
+0.35675,133,223,separated boxes,0
+0.35675,133,155,separated boxes,0
+0.35675,163,94,separated boxes,0
+0.35675,163,139,separated boxes,0
+0.35675,163,223,separated boxes,0
+0.35675,163,155,separated boxes,0
+0.35675,163,133,separated boxes,0
+0.35675,233,94,separated boxes,0
+0.35675,233,139,separated boxes,0
+0.35675,233,223,separated boxes,0
+0.35675,233,155,separated boxes,0
+0.35675,233,133,separated boxes,0
+0.35675,233,163,separated boxes,0
+0.35675,253,94,separated boxes,0
+0.35675,253,139,separated boxes,0
+0.35675,253,223,separated boxes,0
+0.35675,253,155,separated boxes,0
+0.35675,253,133,separated boxes,0
+0.35675,253,163,separated boxes,0
+0.35675,253,233,separated boxes,0
+0.35675,177,94,separated boxes,0
+0.35675,177,139,separated boxes,0
+0.35675,177,223,solid intersection,0.0
+0.35675,177,155,separated boxes,0
+0.35675,177,133,separated boxes,0
+0.35675,177,163,separated boxes,0
+0.35675,177,233,separated boxes,0
+0.35675,177,253,separated boxes,0
+0.35675,232,94,separated boxes,0
+0.35675,232,139,separated boxes,0
+0.35675,232,223,separated boxes,0
+0.35675,232,155,solid intersection,0.0
+0.35675,232,133,separated boxes,0
+0.35675,232,163,separated boxes,0
+0.35675,232,233,separated boxes,0
+0.35675,232,253,separated boxes,0
+0.35675,232,177,separated boxes,0
+0.35675,470,94,separated boxes,0
+0.35675,470,139,solid intersection,0.0
+0.35675,470,223,separated boxes,0
+0.35675,470,155,separated boxes,0
+0.35675,470,133,separated boxes,0
+0.35675,470,163,separated boxes,0
+0.35675,470,233,separated boxes,0
+0.35675,470,253,separated boxes,0
+0.35675,470,177,separated boxes,0
+0.35675,470,232,separated boxes,0
+0.35675,530,94,solid intersection,0.0
+0.35675,530,139,separated boxes,0
+0.35675,530,223,separated boxes,0
+0.35675,530,155,separated boxes,0
+0.35675,530,133,separated boxes,0
+0.35675,530,163,separated boxes,0
+0.35675,530,233,separated boxes,0
+0.35675,530,253,separated boxes,0
+0.35675,530,177,separated boxes,0
+0.35675,530,232,separated boxes,0
+0.35675,530,470,separated boxes,0
+0.35675,105,94,separated boxes,0
+0.35675,105,139,separated boxes,0
+0.35675,105,223,separated boxes,0
+0.35675,105,155,separated boxes,0
+0.35675,105,133,separated boxes,0
+0.35675,105,163,separated boxes,0
+0.35675,105,233,separated boxes,0
+0.35675,105,253,separated boxes,0
+0.35675,105,177,separated boxes,0
+0.35675,105,232,separated boxes,0
+0.35675,105,470,separated boxes,0
+0.35675,105,530,separated boxes,0
+0.35675,219,94,separated boxes,0
+0.35675,219,139,separated boxes,0
+0.35675,219,223,separated boxes,0
+0.35675,219,155,separated boxes,0
+0.35675,219,133,separated boxes,0
+0.35675,219,163,separated boxes,0
+0.35675,219,233,separated boxes,0
+0.35675,219,253,separated boxes,0
+0.35675,219,177,separated boxes,0
+0.35675,219,232,separated boxes,0
+0.35675,219,470,separated boxes,0
+0.35675,219,530,separated boxes,0
+0.35675,219,105,separated boxes,0
+0.35675,281,94,separated boxes,0
+0.35675,281,139,separated boxes,0
+0.35675,281,223,separated boxes,0
+0.35675,281,155,separated boxes,0
+0.35675,281,133,separated boxes,0
+0.35675,281,163,separated boxes,0
+0.35675,281,233,separated boxes,0
+0.35675,281,253,separated boxes,0
+0.35675,281,177,separated boxes,0
+0.35675,281,232,separated boxes,0
+0.35675,281,470,separated boxes,0
+0.35675,281,530,separated boxes,0
+0.35675,281,105,separated boxes,0
+0.35675,281,219,separated boxes,0
+0.35675,342,94,separated boxes,0
+0.35675,342,139,separated boxes,0
+0.35675,342,223,separated boxes,0
+0.35675,342,155,separated boxes,0
+0.35675,342,133,separated boxes,0
+0.35675,342,163,separated boxes,0
+0.35675,342,233,separated boxes,0
+0.35675,342,253,separated boxes,0
+0.35675,342,177,separated boxes,0
+0.35675,342,232,separated boxes,0
+0.35675,342,470,separated boxes,0
+0.35675,342,530,separated boxes,0
+0.35675,342,105,separated boxes,0
+0.35675,342,219,separated boxes,0
+0.35675,342,281,separated boxes,0
+0.35675,362,94,separated boxes,0
+0.35675,362,139,separated boxes,0
+0.35675,362,223,separated boxes,0
+0.35675,362,155,separated boxes,0
+0.35675,362,133,separated boxes,0
+0.35675,362,163,separated boxes,0
+0.35675,362,233,separated boxes,0
+0.35675,362,253,separated boxes,0
+0.35675,362,177,separated boxes,0
+0.35675,362,232,separated boxes,0
+0.35675,362,470,separated boxes,0
+0.35675,362,530,separated boxes,0
+0.35675,362,105,separated boxes,0
+0.35675,362,219,separated boxes,0
+0.35675,362,281,solid intersection,0.0
+0.35675,362,342,solid intersection,0.0
+0.35675,468,94,separated boxes,0
+0.35675,468,139,separated boxes,0
+0.35675,468,223,separated boxes,0
+0.35675,468,155,separated boxes,0
+0.35675,468,133,separated boxes,0
+0.35675,468,163,separated boxes,0
+0.35675,468,233,separated boxes,0
+0.35675,468,253,separated boxes,0
+0.35675,468,177,separated boxes,0
+0.35675,468,232,separated boxes,0
+0.35675,468,470,separated boxes,0
+0.35675,468,530,separated boxes,0
+0.35675,468,105,solid intersection,0.0
+0.35675,468,219,solid intersection,0.0
+0.35675,468,281,separated boxes,0
+0.35675,468,342,separated boxes,0
+0.35675,468,362,separated boxes,0
+0.35675,97,94,separated boxes,0
+0.35675,97,139,separated boxes,0
+0.35675,97,223,separated boxes,0
+0.35675,97,155,separated boxes,0
+0.35675,97,133,separated boxes,0
+0.35675,97,163,separated boxes,0
+0.35675,97,233,separated boxes,0
+0.35675,97,253,separated boxes,0
+0.35675,97,177,separated boxes,0
+0.35675,97,232,separated boxes,0
+0.35675,97,470,solid intersection,0.0
+0.35675,97,530,separated boxes,0
+0.35675,97,105,separated boxes,0
+0.35675,97,219,separated boxes,0
+0.35675,97,281,separated boxes,0
+0.35675,97,342,separated boxes,0
+0.35675,97,362,separated boxes,0
+0.35675,97,468,separated boxes,0
+0.35675,113,94,separated boxes,0
+0.35675,113,139,separated boxes,0
+0.35675,113,223,separated boxes,0
+0.35675,113,155,separated boxes,0
+0.35675,113,133,separated boxes,0
+0.35675,113,163,separated boxes,0
+0.35675,113,233,separated boxes,0
+0.35675,113,253,separated boxes,0
+0.35675,113,177,separated boxes,0
+0.35675,113,232,separated boxes,0
+0.35675,113,470,separated boxes,0
+0.35675,113,530,solid intersection,0.0
+0.35675,113,105,separated boxes,0
+0.35675,113,219,separated boxes,0
+0.35675,113,281,separated boxes,0
+0.35675,113,342,separated boxes,0
+0.35675,113,362,separated boxes,0
+0.35675,113,468,separated boxes,0
+0.35675,113,97,separated boxes,0
+0.35675,154,94,separated boxes,0
+0.35675,154,139,separated boxes,0
+0.35675,154,223,separated boxes,0
+0.35675,154,155,separated boxes,0
+0.35675,154,133,separated boxes,0
+0.35675,154,163,separated boxes,0
+0.35675,154,233,separated boxes,0
+0.35675,154,253,separated boxes,0
+0.35675,154,177,separated boxes,0
+0.35675,154,232,solid intersection,0.0
+0.35675,154,470,separated boxes,0
+0.35675,154,530,separated boxes,0
+0.35675,154,105,separated boxes,0
+0.35675,154,219,separated boxes,0
+0.35675,154,281,separated boxes,0
+0.35675,154,342,separated boxes,0
+0.35675,154,362,separated boxes,0
+0.35675,154,468,separated boxes,0
+0.35675,154,97,separated boxes,0
+0.35675,154,113,separated boxes,0
+0.35675,211,94,separated boxes,0
+0.35675,211,139,separated boxes,0
+0.35675,211,223,separated boxes,0
+0.35675,211,155,separated boxes,0
+0.35675,211,133,separated boxes,0
+0.35675,211,163,separated boxes,0
+0.35675,211,233,separated boxes,0
+0.35675,211,253,separated boxes,0
+0.35675,211,177,solid intersection,0.0
+0.35675,211,232,separated boxes,0
+0.35675,211,470,separated boxes,0
+0.35675,211,530,separated boxes,0
+0.35675,211,105,separated boxes,0
+0.35675,211,219,separated boxes,0
+0.35675,211,281,separated boxes,0
+0.35675,211,342,separated boxes,0
+0.35675,211,362,separated boxes,0
+0.35675,211,468,separated boxes,0
+0.35675,211,97,separated boxes,0
+0.35675,211,113,separated boxes,0
+0.35675,211,154,separated boxes,0
+0.35675,L 12T HS 9,94,separated boxes,0
+0.35675,L 12T HS 9,139,separated boxes,0
+0.35675,L 12T HS 9,223,separated boxes,0
+0.35675,L 12T HS 9,155,separated boxes,0
+0.35675,L 12T HS 9,133,separated boxes,0
+0.35675,L 12T HS 9,163,separated boxes,0
+0.35675,L 12T HS 9,233,separated boxes,0
+0.35675,L 12T HS 9,253,separated boxes,0
+0.35675,L 12T HS 9,177,separated boxes,0
+0.35675,L 12T HS 9,232,separated boxes,0
+0.35675,L 12T HS 9,470,separated boxes,0
+0.35675,L 12T HS 9,530,separated boxes,0
+0.35675,L 12T HS 9,105,separated boxes,0
+0.35675,L 12T HS 9,219,separated boxes,0
+0.35675,L 12T HS 9,281,separated boxes,0
+0.35675,L 12T HS 9,342,separated boxes,0
+0.35675,L 12T HS 9,362,separated boxes,0
+0.35675,L 12T HS 9,468,separated boxes,0
+0.35675,L 12T HS 9,97,separated boxes,0
+0.35675,L 12T HS 9,113,separated boxes,0
+0.35675,L 12T HS 9,154,separated boxes,0
+0.35675,L 12T HS 9,211,separated boxes,0
+0.35675,L 36T HS 10,94,separated boxes,0
+0.35675,L 36T HS 10,139,separated boxes,0
+0.35675,L 36T HS 10,223,solid intersection,0.0
+0.35675,L 36T HS 10,155,solid intersection,0.0
+0.35675,L 36T HS 10,133,separated boxes,0
+0.35675,L 36T HS 10,163,separated boxes,0
+0.35675,L 36T HS 10,233,separated boxes,0
+0.35675,L 36T HS 10,253,separated boxes,0
+0.35675,L 36T HS 10,177,separated boxes,0
+0.35675,L 36T HS 10,232,separated boxes,0
+0.35675,L 36T HS 10,470,separated boxes,0
+0.35675,L 36T HS 10,530,separated boxes,0
+0.35675,L 36T HS 10,105,separated boxes,0
+0.35675,L 36T HS 10,219,separated boxes,0
+0.35675,L 36T HS 10,281,separated boxes,0
+0.35675,L 36T HS 10,342,separated boxes,0
+0.35675,L 36T HS 10,362,separated boxes,0
+0.35675,L 36T HS 10,468,separated boxes,0
+0.35675,L 36T HS 10,97,separated boxes,0
+0.35675,L 36T HS 10,113,separated boxes,0
+0.35675,L 36T HS 10,154,separated boxes,0
+0.35675,L 36T HS 10,211,separated boxes,0
+0.35675,L 36T HS 10,L 12T HS 9,separated boxes,0
+0.35675,R 12T HS 1,94,separated boxes,0
+0.35675,R 12T HS 1,139,separated boxes,0
+0.35675,R 12T HS 1,223,separated boxes,0
+0.35675,R 12T HS 1,155,separated boxes,0
+0.35675,R 12T HS 1,133,separated boxes,0
+0.35675,R 12T HS 1,163,separated boxes,0
+0.35675,R 12T HS 1,233,separated boxes,0
+0.35675,R 12T HS 1,253,separated boxes,0
+0.35675,R 12T HS 1,177,separated boxes,0
+0.35675,R 12T HS 1,232,separated boxes,0
+0.35675,R 12T HS 1,470,separated boxes,0
+0.35675,R 12T HS 1,530,separated boxes,0
+0.35675,R 12T HS 1,105,separated boxes,0
+0.35675,R 12T HS 1,219,separated boxes,0
+0.35675,R 12T HS 1,281,separated boxes,0
+0.35675,R 12T HS 1,342,separated boxes,0
+0.35675,R 12T HS 1,362,separated boxes,0
+0.35675,R 12T HS 1,468,separated boxes,0
+0.35675,R 12T HS 1,97,separated boxes,0
+0.35675,R 12T HS 1,113,separated boxes,0
+0.35675,R 12T HS 1,154,separated boxes,0
+0.35675,R 12T HS 1,211,separated boxes,0
+0.35675,R 12T HS 1,L 12T HS 9,separated boxes,0
+0.35675,R 12T HS 1,L 36T HS 10,separated boxes,0
+0.35675,R 36T HS 2,94,solid intersection,0.0
+0.35675,R 36T HS 2,139,solid intersection,0.0
+0.35675,R 36T HS 2,223,separated boxes,0
+0.35675,R 36T HS 2,155,separated boxes,0
+0.35675,R 36T HS 2,133,separated boxes,0
+0.35675,R 36T HS 2,163,separated boxes,0
+0.35675,R 36T HS 2,233,separated boxes,0
+0.35675,R 36T HS 2,253,separated boxes,0
+0.35675,R 36T HS 2,177,separated boxes,0
+0.35675,R 36T HS 2,232,separated boxes,0
+0.35675,R 36T HS 2,470,separated boxes,0
+0.35675,R 36T HS 2,530,separated boxes,0
+0.35675,R 36T HS 2,105,separated boxes,0
+0.35675,R 36T HS 2,219,separated boxes,0
+0.35675,R 36T HS 2,281,separated boxes,0
+0.35675,R 36T HS 2,342,separated boxes,0
+0.35675,R 36T HS 2,362,separated boxes,0
+0.35675,R 36T HS 2,468,separated boxes,0
+0.35675,R 36T HS 2,97,separated boxes,0
+0.35675,R 36T HS 2,113,separated boxes,0
+0.35675,R 36T HS 2,154,separated boxes,0
+0.35675,R 36T HS 2,211,separated boxes,0
+0.35675,R 36T HS 2,L 12T HS 9,separated boxes,0
+0.35675,R 36T HS 2,L 36T HS 10,separated boxes,0
+0.35675,R 36T HS 2,R 12T HS 1,separated boxes,0
+0.44425,139,94,separated boxes,0
+0.44425,223,94,separated boxes,0
+0.44425,223,139,separated boxes,0
+0.44425,155,94,separated boxes,0
+0.44425,155,139,separated boxes,0
+0.44425,155,223,separated boxes,0
+0.44425,133,94,separated boxes,0
+0.44425,133,139,separated boxes,0
+0.44425,133,223,separated boxes,0
+0.44425,133,155,separated boxes,0
+0.44425,163,94,separated boxes,0
+0.44425,163,139,separated boxes,0
+0.44425,163,223,separated boxes,0
+0.44425,163,155,separated boxes,0
+0.44425,163,133,separated boxes,0
+0.44425,233,94,separated boxes,0
+0.44425,233,139,separated boxes,0
+0.44425,233,223,separated boxes,0
+0.44425,233,155,separated boxes,0
+0.44425,233,133,separated boxes,0
+0.44425,233,163,separated boxes,0
+0.44425,253,94,separated boxes,0
+0.44425,253,139,separated boxes,0
+0.44425,253,223,separated boxes,0
+0.44425,253,155,separated boxes,0
+0.44425,253,133,separated boxes,0
+0.44425,253,163,separated boxes,0
+0.44425,253,233,separated boxes,0
+0.44425,177,94,separated boxes,0
+0.44425,177,139,separated boxes,0
+0.44425,177,223,solid intersection,0.0
+0.44425,177,155,separated boxes,0
+0.44425,177,133,separated boxes,0
+0.44425,177,163,separated boxes,0
+0.44425,177,233,separated boxes,0
+0.44425,177,253,separated boxes,0
+0.44425,232,94,separated boxes,0
+0.44425,232,139,separated boxes,0
+0.44425,232,223,separated boxes,0
+0.44425,232,155,solid intersection,0.0
+0.44425,232,133,separated boxes,0
+0.44425,232,163,separated boxes,0
+0.44425,232,233,separated boxes,0
+0.44425,232,253,separated boxes,0
+0.44425,232,177,separated boxes,0
+0.44425,470,94,separated boxes,0
+0.44425,470,139,solid intersection,0.0
+0.44425,470,223,separated boxes,0
+0.44425,470,155,separated boxes,0
+0.44425,470,133,separated boxes,0
+0.44425,470,163,separated boxes,0
+0.44425,470,233,separated boxes,0
+0.44425,470,253,separated boxes,0
+0.44425,470,177,separated boxes,0
+0.44425,470,232,separated boxes,0
+0.44425,530,94,solid intersection,0.0
+0.44425,530,139,separated boxes,0
+0.44425,530,223,separated boxes,0
+0.44425,530,155,separated boxes,0
+0.44425,530,133,separated boxes,0
+0.44425,530,163,separated boxes,0
+0.44425,530,233,separated boxes,0
+0.44425,530,253,separated boxes,0
+0.44425,530,177,separated boxes,0
+0.44425,530,232,separated boxes,0
+0.44425,530,470,separated boxes,0
+0.44425,105,94,separated boxes,0
+0.44425,105,139,separated boxes,0
+0.44425,105,223,separated boxes,0
+0.44425,105,155,separated boxes,0
+0.44425,105,133,separated boxes,0
+0.44425,105,163,separated boxes,0
+0.44425,105,233,separated boxes,0
+0.44425,105,253,separated boxes,0
+0.44425,105,177,separated boxes,0
+0.44425,105,232,separated boxes,0
+0.44425,105,470,separated boxes,0
+0.44425,105,530,separated boxes,0
+0.44425,219,94,separated boxes,0
+0.44425,219,139,separated boxes,0
+0.44425,219,223,separated boxes,0
+0.44425,219,155,separated boxes,0
+0.44425,219,133,separated boxes,0
+0.44425,219,163,separated boxes,0
+0.44425,219,233,separated boxes,0
+0.44425,219,253,separated boxes,0
+0.44425,219,177,separated boxes,0
+0.44425,219,232,separated boxes,0
+0.44425,219,470,separated boxes,0
+0.44425,219,530,separated boxes,0
+0.44425,219,105,separated boxes,0
+0.44425,281,94,separated boxes,0
+0.44425,281,139,separated boxes,0
+0.44425,281,223,separated boxes,0
+0.44425,281,155,separated boxes,0
+0.44425,281,133,separated boxes,0
+0.44425,281,163,separated boxes,0
+0.44425,281,233,separated boxes,0
+0.44425,281,253,separated boxes,0
+0.44425,281,177,separated boxes,0
+0.44425,281,232,separated boxes,0
+0.44425,281,470,separated boxes,0
+0.44425,281,530,separated boxes,0
+0.44425,281,105,separated boxes,0
+0.44425,281,219,separated boxes,0
+0.44425,342,94,separated boxes,0
+0.44425,342,139,separated boxes,0
+0.44425,342,223,separated boxes,0
+0.44425,342,155,separated boxes,0
+0.44425,342,133,separated boxes,0
+0.44425,342,163,separated boxes,0
+0.44425,342,233,separated boxes,0
+0.44425,342,253,separated boxes,0
+0.44425,342,177,separated boxes,0
+0.44425,342,232,separated boxes,0
+0.44425,342,470,separated boxes,0
+0.44425,342,530,separated boxes,0
+0.44425,342,105,separated boxes,0
+0.44425,342,219,separated boxes,0
+0.44425,342,281,separated boxes,0
+0.44425,362,94,separated boxes,0
+0.44425,362,139,separated boxes,0
+0.44425,362,223,separated boxes,0
+0.44425,362,155,separated boxes,0
+0.44425,362,133,separated boxes,0
+0.44425,362,163,separated boxes,0
+0.44425,362,233,separated boxes,0
+0.44425,362,253,separated boxes,0
+0.44425,362,177,separated boxes,0
+0.44425,362,232,separated boxes,0
+0.44425,362,470,separated boxes,0
+0.44425,362,530,separated boxes,0
+0.44425,362,105,separated boxes,0
+0.44425,362,219,separated boxes,0
+0.44425,362,281,solid intersection,0.0
+0.44425,362,342,solid intersection,0.0
+0.44425,468,94,separated boxes,0
+0.44425,468,139,separated boxes,0
+0.44425,468,223,separated boxes,0
+0.44425,468,155,separated boxes,0
+0.44425,468,133,separated boxes,0
+0.44425,468,163,separated boxes,0
+0.44425,468,233,separated boxes,0
+0.44425,468,253,separated boxes,0
+0.44425,468,177,separated boxes,0
+0.44425,468,232,separated boxes,0
+0.44425,468,470,separated boxes,0
+0.44425,468,530,separated boxes,0
+0.44425,468,105,solid intersection,0.0
+0.44425,468,219,solid intersection,0.0
+0.44425,468,281,separated boxes,0
+0.44425,468,342,separated boxes,0
+0.44425,468,362,separated boxes,0
+0.44425,97,94,separated boxes,0
+0.44425,97,139,separated boxes,0
+0.44425,97,223,separated boxes,0
+0.44425,97,155,separated boxes,0
+0.44425,97,133,separated boxes,0
+0.44425,97,163,separated boxes,0
+0.44425,97,233,separated boxes,0
+0.44425,97,253,separated boxes,0
+0.44425,97,177,separated boxes,0
+0.44425,97,232,separated boxes,0
+0.44425,97,470,solid intersection,0.0
+0.44425,97,530,separated boxes,0
+0.44425,97,105,separated boxes,0
+0.44425,97,219,separated boxes,0
+0.44425,97,281,separated boxes,0
+0.44425,97,342,separated boxes,0
+0.44425,97,362,separated boxes,0
+0.44425,97,468,separated boxes,0
+0.44425,113,94,separated boxes,0
+0.44425,113,139,separated boxes,0
+0.44425,113,223,separated boxes,0
+0.44425,113,155,separated boxes,0
+0.44425,113,133,separated boxes,0
+0.44425,113,163,separated boxes,0
+0.44425,113,233,separated boxes,0
+0.44425,113,253,separated boxes,0
+0.44425,113,177,separated boxes,0
+0.44425,113,232,separated boxes,0
+0.44425,113,470,separated boxes,0
+0.44425,113,530,solid intersection,0.0
+0.44425,113,105,separated boxes,0
+0.44425,113,219,separated boxes,0
+0.44425,113,281,separated boxes,0
+0.44425,113,342,separated boxes,0
+0.44425,113,362,separated boxes,0
+0.44425,113,468,separated boxes,0
+0.44425,113,97,separated boxes,0
+0.44425,154,94,separated boxes,0
+0.44425,154,139,separated boxes,0
+0.44425,154,223,separated boxes,0
+0.44425,154,155,separated boxes,0
+0.44425,154,133,separated boxes,0
+0.44425,154,163,separated boxes,0
+0.44425,154,233,separated boxes,0
+0.44425,154,253,separated boxes,0
+0.44425,154,177,separated boxes,0
+0.44425,154,232,solid intersection,0.0
+0.44425,154,470,separated boxes,0
+0.44425,154,530,separated boxes,0
+0.44425,154,105,separated boxes,0
+0.44425,154,219,separated boxes,0
+0.44425,154,281,separated boxes,0
+0.44425,154,342,separated boxes,0
+0.44425,154,362,separated boxes,0
+0.44425,154,468,separated boxes,0
+0.44425,154,97,separated boxes,0
+0.44425,154,113,separated boxes,0
+0.44425,211,94,separated boxes,0
+0.44425,211,139,separated boxes,0
+0.44425,211,223,separated boxes,0
+0.44425,211,155,separated boxes,0
+0.44425,211,133,separated boxes,0
+0.44425,211,163,separated boxes,0
+0.44425,211,233,separated boxes,0
+0.44425,211,253,separated boxes,0
+0.44425,211,177,solid intersection,0.0
+0.44425,211,232,separated boxes,0
+0.44425,211,470,separated boxes,0
+0.44425,211,530,separated boxes,0
+0.44425,211,105,separated boxes,0
+0.44425,211,219,separated boxes,0
+0.44425,211,281,separated boxes,0
+0.44425,211,342,separated boxes,0
+0.44425,211,362,separated boxes,0
+0.44425,211,468,separated boxes,0
+0.44425,211,97,separated boxes,0
+0.44425,211,113,separated boxes,0
+0.44425,211,154,separated boxes,0
+0.44425,L 12T HS 9,94,separated boxes,0
+0.44425,L 12T HS 9,139,separated boxes,0
+0.44425,L 12T HS 9,223,separated boxes,0
+0.44425,L 12T HS 9,155,separated boxes,0
+0.44425,L 12T HS 9,133,separated boxes,0
+0.44425,L 12T HS 9,163,separated boxes,0
+0.44425,L 12T HS 9,233,separated boxes,0
+0.44425,L 12T HS 9,253,separated boxes,0
+0.44425,L 12T HS 9,177,separated boxes,0
+0.44425,L 12T HS 9,232,separated boxes,0
+0.44425,L 12T HS 9,470,separated boxes,0
+0.44425,L 12T HS 9,530,separated boxes,0
+0.44425,L 12T HS 9,105,separated boxes,0
+0.44425,L 12T HS 9,219,separated boxes,0
+0.44425,L 12T HS 9,281,separated boxes,0
+0.44425,L 12T HS 9,342,separated boxes,0
+0.44425,L 12T HS 9,362,separated boxes,0
+0.44425,L 12T HS 9,468,separated boxes,0
+0.44425,L 12T HS 9,97,separated boxes,0
+0.44425,L 12T HS 9,113,separated boxes,0
+0.44425,L 12T HS 9,154,separated boxes,0
+0.44425,L 12T HS 9,211,separated boxes,0
+0.44425,L 36T HS 10,94,separated boxes,0
+0.44425,L 36T HS 10,139,separated boxes,0
+0.44425,L 36T HS 10,223,separated boxes,0
+0.44425,L 36T HS 10,155,separated boxes,0
+0.44425,L 36T HS 10,133,separated boxes,0
+0.44425,L 36T HS 10,163,separated boxes,0
+0.44425,L 36T HS 10,233,separated boxes,0
+0.44425,L 36T HS 10,253,separated boxes,0
+0.44425,L 36T HS 10,177,separated boxes,0
+0.44425,L 36T HS 10,232,separated boxes,0
+0.44425,L 36T HS 10,470,separated boxes,0
+0.44425,L 36T HS 10,530,separated boxes,0
+0.44425,L 36T HS 10,105,separated boxes,0
+0.44425,L 36T HS 10,219,separated boxes,0
+0.44425,L 36T HS 10,281,separated boxes,0
+0.44425,L 36T HS 10,342,separated boxes,0
+0.44425,L 36T HS 10,362,separated boxes,0
+0.44425,L 36T HS 10,468,separated boxes,0
+0.44425,L 36T HS 10,97,separated boxes,0
+0.44425,L 36T HS 10,113,separated boxes,0
+0.44425,L 36T HS 10,154,separated boxes,0
+0.44425,L 36T HS 10,211,separated boxes,0
+0.44425,L 36T HS 10,L 12T HS 9,separated boxes,0
+0.44425,R 12T HS 1,94,separated boxes,0
+0.44425,R 12T HS 1,139,separated boxes,0
+0.44425,R 12T HS 1,223,separated boxes,0
+0.44425,R 12T HS 1,155,separated boxes,0
+0.44425,R 12T HS 1,133,separated boxes,0
+0.44425,R 12T HS 1,163,separated boxes,0
+0.44425,R 12T HS 1,233,separated boxes,0
+0.44425,R 12T HS 1,253,separated boxes,0
+0.44425,R 12T HS 1,177,separated boxes,0
+0.44425,R 12T HS 1,232,separated boxes,0
+0.44425,R 12T HS 1,470,separated boxes,0
+0.44425,R 12T HS 1,530,separated boxes,0
+0.44425,R 12T HS 1,105,separated boxes,0
+0.44425,R 12T HS 1,219,separated boxes,0
+0.44425,R 12T HS 1,281,separated boxes,0
+0.44425,R 12T HS 1,342,separated boxes,0
+0.44425,R 12T HS 1,362,separated boxes,0
+0.44425,R 12T HS 1,468,separated boxes,0
+0.44425,R 12T HS 1,97,separated boxes,0
+0.44425,R 12T HS 1,113,separated boxes,0
+0.44425,R 12T HS 1,154,separated boxes,0
+0.44425,R 12T HS 1,211,separated boxes,0
+0.44425,R 12T HS 1,L 12T HS 9,separated boxes,0
+0.44425,R 12T HS 1,L 36T HS 10,separated boxes,0
+0.44425,R 36T HS 2,94,separated boxes,0
+0.44425,R 36T HS 2,139,separated boxes,0
+0.44425,R 36T HS 2,223,separated boxes,0
+0.44425,R 36T HS 2,155,separated boxes,0
+0.44425,R 36T HS 2,133,separated boxes,0
+0.44425,R 36T HS 2,163,separated boxes,0
+0.44425,R 36T HS 2,233,separated boxes,0
+0.44425,R 36T HS 2,253,separated boxes,0
+0.44425,R 36T HS 2,177,separated boxes,0
+0.44425,R 36T HS 2,232,separated boxes,0
+0.44425,R 36T HS 2,470,separated boxes,0
+0.44425,R 36T HS 2,530,separated boxes,0
+0.44425,R 36T HS 2,105,separated boxes,0
+0.44425,R 36T HS 2,219,separated boxes,0
+0.44425,R 36T HS 2,281,separated boxes,0
+0.44425,R 36T HS 2,342,separated boxes,0
+0.44425,R 36T HS 2,362,separated boxes,0
+0.44425,R 36T HS 2,468,separated boxes,0
+0.44425,R 36T HS 2,97,separated boxes,0
+0.44425,R 36T HS 2,113,separated boxes,0
+0.44425,R 36T HS 2,154,separated boxes,0
+0.44425,R 36T HS 2,211,separated boxes,0
+0.44425,R 36T HS 2,L 12T HS 9,separated boxes,0
+0.44425,R 36T HS 2,L 36T HS 10,separated boxes,0
+0.44425,R 36T HS 2,R 12T HS 1,separated boxes,0
+0.53175,139,94,separated boxes,0
+0.53175,223,94,separated boxes,0
+0.53175,223,139,separated boxes,0
+0.53175,155,94,separated boxes,0
+0.53175,155,139,separated boxes,0
+0.53175,155,223,separated boxes,0
+0.53175,133,94,separated boxes,0
+0.53175,133,139,separated boxes,0
+0.53175,133,223,separated boxes,0
+0.53175,133,155,separated boxes,0
+0.53175,163,94,separated boxes,0
+0.53175,163,139,separated boxes,0
+0.53175,163,223,separated boxes,0
+0.53175,163,155,separated boxes,0
+0.53175,163,133,separated boxes,0
+0.53175,233,94,separated boxes,0
+0.53175,233,139,separated boxes,0
+0.53175,233,223,separated boxes,0
+0.53175,233,155,separated boxes,0
+0.53175,233,133,separated boxes,0
+0.53175,233,163,separated boxes,0
+0.53175,253,94,separated boxes,0
+0.53175,253,139,separated boxes,0
+0.53175,253,223,separated boxes,0
+0.53175,253,155,separated boxes,0
+0.53175,253,133,separated boxes,0
+0.53175,253,163,separated boxes,0
+0.53175,253,233,separated boxes,0
+0.53175,177,94,separated boxes,0
+0.53175,177,139,separated boxes,0
+0.53175,177,223,solid intersection,0.0
+0.53175,177,155,separated boxes,0
+0.53175,177,133,separated boxes,0
+0.53175,177,163,separated boxes,0
+0.53175,177,233,separated boxes,0
+0.53175,177,253,separated boxes,0
+0.53175,232,94,separated boxes,0
+0.53175,232,139,separated boxes,0
+0.53175,232,223,separated boxes,0
+0.53175,232,155,solid intersection,0.0
+0.53175,232,133,separated boxes,0
+0.53175,232,163,separated boxes,0
+0.53175,232,233,separated boxes,0
+0.53175,232,253,separated boxes,0
+0.53175,232,177,separated boxes,0
+0.53175,470,94,separated boxes,0
+0.53175,470,139,solid intersection,0.0
+0.53175,470,223,separated boxes,0
+0.53175,470,155,separated boxes,0
+0.53175,470,133,separated boxes,0
+0.53175,470,163,separated boxes,0
+0.53175,470,233,separated boxes,0
+0.53175,470,253,separated boxes,0
+0.53175,470,177,separated boxes,0
+0.53175,470,232,separated boxes,0
+0.53175,530,94,solid intersection,0.0
+0.53175,530,139,separated boxes,0
+0.53175,530,223,separated boxes,0
+0.53175,530,155,separated boxes,0
+0.53175,530,133,separated boxes,0
+0.53175,530,163,separated boxes,0
+0.53175,530,233,separated boxes,0
+0.53175,530,253,separated boxes,0
+0.53175,530,177,separated boxes,0
+0.53175,530,232,separated boxes,0
+0.53175,530,470,separated boxes,0
+0.53175,105,94,separated boxes,0
+0.53175,105,139,separated boxes,0
+0.53175,105,223,separated boxes,0
+0.53175,105,155,separated boxes,0
+0.53175,105,133,separated boxes,0
+0.53175,105,163,separated boxes,0
+0.53175,105,233,separated boxes,0
+0.53175,105,253,separated boxes,0
+0.53175,105,177,separated boxes,0
+0.53175,105,232,separated boxes,0
+0.53175,105,470,separated boxes,0
+0.53175,105,530,separated boxes,0
+0.53175,219,94,separated boxes,0
+0.53175,219,139,separated boxes,0
+0.53175,219,223,separated boxes,0
+0.53175,219,155,separated boxes,0
+0.53175,219,133,separated boxes,0
+0.53175,219,163,separated boxes,0
+0.53175,219,233,separated boxes,0
+0.53175,219,253,separated boxes,0
+0.53175,219,177,separated boxes,0
+0.53175,219,232,separated boxes,0
+0.53175,219,470,separated boxes,0
+0.53175,219,530,separated boxes,0
+0.53175,219,105,separated boxes,0
+0.53175,281,94,separated boxes,0
+0.53175,281,139,separated boxes,0
+0.53175,281,223,separated boxes,0
+0.53175,281,155,separated boxes,0
+0.53175,281,133,separated boxes,0
+0.53175,281,163,separated boxes,0
+0.53175,281,233,separated boxes,0
+0.53175,281,253,separated boxes,0
+0.53175,281,177,separated boxes,0
+0.53175,281,232,separated boxes,0
+0.53175,281,470,separated boxes,0
+0.53175,281,530,separated boxes,0
+0.53175,281,105,separated boxes,0
+0.53175,281,219,separated boxes,0
+0.53175,342,94,separated boxes,0
+0.53175,342,139,separated boxes,0
+0.53175,342,223,separated boxes,0
+0.53175,342,155,separated boxes,0
+0.53175,342,133,separated boxes,0
+0.53175,342,163,separated boxes,0
+0.53175,342,233,separated boxes,0
+0.53175,342,253,separated boxes,0
+0.53175,342,177,separated boxes,0
+0.53175,342,232,separated boxes,0
+0.53175,342,470,separated boxes,0
+0.53175,342,530,separated boxes,0
+0.53175,342,105,separated boxes,0
+0.53175,342,219,separated boxes,0
+0.53175,342,281,separated boxes,0
+0.53175,362,94,separated boxes,0
+0.53175,362,139,separated boxes,0
+0.53175,362,223,separated boxes,0
+0.53175,362,155,separated boxes,0
+0.53175,362,133,separated boxes,0
+0.53175,362,163,separated boxes,0
+0.53175,362,233,separated boxes,0
+0.53175,362,253,separated boxes,0
+0.53175,362,177,separated boxes,0
+0.53175,362,232,separated boxes,0
+0.53175,362,470,separated boxes,0
+0.53175,362,530,separated boxes,0
+0.53175,362,105,separated boxes,0
+0.53175,362,219,separated boxes,0
+0.53175,362,281,solid intersection,0.0
+0.53175,362,342,solid intersection,0.0
+0.53175,468,94,separated boxes,0
+0.53175,468,139,separated boxes,0
+0.53175,468,223,separated boxes,0
+0.53175,468,155,separated boxes,0
+0.53175,468,133,separated boxes,0
+0.53175,468,163,separated boxes,0
+0.53175,468,233,separated boxes,0
+0.53175,468,253,separated boxes,0
+0.53175,468,177,separated boxes,0
+0.53175,468,232,separated boxes,0
+0.53175,468,470,separated boxes,0
+0.53175,468,530,separated boxes,0
+0.53175,468,105,solid intersection,0.0
+0.53175,468,219,solid intersection,0.0
+0.53175,468,281,separated boxes,0
+0.53175,468,342,separated boxes,0
+0.53175,468,362,separated boxes,0
+0.53175,97,94,separated boxes,0
+0.53175,97,139,separated boxes,0
+0.53175,97,223,separated boxes,0
+0.53175,97,155,separated boxes,0
+0.53175,97,133,separated boxes,0
+0.53175,97,163,separated boxes,0
+0.53175,97,233,separated boxes,0
+0.53175,97,253,separated boxes,0
+0.53175,97,177,separated boxes,0
+0.53175,97,232,separated boxes,0
+0.53175,97,470,solid intersection,0.0
+0.53175,97,530,separated boxes,0
+0.53175,97,105,separated boxes,0
+0.53175,97,219,separated boxes,0
+0.53175,97,281,separated boxes,0
+0.53175,97,342,separated boxes,0
+0.53175,97,362,separated boxes,0
+0.53175,97,468,separated boxes,0
+0.53175,113,94,separated boxes,0
+0.53175,113,139,separated boxes,0
+0.53175,113,223,separated boxes,0
+0.53175,113,155,separated boxes,0
+0.53175,113,133,separated boxes,0
+0.53175,113,163,separated boxes,0
+0.53175,113,233,separated boxes,0
+0.53175,113,253,separated boxes,0
+0.53175,113,177,separated boxes,0
+0.53175,113,232,separated boxes,0
+0.53175,113,470,separated boxes,0
+0.53175,113,530,solid intersection,0.0
+0.53175,113,105,separated boxes,0
+0.53175,113,219,separated boxes,0
+0.53175,113,281,separated boxes,0
+0.53175,113,342,separated boxes,0
+0.53175,113,362,separated boxes,0
+0.53175,113,468,separated boxes,0
+0.53175,113,97,separated boxes,0
+0.53175,154,94,separated boxes,0
+0.53175,154,139,separated boxes,0
+0.53175,154,223,separated boxes,0
+0.53175,154,155,separated boxes,0
+0.53175,154,133,separated boxes,0
+0.53175,154,163,separated boxes,0
+0.53175,154,233,separated boxes,0
+0.53175,154,253,separated boxes,0
+0.53175,154,177,separated boxes,0
+0.53175,154,232,solid intersection,0.0
+0.53175,154,470,separated boxes,0
+0.53175,154,530,separated boxes,0
+0.53175,154,105,separated boxes,0
+0.53175,154,219,separated boxes,0
+0.53175,154,281,separated boxes,0
+0.53175,154,342,separated boxes,0
+0.53175,154,362,separated boxes,0
+0.53175,154,468,separated boxes,0
+0.53175,154,97,separated boxes,0
+0.53175,154,113,separated boxes,0
+0.53175,211,94,separated boxes,0
+0.53175,211,139,separated boxes,0
+0.53175,211,223,separated boxes,0
+0.53175,211,155,separated boxes,0
+0.53175,211,133,separated boxes,0
+0.53175,211,163,separated boxes,0
+0.53175,211,233,separated boxes,0
+0.53175,211,253,separated boxes,0
+0.53175,211,177,solid intersection,0.0
+0.53175,211,232,separated boxes,0
+0.53175,211,470,separated boxes,0
+0.53175,211,530,separated boxes,0
+0.53175,211,105,separated boxes,0
+0.53175,211,219,separated boxes,0
+0.53175,211,281,separated boxes,0
+0.53175,211,342,separated boxes,0
+0.53175,211,362,separated boxes,0
+0.53175,211,468,separated boxes,0
+0.53175,211,97,separated boxes,0
+0.53175,211,113,separated boxes,0
+0.53175,211,154,separated boxes,0
+0.53175,L 12T HS 9,94,separated boxes,0
+0.53175,L 12T HS 9,139,separated boxes,0
+0.53175,L 12T HS 9,223,separated boxes,0
+0.53175,L 12T HS 9,155,separated boxes,0
+0.53175,L 12T HS 9,133,separated boxes,0
+0.53175,L 12T HS 9,163,separated boxes,0
+0.53175,L 12T HS 9,233,solid intersection,0.0
+0.53175,L 12T HS 9,253,solid intersection,0.0
+0.53175,L 12T HS 9,177,separated boxes,0
+0.53175,L 12T HS 9,232,separated boxes,0
+0.53175,L 12T HS 9,470,separated boxes,0
+0.53175,L 12T HS 9,530,separated boxes,0
+0.53175,L 12T HS 9,105,separated boxes,0
+0.53175,L 12T HS 9,219,separated boxes,0
+0.53175,L 12T HS 9,281,separated boxes,0
+0.53175,L 12T HS 9,342,separated boxes,0
+0.53175,L 12T HS 9,362,separated boxes,0
+0.53175,L 12T HS 9,468,separated boxes,0
+0.53175,L 12T HS 9,97,separated boxes,0
+0.53175,L 12T HS 9,113,separated boxes,0
+0.53175,L 12T HS 9,154,separated boxes,0
+0.53175,L 12T HS 9,211,separated boxes,0
+0.53175,L 36T HS 10,94,separated boxes,0
+0.53175,L 36T HS 10,139,separated boxes,0
+0.53175,L 36T HS 10,223,separated boxes,0
+0.53175,L 36T HS 10,155,separated boxes,0
+0.53175,L 36T HS 10,133,separated boxes,0
+0.53175,L 36T HS 10,163,separated boxes,0
+0.53175,L 36T HS 10,233,separated boxes,0
+0.53175,L 36T HS 10,253,separated boxes,0
+0.53175,L 36T HS 10,177,separated boxes,0
+0.53175,L 36T HS 10,232,separated boxes,0
+0.53175,L 36T HS 10,470,separated boxes,0
+0.53175,L 36T HS 10,530,separated boxes,0
+0.53175,L 36T HS 10,105,separated boxes,0
+0.53175,L 36T HS 10,219,separated boxes,0
+0.53175,L 36T HS 10,281,separated boxes,0
+0.53175,L 36T HS 10,342,separated boxes,0
+0.53175,L 36T HS 10,362,separated boxes,0
+0.53175,L 36T HS 10,468,separated boxes,0
+0.53175,L 36T HS 10,97,separated boxes,0
+0.53175,L 36T HS 10,113,separated boxes,0
+0.53175,L 36T HS 10,154,separated boxes,0
+0.53175,L 36T HS 10,211,separated boxes,0
+0.53175,L 36T HS 10,L 12T HS 9,separated boxes,0
+0.53175,R 12T HS 1,94,separated boxes,0
+0.53175,R 12T HS 1,139,separated boxes,0
+0.53175,R 12T HS 1,223,separated boxes,0
+0.53175,R 12T HS 1,155,separated boxes,0
+0.53175,R 12T HS 1,133,solid intersection,0.0
+0.53175,R 12T HS 1,163,solid intersection,0.0
+0.53175,R 12T HS 1,233,separated boxes,0
+0.53175,R 12T HS 1,253,separated boxes,0
+0.53175,R 12T HS 1,177,separated boxes,0
+0.53175,R 12T HS 1,232,separated boxes,0
+0.53175,R 12T HS 1,470,separated boxes,0
+0.53175,R 12T HS 1,530,separated boxes,0
+0.53175,R 12T HS 1,105,separated boxes,0
+0.53175,R 12T HS 1,219,separated boxes,0
+0.53175,R 12T HS 1,281,separated boxes,0
+0.53175,R 12T HS 1,342,separated boxes,0
+0.53175,R 12T HS 1,362,separated boxes,0
+0.53175,R 12T HS 1,468,separated boxes,0
+0.53175,R 12T HS 1,97,separated boxes,0
+0.53175,R 12T HS 1,113,separated boxes,0
+0.53175,R 12T HS 1,154,separated boxes,0
+0.53175,R 12T HS 1,211,separated boxes,0
+0.53175,R 12T HS 1,L 12T HS 9,separated boxes,0
+0.53175,R 12T HS 1,L 36T HS 10,separated boxes,0
+0.53175,R 36T HS 2,94,separated boxes,0
+0.53175,R 36T HS 2,139,separated boxes,0
+0.53175,R 36T HS 2,223,separated boxes,0
+0.53175,R 36T HS 2,155,separated boxes,0
+0.53175,R 36T HS 2,133,separated boxes,0
+0.53175,R 36T HS 2,163,separated boxes,0
+0.53175,R 36T HS 2,233,separated boxes,0
+0.53175,R 36T HS 2,253,separated boxes,0
+0.53175,R 36T HS 2,177,separated boxes,0
+0.53175,R 36T HS 2,232,separated boxes,0
+0.53175,R 36T HS 2,470,separated boxes,0
+0.53175,R 36T HS 2,530,separated boxes,0
+0.53175,R 36T HS 2,105,separated boxes,0
+0.53175,R 36T HS 2,219,separated boxes,0
+0.53175,R 36T HS 2,281,separated boxes,0
+0.53175,R 36T HS 2,342,separated boxes,0
+0.53175,R 36T HS 2,362,separated boxes,0
+0.53175,R 36T HS 2,468,separated boxes,0
+0.53175,R 36T HS 2,97,separated boxes,0
+0.53175,R 36T HS 2,113,separated boxes,0
+0.53175,R 36T HS 2,154,separated boxes,0
+0.53175,R 36T HS 2,211,separated boxes,0
+0.53175,R 36T HS 2,L 12T HS 9,separated boxes,0
+0.53175,R 36T HS 2,L 36T HS 10,separated boxes,0
+0.53175,R 36T HS 2,R 12T HS 1,separated boxes,0
+0.762,139,94,separated boxes,0
+0.762,223,94,separated boxes,0
+0.762,223,139,separated boxes,0
+0.762,155,94,separated boxes,0
+0.762,155,139,separated boxes,0
+0.762,155,223,separated boxes,0
+0.762,133,94,separated boxes,0
+0.762,133,139,separated boxes,0
+0.762,133,223,separated boxes,0
+0.762,133,155,separated boxes,0
+0.762,163,94,separated boxes,0
+0.762,163,139,separated boxes,0
+0.762,163,223,separated boxes,0
+0.762,163,155,separated boxes,0
+0.762,163,133,separated boxes,0
+0.762,233,94,separated boxes,0
+0.762,233,139,separated boxes,0
+0.762,233,223,separated boxes,0
+0.762,233,155,separated boxes,0
+0.762,233,133,separated boxes,0
+0.762,233,163,separated boxes,0
+0.762,253,94,separated boxes,0
+0.762,253,139,separated boxes,0
+0.762,253,223,separated boxes,0
+0.762,253,155,separated boxes,0
+0.762,253,133,separated boxes,0
+0.762,253,163,separated boxes,0
+0.762,253,233,separated boxes,0
+0.762,177,94,separated boxes,0
+0.762,177,139,separated boxes,0
+0.762,177,223,solid intersection,0.0
+0.762,177,155,separated boxes,0
+0.762,177,133,separated boxes,0
+0.762,177,163,separated boxes,0
+0.762,177,233,separated boxes,0
+0.762,177,253,separated boxes,0
+0.762,232,94,separated boxes,0
+0.762,232,139,separated boxes,0
+0.762,232,223,separated boxes,0
+0.762,232,155,solid intersection,0.0
+0.762,232,133,separated boxes,0
+0.762,232,163,separated boxes,0
+0.762,232,233,separated boxes,0
+0.762,232,253,separated boxes,0
+0.762,232,177,separated boxes,0
+0.762,470,94,separated boxes,0
+0.762,470,139,solid intersection,0.0
+0.762,470,223,separated boxes,0
+0.762,470,155,separated boxes,0
+0.762,470,133,separated boxes,0
+0.762,470,163,separated boxes,0
+0.762,470,233,separated boxes,0
+0.762,470,253,separated boxes,0
+0.762,470,177,separated boxes,0
+0.762,470,232,separated boxes,0
+0.762,530,94,solid intersection,0.0
+0.762,530,139,separated boxes,0
+0.762,530,223,separated boxes,0
+0.762,530,155,separated boxes,0
+0.762,530,133,separated boxes,0
+0.762,530,163,separated boxes,0
+0.762,530,233,separated boxes,0
+0.762,530,253,separated boxes,0
+0.762,530,177,separated boxes,0
+0.762,530,232,separated boxes,0
+0.762,530,470,separated boxes,0
+0.762,105,94,separated boxes,0
+0.762,105,139,separated boxes,0
+0.762,105,223,separated boxes,0
+0.762,105,155,separated boxes,0
+0.762,105,133,separated boxes,0
+0.762,105,163,separated boxes,0
+0.762,105,233,separated boxes,0
+0.762,105,253,separated boxes,0
+0.762,105,177,separated boxes,0
+0.762,105,232,separated boxes,0
+0.762,105,470,separated boxes,0
+0.762,105,530,separated boxes,0
+0.762,219,94,separated boxes,0
+0.762,219,139,separated boxes,0
+0.762,219,223,separated boxes,0
+0.762,219,155,separated boxes,0
+0.762,219,133,separated boxes,0
+0.762,219,163,separated boxes,0
+0.762,219,233,separated boxes,0
+0.762,219,253,separated boxes,0
+0.762,219,177,separated boxes,0
+0.762,219,232,separated boxes,0
+0.762,219,470,separated boxes,0
+0.762,219,530,separated boxes,0
+0.762,219,105,separated boxes,0
+0.762,281,94,separated boxes,0
+0.762,281,139,separated boxes,0
+0.762,281,223,separated boxes,0
+0.762,281,155,separated boxes,0
+0.762,281,133,separated boxes,0
+0.762,281,163,separated boxes,0
+0.762,281,233,separated boxes,0
+0.762,281,253,separated boxes,0
+0.762,281,177,separated boxes,0
+0.762,281,232,separated boxes,0
+0.762,281,470,separated boxes,0
+0.762,281,530,separated boxes,0
+0.762,281,105,separated boxes,0
+0.762,281,219,separated boxes,0
+0.762,342,94,separated boxes,0
+0.762,342,139,separated boxes,0
+0.762,342,223,separated boxes,0
+0.762,342,155,separated boxes,0
+0.762,342,133,separated boxes,0
+0.762,342,163,separated boxes,0
+0.762,342,233,separated boxes,0
+0.762,342,253,separated boxes,0
+0.762,342,177,separated boxes,0
+0.762,342,232,separated boxes,0
+0.762,342,470,separated boxes,0
+0.762,342,530,separated boxes,0
+0.762,342,105,separated boxes,0
+0.762,342,219,separated boxes,0
+0.762,342,281,separated boxes,0
+0.762,362,94,separated boxes,0
+0.762,362,139,separated boxes,0
+0.762,362,223,separated boxes,0
+0.762,362,155,separated boxes,0
+0.762,362,133,separated boxes,0
+0.762,362,163,separated boxes,0
+0.762,362,233,separated boxes,0
+0.762,362,253,separated boxes,0
+0.762,362,177,separated boxes,0
+0.762,362,232,separated boxes,0
+0.762,362,470,separated boxes,0
+0.762,362,530,separated boxes,0
+0.762,362,105,separated boxes,0
+0.762,362,219,separated boxes,0
+0.762,362,281,solid intersection,0.0
+0.762,362,342,solid intersection,0.0
+0.762,468,94,separated boxes,0
+0.762,468,139,separated boxes,0
+0.762,468,223,separated boxes,0
+0.762,468,155,separated boxes,0
+0.762,468,133,separated boxes,0
+0.762,468,163,separated boxes,0
+0.762,468,233,separated boxes,0
+0.762,468,253,separated boxes,0
+0.762,468,177,separated boxes,0
+0.762,468,232,separated boxes,0
+0.762,468,470,separated boxes,0
+0.762,468,530,separated boxes,0
+0.762,468,105,solid intersection,0.0
+0.762,468,219,solid intersection,0.0
+0.762,468,281,separated boxes,0
+0.762,468,342,separated boxes,0
+0.762,468,362,separated boxes,0
+0.762,97,94,separated boxes,0
+0.762,97,139,separated boxes,0
+0.762,97,223,separated boxes,0
+0.762,97,155,separated boxes,0
+0.762,97,133,separated boxes,0
+0.762,97,163,separated boxes,0
+0.762,97,233,separated boxes,0
+0.762,97,253,separated boxes,0
+0.762,97,177,separated boxes,0
+0.762,97,232,separated boxes,0
+0.762,97,470,solid intersection,0.0
+0.762,97,530,separated boxes,0
+0.762,97,105,separated boxes,0
+0.762,97,219,separated boxes,0
+0.762,97,281,separated boxes,0
+0.762,97,342,separated boxes,0
+0.762,97,362,separated boxes,0
+0.762,97,468,separated boxes,0
+0.762,113,94,separated boxes,0
+0.762,113,139,separated boxes,0
+0.762,113,223,separated boxes,0
+0.762,113,155,separated boxes,0
+0.762,113,133,separated boxes,0
+0.762,113,163,separated boxes,0
+0.762,113,233,separated boxes,0
+0.762,113,253,separated boxes,0
+0.762,113,177,separated boxes,0
+0.762,113,232,separated boxes,0
+0.762,113,470,separated boxes,0
+0.762,113,530,solid intersection,0.0
+0.762,113,105,separated boxes,0
+0.762,113,219,separated boxes,0
+0.762,113,281,separated boxes,0
+0.762,113,342,separated boxes,0
+0.762,113,362,separated boxes,0
+0.762,113,468,separated boxes,0
+0.762,113,97,separated boxes,0
+0.762,154,94,separated boxes,0
+0.762,154,139,separated boxes,0
+0.762,154,223,separated boxes,0
+0.762,154,155,separated boxes,0
+0.762,154,133,separated boxes,0
+0.762,154,163,separated boxes,0
+0.762,154,233,separated boxes,0
+0.762,154,253,separated boxes,0
+0.762,154,177,separated boxes,0
+0.762,154,232,solid intersection,0.0
+0.762,154,470,separated boxes,0
+0.762,154,530,separated boxes,0
+0.762,154,105,separated boxes,0
+0.762,154,219,separated boxes,0
+0.762,154,281,separated boxes,0
+0.762,154,342,separated boxes,0
+0.762,154,362,separated boxes,0
+0.762,154,468,separated boxes,0
+0.762,154,97,separated boxes,0
+0.762,154,113,separated boxes,0
+0.762,211,94,separated boxes,0
+0.762,211,139,separated boxes,0
+0.762,211,223,separated boxes,0
+0.762,211,155,separated boxes,0
+0.762,211,133,separated boxes,0
+0.762,211,163,separated boxes,0
+0.762,211,233,separated boxes,0
+0.762,211,253,separated boxes,0
+0.762,211,177,solid intersection,0.0
+0.762,211,232,separated boxes,0
+0.762,211,470,separated boxes,0
+0.762,211,530,separated boxes,0
+0.762,211,105,separated boxes,0
+0.762,211,219,separated boxes,0
+0.762,211,281,separated boxes,0
+0.762,211,342,separated boxes,0
+0.762,211,362,separated boxes,0
+0.762,211,468,separated boxes,0
+0.762,211,97,separated boxes,0
+0.762,211,113,separated boxes,0
+0.762,211,154,separated boxes,0
+0.762,L 12T HS 9,94,separated boxes,0
+0.762,L 12T HS 9,139,separated boxes,0
+0.762,L 12T HS 9,223,separated boxes,0
+0.762,L 12T HS 9,155,separated boxes,0
+0.762,L 12T HS 9,133,separated boxes,0
+0.762,L 12T HS 9,163,separated boxes,0
+0.762,L 12T HS 9,233,solid intersection,0.0
+0.762,L 12T HS 9,253,solid intersection,0.0
+0.762,L 12T HS 9,177,separated boxes,0
+0.762,L 12T HS 9,232,separated boxes,0
+0.762,L 12T HS 9,470,separated boxes,0
+0.762,L 12T HS 9,530,separated boxes,0
+0.762,L 12T HS 9,105,separated boxes,0
+0.762,L 12T HS 9,219,separated boxes,0
+0.762,L 12T HS 9,281,separated boxes,0
+0.762,L 12T HS 9,342,separated boxes,0
+0.762,L 12T HS 9,362,separated boxes,0
+0.762,L 12T HS 9,468,separated boxes,0
+0.762,L 12T HS 9,97,separated boxes,0
+0.762,L 12T HS 9,113,separated boxes,0
+0.762,L 12T HS 9,154,separated boxes,0
+0.762,L 12T HS 9,211,separated boxes,0
+0.762,L 36T HS 10,94,separated boxes,0
+0.762,L 36T HS 10,139,separated boxes,0
+0.762,L 36T HS 10,223,separated boxes,0
+0.762,L 36T HS 10,155,separated boxes,0
+0.762,L 36T HS 10,133,separated boxes,0
+0.762,L 36T HS 10,163,separated boxes,0
+0.762,L 36T HS 10,233,separated boxes,0
+0.762,L 36T HS 10,253,separated boxes,0
+0.762,L 36T HS 10,177,separated boxes,0
+0.762,L 36T HS 10,232,separated boxes,0
+0.762,L 36T HS 10,470,separated boxes,0
+0.762,L 36T HS 10,530,separated boxes,0
+0.762,L 36T HS 10,105,separated boxes,0
+0.762,L 36T HS 10,219,separated boxes,0
+0.762,L 36T HS 10,281,separated boxes,0
+0.762,L 36T HS 10,342,separated boxes,0
+0.762,L 36T HS 10,362,separated boxes,0
+0.762,L 36T HS 10,468,separated boxes,0
+0.762,L 36T HS 10,97,separated boxes,0
+0.762,L 36T HS 10,113,separated boxes,0
+0.762,L 36T HS 10,154,separated boxes,0
+0.762,L 36T HS 10,211,separated boxes,0
+0.762,L 36T HS 10,L 12T HS 9,separated boxes,0
+0.762,R 12T HS 1,94,separated boxes,0
+0.762,R 12T HS 1,139,separated boxes,0
+0.762,R 12T HS 1,223,separated boxes,0
+0.762,R 12T HS 1,155,separated boxes,0
+0.762,R 12T HS 1,133,solid intersection,0.0
+0.762,R 12T HS 1,163,solid intersection,0.0
+0.762,R 12T HS 1,233,separated boxes,0
+0.762,R 12T HS 1,253,separated boxes,0
+0.762,R 12T HS 1,177,separated boxes,0
+0.762,R 12T HS 1,232,separated boxes,0
+0.762,R 12T HS 1,470,separated boxes,0
+0.762,R 12T HS 1,530,separated boxes,0
+0.762,R 12T HS 1,105,separated boxes,0
+0.762,R 12T HS 1,219,separated boxes,0
+0.762,R 12T HS 1,281,separated boxes,0
+0.762,R 12T HS 1,342,separated boxes,0
+0.762,R 12T HS 1,362,separated boxes,0
+0.762,R 12T HS 1,468,separated boxes,0
+0.762,R 12T HS 1,97,separated boxes,0
+0.762,R 12T HS 1,113,separated boxes,0
+0.762,R 12T HS 1,154,separated boxes,0
+0.762,R 12T HS 1,211,separated boxes,0
+0.762,R 12T HS 1,L 12T HS 9,separated boxes,0
+0.762,R 12T HS 1,L 36T HS 10,separated boxes,0
+0.762,R 36T HS 2,94,separated boxes,0
+0.762,R 36T HS 2,139,separated boxes,0
+0.762,R 36T HS 2,223,separated boxes,0
+0.762,R 36T HS 2,155,separated boxes,0
+0.762,R 36T HS 2,133,separated boxes,0
+0.762,R 36T HS 2,163,separated boxes,0
+0.762,R 36T HS 2,233,separated boxes,0
+0.762,R 36T HS 2,253,separated boxes,0
+0.762,R 36T HS 2,177,separated boxes,0
+0.762,R 36T HS 2,232,separated boxes,0
+0.762,R 36T HS 2,470,separated boxes,0
+0.762,R 36T HS 2,530,separated boxes,0
+0.762,R 36T HS 2,105,separated boxes,0
+0.762,R 36T HS 2,219,separated boxes,0
+0.762,R 36T HS 2,281,separated boxes,0
+0.762,R 36T HS 2,342,separated boxes,0
+0.762,R 36T HS 2,362,separated boxes,0
+0.762,R 36T HS 2,468,separated boxes,0
+0.762,R 36T HS 2,97,separated boxes,0
+0.762,R 36T HS 2,113,separated boxes,0
+0.762,R 36T HS 2,154,separated boxes,0
+0.762,R 36T HS 2,211,separated boxes,0
+0.762,R 36T HS 2,L 12T HS 9,separated boxes,0
+0.762,R 36T HS 2,L 36T HS 10,separated boxes,0
+0.762,R 36T HS 2,R 12T HS 1,separated boxes,0
