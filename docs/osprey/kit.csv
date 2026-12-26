@@ -1,0 +1,26 @@
+VEX number,Listed description,Units or blanks for one claw,V5 list match,Model basis and use
+276-4840,V5 Smart Motor (11W),1,yes,Stock motor assembly. 11 W. Count once.
+276-7573,48T High Strength Gear v2,2,yes,Stock. 2.008 in centers. Height 6.44 in.
+276-8030,"8T Sprocket, 6P",4,yes,Stock. Pair per 4 in arm.
+276-8235,"High Strength Shaft Adapter (1/8"" Square Bore, 1/2"" Long)",10,yes,"Stock. Use at each 48T, 8T and roller."
+228-2500-230,VEX IQ Chain,80,yes,Stock. Two 40-link loops. Quantity counts individual links.
+276-2169-001,12t Gear,2,yes,Stock 12T trial gears.
+276-8823,"Hubbed Compression Wheel 4-Pack Kit (2"" OD 1/4"" Square Bore Hub, 30A)",4,yes,"Four wheels from one kit. Nominal 2 in by 0.5 in 30A rollers, simplified hub and tread."
+276-1032,"4"" Zip Ties",4,yes,Two per jaw. Stagger and fit to each gear per bench procedure.
+276-1149,"12"" Drive Shaft",3,yes,Stock allowance. Cut 6.88 and 7.60 in drive shafts plus two 4.75 in roller shafts. Model has relieved corners. Confirm actual bearing fit.
+276-2290,1x5x1x25 Aluminum C-Channel,4,yes,"Raw material allowance including spare. Three decks, four jaw rails and four 28S guide parts with original bends. Cut a fresh lower deck to S29. Check layout before cutting."
+276-8023,Low Profile Bearing Flat,12,yes,Stock. Four fixed and eight on jaws.
+275-1013,"1/4"" Standoff",32,yes,24 bearing screw backers and four threaded guide backers. Includes four additional pieces for the two polycarbonate catch kits.
+275-1016,"1.00"" Standoff",4,yes,"Two fixed inner stops plus two outer posts relocated to +/-2 in lateral, 1 in forward from pivot row. Clock flats to the fully open rails."
+275-1017,"1.50"" Standoff",4,yes,Stock motor shelf posts.
+275-1021,"4.00"" Standoff",6,yes,Stock jaw posts.
+275-1022,"5.00"" Standoff",4,yes,Stock bridge columns.
+276-4990,"#8-32 x 1/4"" Star Drive Screw",24,yes,Stock 1/4 in screws for structure and stops.
+276-4991,"#8-32 x 3/8"" Star Drive Screw",14,yes,Includes four longer lower stop screws for M.
+276-4992,"#8-32 x 1/2"" Star Drive Screw",28,yes,24 bearing screws and four guide cross bolts.
+276-6103,Star Drive Shaft Collar,28,yes,"Stock collars. Verify set screws, axial motion and access in physical stack. Includes four additional pieces for the two polycarbonate catch kits."
+275-1089,Synthetic Rubber Band #32,1,yes,Proposed stretched return loop in the grip and release fixtures and playback. Test tension and retention.
+275-1066-001,"1/2"" OD x #8 Nylon Spacer, 0.125""",4,yes,"One per 28S guide cross bolt, 0.125 in separation between webs."
+275-1065,Drive Shaft Bar Lock,2,yes,Steel key under each of the two sheet catches. Keep the center hole square.
+R24,1/16 in clear unreinforced polycarbonate,2,custom R24,R334 left and right square-key backup catches
+R24,1/16 in unreinforced polycarbonate,2,custom R24,R404M intake guides L and R
