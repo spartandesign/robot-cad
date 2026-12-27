@@ -1,6 +1,6 @@
 ﻿Item,One pod,Pair,Build note
-276-9044 · 2″ omni,1,2,Check the square drive insert fits the shaft and turns with the wheel
-276-6050 · V5 Rotation Sensor,1,2,Include compatible shaft insert and a Smart Cable per sensor
+276-9044 · 2″ omni,1,2,Check the actual wheel hub and supplied inserts before modifying hardware
+276-6050 · V5 Rotation Sensor,1,2,One matching Smart Cable per sensor. Shaft inserts counted below
 228-2500-2225 · 2½″ capped shaft,1,2,Cap on bearing side
 228-3510 · rubber shaft collar,1,2,Sensor side
 276-8023 · low-profile bearing flat,1,2,Outer face of bearing cheek
@@ -15,4 +15,7 @@ VEX perforated plate · 1/16″,See cuts,7 cuts,"Two tops, two fillers, one tran
 #8-32 star screws · ½″,4 Long / 4 Cross,8,Six rail joints and two toe ends
 275-1027 · #8-32 Nylock,15 Long / 14 Cross,29,Eight per suspension plus 13 deck nuts
 Matching rubber bands,2 trial,4 trial,One loop per side. Select size on the bench
-Sensor and bearing fixing hardware,Fit check,Fit check,"Select lengths for actual inserts, bearing and cheek. Separate from the 29 nuts"
+276-3881-002 · metal shaft inserts,4,8 trial,Two at wheel and two at sensor in Long CAD. Count compatible supplied inserts first
+#8-32 star screw · ¼″,1,2 trial,"Inboard into sensor, hole 3"
+#8-32 star screw · ⅝″ bearing,1,2 trial,"Inboard through cheek and bearing, hole 3. Additional to post screws"
+275-1027 · additional bearing Nylock,1,2 trial,Outside bearing. 16 total nuts for Long with deck hardware
