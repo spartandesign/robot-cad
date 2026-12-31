@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meet Osprey | Spartan Design Robotics</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:24px 5%;max-width:1300px;background:#051421;color:#f2f8f6;font:17px/1.5 system-ui}a{color:#45f1d1}nav,header,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em;margin:10px 0}small{color:#ffb735;letter-spacing:.13em;font:bold 15px monospace}video{width:100%;display:block;aspect-ratio:16/9;background:#000}nav{margin:14px 0}button,select{background:#132c3a;color:#f2f8f6;border:1px solid #345467;border-radius:5px;padding:10px;font:inherit;cursor:pointer}button:hover,button[aria-current=true]{background:#3bf0d0;color:#051421}article{border-top:1px solid #345467;margin:24px 0;padding:16px 0}h2,p{margin:.4em 0}p{max-width:78ch}output{font:18px monospace;color:#ffb735}input{width:min(100%,560px);accent-color:#3bf0d0}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid orange}
+</style>
+<header><a href="index.html">Robot CAD</a><small>SPARTAN DESIGN ROBOTICS</small><a href="stations.html">Student workstations</a></header>
+<h1>Meet Osprey</h1>
+<video id="film" playsinline controls preload="metadata" poster="media/osprey/osprey.jpg" src="media/osprey/osprey.mp4" aria-label="Osprey robot introduction with instrumental music and on-screen labels"></video>
+<nav id="chapters" aria-label="Video chapters"></nav>
+<div class="controls"><button id="prev">−1 frame</button><button id="next">+1 frame</button><label>Speed <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>1.5</option></select> ×</label><a href="media/osprey/osprey.mp4" download>Download MP4</a></div>
+<article><small id="ref"></small><h2 id="title"></h2><p id="note"></p><a id="guide"></a></article>
+<article><small>R4.19D / LIFT LAB</small><h2>How far does each stage move?</h2>
+<label for="travel">Drag to change the travel of the top stage in inches.</label><br>
+<input id="travel" type="range" min="0" max="29.25" step=".03" value="29.25"><br><output id="dist"></output>
+<p>Read each distance from the starting position. The middle stage moves twice as far as the first, and the top stage moves three times as far. These are design distances. The stage travel and the final scoring height are different measurements.</p></article>
+<details><summary>Video description and sources</summary><p>An instrumental beat accompanies a white and teal osprey symbol. A selector slides between gears. A red Cup enters the claw, and paired Toggle arms pivot. Six chain paths illustrate the cascade rising. An earlier scoring study shows the claw bringing a Cup to a Goal. The closing screen invites students to build.</p><p>Spartan CAD motion studies from R3.85D, R3.34 and R4.00 appear alongside a schematic based on the R4.19D strand schedule. Timing is edited for the introduction. The video does not show measured cycle speeds or a physical robot test.</p></details>
+<script>
+const el=id=>document.getElementById(id),v=el('film');
+const seq=[[0,'Intro','OSPREY','Four crews, one robot','Choose a chapter or play the entire introduction.','stations'],[4,'Shift','R3.85D','Watch the selector','Pause as the selector changes position. Which gear will turn the wheel faster?','station-drive'],[8,'Grab','R3.34','Follow the rollers','Watch the Cup enter the claw. Which way must the left and right rollers turn?','station-claw'],[12,'Flip','R4.00','Side and rear Toggles','Watch the roller arms pivot. Where would you check clearance along a wall?','osprey-cad'],[16,'Rise','R4.19D','Trace the lift','Compare the three pairs of chains. Use the lift lab below to predict the stage travel.','station-lift'],[20,'Score','R4.00','Follow the Cup','Find the moment the Cup clears the Goal. This study uses the earlier linkage.','four-bar'],[25,'Build','TEAM','Find your station','Drive, claw, lift or code. Bring one measurement to your next team meeting.','stations']];
+const btn=seq.map(([s,n])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{v.currentTime=s+.17;v.play().catch(()=>{})};el('chapters').append(b);return b});
+let current=-1;function sync(){let i=seq.filter(a=>v.currentTime>=a[0]).length-1;if(i<0||i===current)return;current=i;const [s,n,r,t,m,p]=seq[i];btn.forEach((b,k)=>b.setAttribute('aria-current',String(k===i)));el('ref').textContent=r;el('title').textContent=t;el('note').textContent=m;el('guide').href=p+'.html';el('guide').textContent=p==='osprey-cad'?'Open CAD directory':'Open build guide'}
+v.ontimeupdate=sync;v.onseeked=sync;sync();
+el('speed').onchange=e=>v.playbackRate=Number(e.target.value);
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{v.pause();v.currentTime=Math.max(0,Math.min(31.999,(Math.floor(v.currentTime*24+0.001)+step+.01)/24))};
+const travel=el('travel');travel.oninput=()=>el('dist').textContent=[1,2,3].map(i=>'ABC'[i-1]+'  '+(travel.value*i/3).toFixed(2)+'″').join('   /   ');travel.oninput();
+</script></html>
