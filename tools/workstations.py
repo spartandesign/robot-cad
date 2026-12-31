@@ -168,13 +168,13 @@ bench,intake,motion=cad_urls('osprey')[1:4]
 side,long=cad_urls('odom')[:2]
 models=[
  [('V31 high gear',high),('V31 low gear',low)],
- [('R3.34 claw',bench),('R3.34 motion',motion),('R4.04M guides',intake)],
+ [('R3.34 claw',bench),('R4.04M guides',intake),('Chain video (MP4)',motion)],
  [('R4.19D lift and stop',lift),('R4.18J-B2 bench',os+'ab016ee08773b95d95f9b612')],
  [('Longitudinal pod',long),('Lateral pod',side)]]
 assert all(re.fullmatch('https://dusd.onshape.com/documents/[0-9a-f]{24}/w/[0-9a-f]{24}/e/[0-9a-f]{24}',u) for group in models for _,u in group)
 def foot(i,j):
  for n,(label,url) in enumerate(models[i]+[('R4.19D robot',master)]):link(36+135*n,57,label,url)
- rect(36,47,540,1,teal);link(36,28,'Station '+str(i+1)+' online',base+'station-'+keys[i]+'.html');link(176,28,'Onshape reference',links[i]);link(340,28,'More build details',base+refs[i]);txt(532,28,str(j)+' / 3',10,True);c.showPage()
+ rect(36,47,540,1,teal);link(36,28,'Station '+str(i+1)+' online',base+'station-'+keys[i]+'.html');link(176,28,'Open first assembly',models[i][0][1]);link(340,28,'More build details',base+refs[i]);txt(532,28,str(j)+' / 3',10,True);c.showPage()
 import pypdfium2 as pdf
 rows=lambda i:[r.split('|') for r in kits[i].splitlines()]
 for i,k in enumerate(keys):
@@ -221,29 +221,37 @@ def page(file,title,num,description,body):
  (D.parent/file).write_text(code,encoding='utf8')
 (D/'stations.css').write_text('''*{box-sizing:border-box}body{margin:0;color:#112f43;background:#f7f8f4;font:17px/1.56 system-ui}main,header>div{max-width:980px;padding:30px 5%;margin:auto}header{color:white;background:#112f43}a{color:#00685f;font-weight:700;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:10px 24px}header a,.tag{color:#88e6d2}.tag,small{font-weight:800;letter-spacing:.12em;font-size:13px}.tag{margin:44px 0 10px}h1{font-size:clamp(33px,5vw,56px);line-height:1.08;letter-spacing:-.04em;margin:0}h2{margin:36px 0 10px;line-height:1.2}header p{max-width:700px}img{width:100%;height:auto;display:block;margin:18px 0}aside{padding:16px 20px;border-left:5px solid #bf5226;background:#fff2e7;margin:22px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:22px;margin:26px 0}article{padding:20px;background:white;border:1px solid #c5d8d5;border-radius:10px}article h2{margin:8px 0;font-size:22px}article p{font-size:16px}small,li::marker{color:#00685f}label{display:block;padding:9px;border-bottom:1px solid #cedbdc}input{accent-color:#00685f;width:18px;height:18px;vertical-align:middle;margin-right:12px}li{padding:9px 0 9px 6px}li::marker{font-weight:bold}li p{margin:5px 0}footer{margin-top:40px;padding:20px 0;border-top:2px solid #a1c8c0;font-size:15px}@media print{nav,footer{display:none}header,header a,.tag{color:black}li,article{break-inside:avoid}}''')
 station_tabs=[os+x for x in ['b9c86edc506cc33283e12f98','ad2edb46899b43b35dec2d17','d8e379ce1f969ae94fe51a9c','f21e19ecae92c92fda7bdb64']]
-def cadnav(i):return ''.join(A(u,l) for l,u in models[i])+A(station_tabs[i],'Station 0'+str(i+1)+' in Onshape')
+ws=['WS01 - V31 drivetrain','WS02 - Ratchet claw and guides','WS03 - Cascade and scoring stop','WS04 - EZ-Template and odometry']
+wsnotes=['Open either gear ratio. Both models contain 170 top-level instances.','The claw and tapered guides are in separate documents. Each has a WS02 folder. The chain video is a demonstration.','The lift and stop have five top-level instances. The seven-instance bench fixture is a work in progress.','The longitudinal pod contains 43 top-level instances. The lateral pod contains 62.']
+def cadnav(i):return ''.join(A(u,l) for l,u in models[i])+A(station_tabs[i],'Station PDF in Onshape')
 cards=''
 for i,k in enumerate(keys):
  s='stations/'+k;t=test[i];url='station-'+k+'.html';b='<nav>'+A(s+'.pdf','Print guide and test sheet')+A('#build','Build')+A('#test','Test')+'</nav><aside>'+notes[i]+'</aside>'
- b+='<h2>Open the assemblies in Onshape</h2><nav>'+cadnav(i)+A(master,'R4.19D robot')+'</nav><p>Use the first model for your bench check. Compare the earlier studies with R4.19D before cutting. The numbered station tab contains the printable guide. Make changes in your team workspace.</p>'
+ b+='<h2>Onshape folder &middot; '+ws[i]+'</h2><p>'+wsnotes[i]+'</p><nav>'+cadnav(i)+A(master,'R4.19D robot')+'</nav><p>Use the first model for your bench check. Compare the earlier studies with R4.19D before cutting. The numbered station tab contains the printable guide. Make changes in your team workspace.</p>'
  b+='<a href="'+s+'.png"><img alt="'+alts[i]+'" src="'+s+'.png"></a><nav>'+A(refs[i],details[i])+A(s+'-parts.csv','Pick list CSV')+(A(lists[i],'Detailed inventory')if i!=2 else A('upper-shaft.html','Upper shaft reference'))+'</nav>'
  if i==3:b+='<p>'+A(ez,'EZ-Template starter')+' · '+A(ez+'docs/general_autonomous','Drive commands and rpm settings')+' · '+A('https://spartandesignrobotics.org/spartandrive-odometry','One-pod explanation')+'</p>'
  b+='<h2>Pick your parts</h2><p>'+tools[i]+' Checkmarks reset when you reload. Save your results on the worksheet.</p>'+''.join('<label><input type="checkbox">'+esc(a)+' × '+esc(z)+'</label>'for a,z in rows(i))
  b+='<h2 id="build">Build and check</h2><aside>'+safe+'</aside><ol>'+''.join('<li><strong>'+esc(a)+'</strong><p>'+esc(z)+'</p></li>' for a,z in (r.split('|')for r in steps[i].splitlines()))+'</ol>'
  b+='<h2 id="test">Run the test</h2><p>'+t[0]+'</p><p>'+t[1]+'</p><p><b>'+t[-1]+'</b></p><nav>'+A(s+'-test.csv','Ten-trial CSV')+A(s+'.pdf#page=3','Print worksheet')+A('stations.html','Back to stations')+'</nav>'
  page(url,names[i],'STATION 0'+str(i+1),aim[i],b)
- cards+='<article><small>STATION 0'+str(i+1)+'</small><h2>'+A(url,names[i])+'</h2><img src="'+s+'.png" alt="'+alts[i]+'"><p>'+aim[i]+'</p><nav>'+A(s+'.pdf','PDF')+cadnav(i)+A(s+'-test.csv','Test sheet')+'</nav></article>'
-page('stations.html','Four student workstations','BUILD LAB','Choose one station. Switch builder and checker after step five. Bring a measurement and one decision to the team review.','<nav>'+A('stations/Osprey-stations.pdf','Print the 12-page pack')+A('stations/Osprey-start.pdf','One-page CAD map')+A(master,'Full robot')+'</nav><aside>'+safe+'</aside><section>'+cards+'</section><h2>Put the robot together in stages</h2><p>Stations 1 and 4 share one drive. Station 4 can prepare the port map and the tracking pod while station 1 checks the gears. Station 2 measures the load for station 3. Keep the lift off the chassis until the attachment and stop pass review.</p><p>Use the test targets as practice goals. This robot is still a prototype. Check actual parts, motor power, plastic inventory, cable routing and the starting cube before competition.</p>')
+ cards+='<article><small>'+ws[i]+'</small><h2>'+A(url,names[i])+'</h2><img src="'+s+'.png" alt="'+alts[i]+'"><p>'+aim[i]+'</p><nav>'+A(s+'.pdf','PDF')+cadnav(i)+A(s+'-test.csv','Test sheet')+'</nav></article>'
+page('stations.html','Four student workstations','BUILD LAB','Open the named model links for native CAD. In Onshape, search the tab manager for WS01, WS02, WS03 or WS04 in the linked document. Switch builder and checker after step five. Bring a measurement and one decision to the team review.','<nav>'+A('stations/Osprey-stations.pdf','Print the 12-page pack')+A('stations/Osprey-start.pdf','One-page CAD map')+A(master,'Full robot')+'</nav><aside>'+safe+'</aside><section>'+cards+'</section><h2>Put the robot together in stages</h2><p>Stations 1 and 4 share one drive. Station 4 can prepare the port map and the tracking pod while station 1 checks the gears. Station 2 measures the load for station 3. Keep the lift off the chassis until the attachment and stop pass review.</p><p>Use the test targets as practice goals. This robot is still a prototype. Check actual parts, motor power, plastic inventory, cable routing and the starting cube before competition.</p>')
 w=PdfWriter()
 for k in keys:w.append(str(D/(k+'.pdf')))
 w.write(str(D/'Osprey-stations.pdf'))
 c=Canvas(str(D/'Osprey-start.pdf'),pagesize=(612,792));c.setTitle('Osprey | Student CAD map')
 rect(0,675,612,117,navy);txt(36,753,'SPARTAN DESIGN    /    OVERRIDE    /    R4.19D',12,True,'#80E2CE');txt(36,702,'Osprey   /   Start at your station',27,True,'#FFFFFF')
 link(36,646,'Open the R4.19D master',master);link(231,646,'Student build hub',base+'stations.html');link(414,646,'Print all four guides',base+'stations/Osprey-stations.pdf')
-para(613,'Open the station model first. Use the master for fit checks. The drivetrain, claw and Long pod links lead to earlier subsystem studies. Confirm dimensions against the actual robot.')
+para(613,'Open a model link below. Find its WS01, WS02, WS03 or WS04 folder in the Onshape tab manager. The claw and guides have separate WS02 folders. Check fit against the master.')
 for i,k in enumerate(keys):
  y=526-108*i;rect(36,y-53,540,94,ice)
- txt(49,y+16,'0'+str(i+1)+'   /   '+names[i],15,True,navy);para(y-4,aim[i],500,49,10)
+ txt(49,y+16,'WS0'+str(i+1)+'   /   '+names[i],15,True,navy);para(y-4,aim[i],500,49,10)
  for n,(label,url) in enumerate(models[i]+[('Guide and tests',base+'station-'+k+'.html')]):link(49+n*130,y-36,label,url)
 txt(36,116,'Team review',14,True,teal);para(94,'Show what you tested and name one change you would make. The lift and stop need physical checks before production. Leave shared masters intact. Use your team workspace for design changes.')
 txt(36,36,base+'stations.html',10,True);c.showPage();c.save()
+
+directory=D.parent/'osprey-cad.html'
+source=directory.read_text(encoding='utf8')
+begin=source.index('<h2>Student tabs in Onshape</h2>') if '<h2>Student tabs in Onshape</h2>' in source else source.index('<h2>Native workstation assemblies</h2>')
+end=source.index('<h2>Earlier subsystem references</h2>')
+directory.write_text(source[:begin]+'<h2>Native workstation assemblies</h2><p>Open the model first. Use Alt+T in Onshape to search for the folder in that document. The R4.19D master stays in Start Here.</p>'+''.join('<h3>'+ws[i]+'</h3><nav>'+cadnav(i)+'</nav><p>'+wsnotes[i]+'</p>' for i in range(4))+source[end:],encoding='utf8')
