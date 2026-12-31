@@ -9,6 +9,7 @@ const BOOK = [
   { unit: "Team builds", chapters: [
     { n: "13D", title: "F13D · single-Pin clamp", file: "f13d.html" },
     { n: "V31B", title: "V31 · 29-hole two-speed build", file: "v31-29.html" },
+    { n: "LAB", title: "Osprey student workstations", file: "stations.html" },
     { n: "ODO", title: "R4.06H · build the odom pods", file: "odom.html" },
     { n: "B2", title: "R4.18J-B2 · pneumatic four-bar", file: "four-bar.html" },
     { n: "LFT", title: "R4.13 · upper shaft and tensioners", file: "upper-shaft.html" },
