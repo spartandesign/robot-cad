@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R4.18J-B2 pneumatic four-bar | Robot CAD</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f43;background:#f6f5ef;font:17px/1.55 system-ui,sans-serif}main,header>div{width:min(960px,92%);margin:auto}header{background:#102c42;color:white;padding:36px 0}small{letter-spacing:.13em;color:#ffcf71;font-weight:bold}h1,h2,h3{line-height:1.13;text-wrap:balance}h1{font-size:clamp(34px,5vw,56px);margin:.45em 0}h2{font-size:30px;border-top:3px solid #138373;padding-top:18px;margin:42px 0 18px}h3{color:#006b62;margin:28px 0 8px}a{color:#00685d;text-underline-offset:3px;font-weight:650}header a{color:#98ece0}nav{display:flex;flex-wrap:wrap;gap:10px 22px}figure{background:white;margin:20px 0;border:1px solid #c8d6d8;border-radius:12px;overflow:hidden}img{display:block;width:100%}figcaption,aside{padding:14px 18px}figcaption{border-top:1px solid #dde6e9;font-size:.92em}aside{background:#fff0cf;border-left:5px solid #dc852b;margin:22px 0}table{border-collapse:collapse;width:100%;background:white;font-size:.91em}td,th{padding:9px;border:1px solid #c3d0d2;text-align:left;vertical-align:top}th{background:#18394c;color:white}section{overflow:auto}li{margin-bottom:12px}label{display:block;padding:8px;background:white;border-bottom:1px solid #dae2e0}input{width:18px;height:18px;accent-color:#006b62}footer{margin:40px 0}#record td{height:46px}
+
+.resources,.pair,.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.resources a{display:block;text-decoration:none;background:white;padding:16px;border:1px solid #bed1d2;border-radius:9px}
+.resources span{display:block;color:#425766;font-size:.9em;font-weight:400}.resources a:hover{border-color:#00685d}
+.hero{grid-template-columns:1.25fr 1fr;align-items:center;margin-top:16px}.hero h2{border:none;padding:0;margin:12px 0}
+.pair figure{margin:0}.pair{margin:20px 0}.hero figure{margin:0}
+.primary,button{display:inline-block;background:#00685d;color:white;padding:10px 16px;border-radius:7px;border:none;font:bold 1rem system-ui;text-decoration:none;cursor:pointer}
+button:hover,.primary:hover{background:#124759}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #dc852b;outline-offset:3px}
+#motion{background:white;border:1px solid #c8d6d8;border-radius:12px;padding:12px 18px}svg{width:100%;max-height:300px;display:block}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}input[type=range]{flex:1;min-width:110px}output{display:block;color:#00685d;font-weight:bold;margin:.8em 0;font-variant-numeric:tabular-nums}
+@media(max-width:690px){.resources,.pair,.hero{grid-template-columns:1fr;gap:10px}header{padding:24px 0}h2{font-size:25px}button{font-size:.89rem;padding:9px}body{font-size:16px}}
+@media print{header,body{background:white;color:black}nav,footer,.controls,.primary{display:none}small{color:black}figure,aside,table,#motion{break-inside:avoid}h2,h3{break-after:avoid}}
+</style></head><body>
+<header><div><small>SPARTAN 2822 &nbsp; / &nbsp; OSPREY &nbsp; / &nbsp; BUILD STATION 05</small>
+<h1>R4.18J-B2 pneumatic four-bar</h1>
+<p>Mount the R3.34 claw, balance the arm and test whether it returns to scoring height with a total moving mass of 1.40 kg.</p>
+<nav><a href="./">Robot CAD</a><a href="#kit">Student files</a><a href="#cycle">Animation</a><a href="#build">Assembly</a><a href="#test">Bench tests</a><a href="https://dusd.onshape.com/documents/53d042b94a09e17c5fbd47fd/w/ea0f09f5707d35aa3c325413/e/ab016ee08773b95d95f9b612">Open B2 in Onshape ↗</a></nav>
+</div></header><main>
+<div class="hero"><figure><a href="media/r418jb2/assembly.png"><img src="media/r418jb2/assembly.png" alt="R3.34 claw on the gold links with paired cylinders and upper band posts"></a><figcaption>B2 at pickup. The rails, hoses and bands are omitted.</figcaption></figure><div><h2>Start with the test fixture</h2>
+<p>Bring the retained Stage B/C slide, rear links, original pivots and <a href="osprey.html">tested R3.34 claw and yoke</a>. In Onshape, compare <b>01 Pickup</b>, <b>10 Swing</b> and <b>15 Top</b>. Use your school account if prompted.</p>
+<a class="primary" href="media/r418jb2/Osprey-B2-Bench-Guide.pdf">Read the 11-page guide</a></div></div>
+<h2 id="kit">Student files</h2>
+<div class="resources">
+<a href="media/r418jb2/B2-Kit.csv" download>Parts checklist · CSV<span>Count the hardware and set aside the reused assemblies.</span></a>
+<a href="media/r418jb2/B2-Test-Sheets.pdf">Testing worksheets · PDF<span>Print both pages for each trial. Record all four rod eyes and 20 loaded cycles.</span></a>
+<a href="media/r418jb2/Motion.html">Interactive 3D animation ↗<span>24 MB · Orbit the CAD, hide the claw or scrub the full cycle. Requires WebGL.</span></a>
+<a href="media/r418jb2/B2-Student-Pack.zip" download>Offline student pack · ZIP<span>9.3 MB · Extract the folder, then open Motion.html in a browser.</span></a>
+</div>
+<h2 id="cycle">Follow the return stroke</h2>
+<p>Watch the teal cylinder retract as the orange band shortens. Drag the slider to compare positions. This side view follows the carrier and shows one cylinder pair in profile.</p>
+<div id="motion">
+<svg viewBox="0 0 550 335" role="img" aria-label="Four-bar linkage with fixed pivots, rotating front and rear links, cylinder and band between fixed and moving posts">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#193d56" stroke-width="10" d="M72 62V270M72 110H120M72 230H120L168 262"/>
+<path id="links" stroke="#aa6917" stroke-width="10"/><path id="yoke" stroke="#45617a" stroke-width="14"/>
+<path id="rod" stroke="#8397a7" stroke-width="7"/><path id="tube" stroke="#007673" stroke-width="15"/>
+<path id="band" stroke="#c34819" stroke-width="4"/></g>
+<g fill="#c34819"><circle cx="72" cy="62" r="7"/><circle id="post" r="7"/></g>
+<g font-family="system-ui" font-size="15" font-weight="600"><text x="22" y="43" fill="#a23714">Fixed post</text><text x="399" y="104" fill="#007673">Cylinder</text><text x="399" y="143" fill="#a23714">Band F–M</text><text x="399" y="182" fill="#965608">Links</text><text x="399" y="221" fill="#45617a">Claw yoke</text></g></svg>
+<div class="controls"><button id="play">Play cycle</button><button id="pickup">Pickup</button><input type="range" id="travel" min="0" max="1000" value="0" aria-label="Pickup to scoring position"><button id="score">Score</button></div><output id="values" for="travel"></output>
+</div>
+<p>The playback speed is illustrative. The <a href="media/r418jb2/Motion.html">full 3D viewer</a> adds stage travel and the claw with its jaws fixed. Neither view tests air pressure, thread strength or physical pickup.</p>
+<h2 id="build">Assemble and inspect</h2>
+<aside><b>Work under mentor supervision.</b> Wear eye protection. Block the carriage and arm, isolate the supply and vent both work lines before handling the fixture. Confirm zero pressure. The bands can still move the arm. Use a guard and independent load catch.</aside>
+<p>Open any drawing to enlarge it. Use the linked CAD for hole positions. These illustrations are not drilling templates.</p>
+<h3>1 · Square the carrier and mount the links</h3>
+<div class="pair"><figure><a href="media/r418jb2/carrier.png"><img loading="lazy" src="media/r418jb2/carrier.png" alt="Two towers, upper bridges, fixed posts and the lower pickup stop"></a><figcaption>The pickup stop projects ¾″ outward on +X. The score stop projects 1″ inward on −X.</figcaption></figure><figure><a href="media/r418jb2/pivots.png"><img loading="lazy" src="media/r418jb2/pivots.png" alt="Pivot centers A to D and cylinder pins U and V on the four-bar"></a><figcaption>From A, locate B 1½″ forward and 1″ down. Repeat this spacing at the yoke.</figcaption></figure></div>
+<p>Install the original lower pivot stacks and preserve the 6″ link spacing. Check all ten bridge and upright screw seats for rocking. Move the disconnected, unbanded arm by hand. Stop if the yoke racks or the cylinder would bottom before the stops. The scoring stop blocks the folded pose.</p>
+<h3>2 · Fit the four rod eyes and mirrored pivot stacks</h3>
+<figure><a href="media/r418jb2/eye.png"><img loading="lazy" src="media/r418jb2/eye.png" alt="Section of collar with the rod threaded into its side and a gap to the pivot"></a><figcaption>The rod tip must clear the pivot screw. Do not drill or re-tap the cylinder.</figcaption></figure>
+<p>Use page 5 to check every #8-32 thread by hand. The 3 mm insertion is a nominal estimate. Verify free pin rotation, tip clearance and witness marks before loading. Reject binding, damaged threads or a loose collar.</p>
+<figure><a href="media/r418jb2/stacks.png"><img loading="lazy" src="media/r418jb2/stacks.png" alt="Upper M4 barrel and lower #8 collar stacks with steel, PTFE and nylon spacer order"></a><figcaption>Read from the center outward. Mirror the order on the opposite side.</figcaption></figure>
+<h3>3 · Match the bands and connect the air lines</h3>
+<figure><a href="media/r418jb2/bands.png"><img loading="lazy" src="media/r418jb2/bands.png" alt="Red line connects the fixed post F to the moving post M at pickup and score"></a><figcaption>Route each set outboard, behind the screw heads. M sits 4″ along the front link from B.</figcaption></figure>
+<p>Measure the complete set on each side with a force gauge. Target 4.86 N at a 5.426″ scoring span and 16.65 N at a 9.823″ pickup span. Record both sides on the first worksheet.</p>
+<figure><a href="media/r418jb2/air.png"><img loading="lazy" src="media/r418jb2/air.png" alt="Regulated supply and solenoid splitting to four cap ends and four rod ends"></a><figcaption>Proposed bench circuit. Check tube slack and confirm both work lines can be vented.</figcaption></figure>
+<h2 id="test">Test the loaded return</h2>
+<ol><li>Have a mentor verify free movement, the guard, the air circuit and shutdown behavior. Complete five vented hand cycles and ten controlled empty cycles.</li>
+<li>Weigh the moving assembly first. Add only the difference to reach the target. For example, a 0.82 kg assembly needs 0.58 kg of secured ballast. Work up through 1.00 and 1.20 kg as described on page 9.</li>
+<li>At 1.40 kg total, record the lowest rod-side pressure during return and hold at score for five seconds. The model assumes 65 psi under flow. Stop on the first stall, slip, hard impact or leak.</li>
+<li>Require 20 consecutive clean loaded returns and an unchanged collar inspection before mentor sign-off. This is a proposed bench test. Physical results are pending.</li></ol>
+<a class="primary" href="media/r418jb2/B2-Test-Sheets.pdf">Print the test sheets</a>
+<footer><a href="osprey-cad.html">Osprey CAD directory</a> · <a href="upper-shaft.html">Upper shaft guide</a> · <a href="./">Robot CAD</a></footer></main>
+<script>
+const el=id=>document.getElementById(id),range=el('travel');
+function draw(){
+ const a=100.14723-(100.14723-25.727895)*range.value/1000,t=a*Math.PI/180,x=32*Math.sin(t),y=-32*Math.cos(t);
+ const arm=(u,v,r)=>[u+x*r,v+y*r],C=arm(120,230,6),D=arm(168,262,6),V=arm(168,262,.5),M=arm(168,262,4);
+ const line=(id,d)=>el(id).setAttribute('d',d),L=Math.hypot(V[0]-120,V[1]-110);
+ line('links','M120 230L'+C+'M168 262L'+D);line('yoke','M'+C+'L'+D);
+ line('rod','M120 110L'+V);line('tube','M120 110L'+[120+(V[0]-120)*115/L,110+(V[1]-110)*115/L]);
+ line('band','M72 62L'+M);el('post').setAttribute('cx',M[0]);el('post').setAttribute('cy',M[1]);
+ el('values').textContent='Arm '+a.toFixed(2)+'°  ·  Rod extension '+(L*25.4/32-110.25).toFixed(2)+' mm  ·  Band span '+(Math.hypot(M[0]-72,M[1]-62)/32).toFixed(3)+'″';
+}
+let frame=0;
+function stop(){cancelAnimationFrame(frame);frame=0;el('play').textContent='Play cycle'}
+function set(v){stop();range.value=v;draw()}
+el('score').onclick=()=>set(1000);el('pickup').onclick=()=>set(0);range.oninput=()=>set(range.value);
+el('play').onclick=()=>{if(frame)return stop();const start=performance.now(),phase=Math.acos(1-range.value/500);
+function tick(now){const p=phase+Math.max(0,now-start)*Math.PI/5500;if(p>=2*Math.PI)return set(0);range.value=Math.round(500*(1-Math.cos(p)));draw();frame=requestAnimationFrame(tick)}
+el('play').textContent='Pause';frame=requestAnimationFrame(tick)};draw();
+</script></body></html>
