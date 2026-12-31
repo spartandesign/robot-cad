@@ -161,7 +161,19 @@ def art(i):
   label(280,125,'H6  Pivot');line(338,94,320,114);label(375,112,'H7  Tail');label(431,38,'Fixed post');label(411,68,'Light band',orange);line(388,64,407,64,orange);label(180,147,'Tail up pushes the wheel down. Fit one loop per side.')
 def head(i,j,title):
  rect(0,706,612,86,navy);txt(36,761,'SPARTAN   /   OSPREY    +    STATION 0'+str(i+1)+'     /     '+['KIT','ASSEMBLY','TEST'][j-1],10,True,'#80E2CE');txt(36,724,title,22,True,'#FFFFFF')
+def cad_urls(name):
+ return re.findall(r'href="(https://dusd.onshape.com/documents/[^"]+)"',Path('docs/'+name+'.html').read_text(encoding='utf8'))
+high,low=cad_urls('v31-29')[:2]
+bench,intake,motion=cad_urls('osprey')[1:4]
+side,long=cad_urls('odom')[:2]
+models=[
+ [('V31 high gear',high),('V31 low gear',low)],
+ [('R3.34 claw',bench),('R3.34 motion',motion),('R4.04M guides',intake)],
+ [('R4.19D lift and stop',lift),('R4.18J-B2 bench',os+'ab016ee08773b95d95f9b612')],
+ [('Longitudinal pod',long),('Lateral pod',side)]]
+assert all(re.fullmatch('https://dusd.onshape.com/documents/[0-9a-f]{24}/w/[0-9a-f]{24}/e/[0-9a-f]{24}',u) for group in models for _,u in group)
 def foot(i,j):
+ for n,(label,url) in enumerate(models[i]+[('R4.19D robot',master)]):link(36+135*n,57,label,url)
  rect(36,47,540,1,teal);link(36,28,'Station '+str(i+1)+' online',base+'station-'+keys[i]+'.html');link(176,28,'Onshape reference',links[i]);link(340,28,'More build details',base+refs[i]);txt(532,28,str(j)+' / 3',10,True);c.showPage()
 import pypdfium2 as pdf
 rows=lambda i:[r.split('|') for r in kits[i].splitlines()]
@@ -208,16 +220,19 @@ def page(file,title,num,description,body):
  code='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'''+title+''' | Robot CAD</title><link rel="stylesheet" href="stations/stations.css"><header><div><nav><a href="index.html">Robot CAD</a><a href="stations.html">Four workstations</a><a href="osprey-cad.html">CAD directory</a></nav><p class="tag">OSPREY &nbsp; / &nbsp; R4.19D &nbsp; / &nbsp; '''+num+'''</p><h1>'''+title+'</h1><p>'+description+'</p></div></header><main>'+body+'<footer><p>Use these as starting ideas. Make a choice, test it and explain your own changes. Credit sources. Only students write their engineering notebook.</p><nav>'+A(policy,'Student ownership')+A(safety,'VEX safety')+A(guide,'Game manual')+A(master,'R4.19D robot')+'</nav></footer></main></html>'
  (D.parent/file).write_text(code,encoding='utf8')
 (D/'stations.css').write_text('''*{box-sizing:border-box}body{margin:0;color:#112f43;background:#f7f8f4;font:17px/1.56 system-ui}main,header>div{max-width:980px;padding:30px 5%;margin:auto}header{color:white;background:#112f43}a{color:#00685f;font-weight:700;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:10px 24px}header a,.tag{color:#88e6d2}.tag,small{font-weight:800;letter-spacing:.12em;font-size:13px}.tag{margin:44px 0 10px}h1{font-size:clamp(33px,5vw,56px);line-height:1.08;letter-spacing:-.04em;margin:0}h2{margin:36px 0 10px;line-height:1.2}header p{max-width:700px}img{width:100%;height:auto;display:block;margin:18px 0}aside{padding:16px 20px;border-left:5px solid #bf5226;background:#fff2e7;margin:22px 0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:22px;margin:26px 0}article{padding:20px;background:white;border:1px solid #c5d8d5;border-radius:10px}article h2{margin:8px 0;font-size:22px}article p{font-size:16px}small,li::marker{color:#00685f}label{display:block;padding:9px;border-bottom:1px solid #cedbdc}input{accent-color:#00685f;width:18px;height:18px;vertical-align:middle;margin-right:12px}li{padding:9px 0 9px 6px}li::marker{font-weight:bold}li p{margin:5px 0}footer{margin-top:40px;padding:20px 0;border-top:2px solid #a1c8c0;font-size:15px}@media print{nav,footer{display:none}header,header a,.tag{color:black}li,article{break-inside:avoid}}''')
+station_tabs=[os+x for x in ['b9c86edc506cc33283e12f98','ad2edb46899b43b35dec2d17','d8e379ce1f969ae94fe51a9c','f21e19ecae92c92fda7bdb64']]
+def cadnav(i):return ''.join(A(u,l) for l,u in models[i])+A(station_tabs[i],'Station 0'+str(i+1)+' in Onshape')
 cards=''
 for i,k in enumerate(keys):
- s='stations/'+k;t=test[i];url='station-'+k+'.html';b='<nav>'+A(s+'.pdf','Print guide and test sheet')+A(links[i],'Station CAD')+A('#build','Build')+A('#test','Test')+'</nav><aside>'+notes[i]+'</aside>'
+ s='stations/'+k;t=test[i];url='station-'+k+'.html';b='<nav>'+A(s+'.pdf','Print guide and test sheet')+A('#build','Build')+A('#test','Test')+'</nav><aside>'+notes[i]+'</aside>'
+ b+='<h2>Open the assemblies in Onshape</h2><nav>'+cadnav(i)+A(master,'R4.19D robot')+'</nav><p>Use the first model for your bench check. Compare the earlier studies with R4.19D before cutting. The numbered station tab contains the printable guide. Make changes in your team workspace.</p>'
  b+='<a href="'+s+'.png"><img alt="'+alts[i]+'" src="'+s+'.png"></a><nav>'+A(refs[i],details[i])+A(s+'-parts.csv','Pick list CSV')+(A(lists[i],'Detailed inventory')if i!=2 else A('upper-shaft.html','Upper shaft reference'))+'</nav>'
  if i==3:b+='<p>'+A(ez,'EZ-Template starter')+' · '+A(ez+'docs/general_autonomous','Drive commands and rpm settings')+' · '+A('https://spartandesignrobotics.org/spartandrive-odometry','One-pod explanation')+'</p>'
  b+='<h2>Pick your parts</h2><p>'+tools[i]+' Checkmarks reset when you reload. Save your results on the worksheet.</p>'+''.join('<label><input type="checkbox">'+esc(a)+' × '+esc(z)+'</label>'for a,z in rows(i))
  b+='<h2 id="build">Build and check</h2><aside>'+safe+'</aside><ol>'+''.join('<li><strong>'+esc(a)+'</strong><p>'+esc(z)+'</p></li>' for a,z in (r.split('|')for r in steps[i].splitlines()))+'</ol>'
  b+='<h2 id="test">Run the test</h2><p>'+t[0]+'</p><p>'+t[1]+'</p><p><b>'+t[-1]+'</b></p><nav>'+A(s+'-test.csv','Ten-trial CSV')+A(s+'.pdf#page=3','Print worksheet')+A('stations.html','Back to stations')+'</nav>'
  page(url,names[i],'STATION 0'+str(i+1),aim[i],b)
- cards+='<article><small>STATION 0'+str(i+1)+'</small><h2>'+A(url,names[i])+'</h2><img src="'+s+'.png" alt="'+alts[i]+'"><p>'+aim[i]+'</p><nav>'+A(s+'.pdf','PDF')+A(links[i],'Onshape')+A(s+'-test.csv','Test sheet')+'</nav></article>'
+ cards+='<article><small>STATION 0'+str(i+1)+'</small><h2>'+A(url,names[i])+'</h2><img src="'+s+'.png" alt="'+alts[i]+'"><p>'+aim[i]+'</p><nav>'+A(s+'.pdf','PDF')+cadnav(i)+A(s+'-test.csv','Test sheet')+'</nav></article>'
 page('stations.html','Four student workstations','BUILD LAB','Choose one station. Switch builder and checker after step five. Bring a measurement and one decision to the team review.','<nav>'+A('stations/Osprey-stations.pdf','Print the 12-page pack')+A('stations/Osprey-start.pdf','One-page CAD map')+A(master,'Full robot')+'</nav><aside>'+safe+'</aside><section>'+cards+'</section><h2>Put the robot together in stages</h2><p>Stations 1 and 4 share one drive. Station 4 can prepare the port map and the tracking pod while station 1 checks the gears. Station 2 measures the load for station 3. Keep the lift off the chassis until the attachment and stop pass review.</p><p>Use the test targets as practice goals. This robot is still a prototype. Check actual parts, motor power, plastic inventory, cable routing and the starting cube before competition.</p>')
 w=PdfWriter()
 for k in keys:w.append(str(D/(k+'.pdf')))
@@ -229,6 +244,6 @@ para(613,'Open the station model first. Use the master for fit checks. The drive
 for i,k in enumerate(keys):
  y=526-108*i;rect(36,y-53,540,94,ice)
  txt(49,y+16,'0'+str(i+1)+'   /   '+names[i],15,True,navy);para(y-4,aim[i],500,49,10)
- link(49,y-36,'Open Onshape',links[i]);link(198,y-36,'Build steps',base+'station-'+k+'.html');link(315,y-36,'Print PDF',base+'stations/'+k+'.pdf');link(437,y-36,'Log trials',base+'stations/'+k+'-test.csv')
+ for n,(label,url) in enumerate(models[i]+[('Guide and tests',base+'station-'+k+'.html')]):link(49+n*130,y-36,label,url)
 txt(36,116,'Team review',14,True,teal);para(94,'Show what you tested and name one change you would make. The lift and stop need physical checks before production. Leave shared masters intact. Use your team workspace for design changes.')
 txt(36,36,base+'stations.html',10,True);c.showPage();c.save()
