@@ -1,0 +1,11 @@
+﻿Station,Checkpoint,Expected,Observed,Evidence path,Student,Checker,Date,Retest
+1,axles,both gears coast without bind,,,,,,
+1,retention,no exposed walking shaft,,,,,,
+2,blocked up lift,locks hold,,,,,,
+2,corners,measure skew at 3 heights,,,,,,
+3,fork,stops and return,,,,,,
+3,seat,20 trials including negative controls,,,,,,
+4,air,isolated leak test,,,,,,
+4,wiring,no tension and independent pawls,,,,,,
+4,Toggle,both colors reset,,,,,,
+0,inspection,all inspection rows closed,,,,,,

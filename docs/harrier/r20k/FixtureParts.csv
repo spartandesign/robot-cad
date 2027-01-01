@@ -1,0 +1,16 @@
+Bench only,Count,Nominal dimensions mm,Build note
+Base,1,410 x 340 x 18,Clamp to bench. Top at Z0.
+Back,1,290 x 450 x 18,Front plane X80. Square before adding ribs.
+Triangular ribs,2,56 run x 340 rise x 15,Rear of back at Y centers +/-121. Bond to both panels.
+Recessed back fasteners,5,4 x 42 shank envelope,X89 at Y -125 -65 0 65 125. Select to stock.
+Socket blocks,2,44 x 30 x 53,Seat index rails at Z185. See Socket.svg.
+Socket fasteners,8,4 x 38 shank envelope,Through back. Check pullout resistance before mounting.
+Nylon tip stops,2,5 x 13.5 envelope,Select threaded hardware to suit socket stock.
+Upper cradle halves,2,10.5 and 27 deep x 34 wide x 18 high,Split around barrel X53 Y0 at Z411 to 429. Bore 12.30 across seam.
+Cradle ties and nuts,2,4 x 57 shank envelope,Y +/-12 Z420. Recess heads. Confirm barrel profile.
+Guide posts,2,6 diameter x 50 plus heads,X -62 Y +/-37. Seat 14 deep. Use captive posts and permanent securement.
+Deck,1,130 x 118 x 14.409 nominal,Fit to datum. Measure actual height.
+Slide,1,122 x 102 x 12,Two slots. Mark Pin center.
+Transfer shims,5,155 x 110 x 1,Slide from front.
+Game references,1,2 Pins and 1 Cup,Already in carriage model. Do not count as robot hardware.
+Removable test aids,1,"Clamps, square, ruler, feelers, catch support",Provide locally. No powered lifting on fixture.
