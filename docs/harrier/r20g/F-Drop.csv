@@ -1,0 +1,298 @@
+Drop,Y return,Each open,Nearest gap capped 8,Feature,Object,Mesh contact
+5,-3,0,0.0,R U tongue,Cup 4,True
+5,-3,1,0.0,R U tongue,Cup 4,True
+5,-3,2,0.8629899205009347,R U tongue,Cup 4,False
+5,-3,3,1.858565979651417,R U tongue,Cup 4,False
+5,-3,4,2.8541420388019096,R U tongue,Cup 4,False
+5,-3,5,3.849718097952392,R U tongue,Cup 4,False
+5,-3,6,4.845294157102875,R U tongue,Cup 4,False
+5,-3,7,5.8408702162533706,R U tongue,Cup 4,False
+5,-3,7.9,6.736888669488797,R U tongue,Cup 4,False
+5,0,0,1.858565979651417,R U tongue,Cup 4,False
+5,0,1,2.8541420388019096,R U tongue,Cup 4,False
+5,0,2,3.849718097952392,R U tongue,Cup 4,False
+5,0,3,4.845294157102875,R U tongue,Cup 4,False
+5,0,4,5.8408702162533706,R U tongue,Cup 4,False
+5,0,5,6.836446275403853,R U tongue,Cup 4,False
+5,0,6,7.756794860088279,R U tongue,Cup 4,False
+5,0,7,8,,,False
+5,0,7.9,8,,,False
+5,3,0,0.0,L U tongue,Cup 4,True
+5,3,1,0.3404168302779169,L U tongue,Cup 4,False
+5,3,2,1.3071165241265317,L U tongue,Cup 4,False
+5,3,3,2.2738162179751398,L U tongue,Cup 4,False
+5,3,4,3.2405159118237252,L U tongue,Cup 4,False
+5,3,5,4.207215605672333,L U tongue,Cup 4,False
+5,3,6,5.158718649191678,L U tongue,Cup 4,False
+5,3,7,6.024744052976134,L U tongue,Cup 4,False
+5,3,7.9,6.804166916382096,L U tongue,Cup 4,False
+6,-3,0,0.0,R U tongue,Cup 4,True
+6,-3,1,0.0,R U tongue,Cup 4,True
+6,-3,2,0.9569490097174226,R U tongue,Cup 4,False
+6,-3,3,1.9525250688679048,R U tongue,Cup 4,False
+6,-3,4,2.948101128018387,R U tongue,Cup 4,False
+6,-3,5,3.9436771871688694,R U tongue,Cup 4,False
+6,-3,6,4.939253246319362,R U tongue,Cup 4,False
+6,-3,7,5.934829305469841,R U tongue,Cup 4,False
+6,-3,7.9,6.830847758705282,R U tongue,Cup 4,False
+6,0,0,1.9525250688679048,R U tongue,Cup 4,False
+6,0,1,2.948101128018387,R U tongue,Cup 4,False
+6,0,2,3.9436771871688694,R U tongue,Cup 4,False
+6,0,3,4.939253246319362,R U tongue,Cup 4,False
+6,0,4,5.934829305469841,R U tongue,Cup 4,False
+6,0,5,6.930405364620327,R U tongue,Cup 4,False
+6,0,6,7.925981423770809,R U tongue,Cup 4,False
+6,0,7,8,,,False
+6,0,7.9,8,,,False
+6,3,0,0.0,L U tongue,Cup 4,True
+6,3,1,0.5963302959513724,L U tongue,Cup 4,False
+6,3,2,1.5630299897999873,L U tongue,Cup 4,False
+6,3,3,2.529729683648595,L U tongue,Cup 4,False
+6,3,4,3.49642937749721,L U tongue,Cup 4,False
+6,3,5,4.463129071345825,L U tongue,Cup 4,False
+6,3,6,5.429828765194433,L U tongue,Cup 4,False
+6,3,7,6.3965284590430445,L U tongue,Cup 4,False
+6,3,7.9,7.266558183506783,L U tongue,Cup 4,False
+7,-3,0,0.0,R U tongue,Cup 4,True
+7,-3,1,0.055332039783410426,R U tongue,Cup 4,False
+7,-3,2,1.0509080989338926,R U tongue,Cup 4,False
+7,-3,3,2.046484158084375,R U tongue,Cup 4,False
+7,-3,4,3.042060217234868,R U tongue,Cup 4,False
+7,-3,5,4.03763627638535,R U tongue,Cup 4,False
+7,-3,6,5.033212335535833,R U tongue,Cup 4,False
+7,-3,7,6.028788394686315,R U tongue,Cup 4,False
+7,-3,7.9,6.924806847921752,R U tongue,Cup 4,False
+7,0,0,2.046484158084375,R U tongue,Cup 4,False
+7,0,1,3.042060217234868,R U tongue,Cup 4,False
+7,0,2,4.03763627638535,R U tongue,Cup 4,False
+7,0,3,5.033212335535833,R U tongue,Cup 4,False
+7,0,4,6.028788394686315,R U tongue,Cup 4,False
+7,0,5,7.0243644538368075,R U tongue,Cup 4,False
+7,0,6,8,,,False
+7,0,7,8,,,False
+7,0,7.9,8,,,False
+7,3,0,0.0,L U tongue,Cup 4,True
+7,3,1,0.852243761624857,L U tongue,Cup 4,False
+7,3,2,1.8189434554734718,L U tongue,Cup 4,False
+7,3,3,2.78564314932208,L U tongue,Cup 4,False
+7,3,4,3.7523428431706654,L U tongue,Cup 4,False
+7,3,5,4.719042537019281,L U tongue,Cup 4,False
+7,3,6,5.685742230867888,L U tongue,Cup 4,False
+7,3,7,6.652441924716503,L U tongue,Cup 4,False
+7,3,7.9,7.522471649180238,L U tongue,Cup 4,False
+8,-3,0,0.0,R U tongue,Cup 4,True
+8,-3,1,0.1492911289998805,R U tongue,Cup 4,False
+8,-3,2,1.1448671881503627,R U tongue,Cup 4,False
+8,-3,3,2.1404432473008557,R U tongue,Cup 4,False
+8,-3,4,3.1360193064513378,R U tongue,Cup 4,False
+8,-3,5,4.13159536560182,R U tongue,Cup 4,False
+8,-3,6,5.127171424752302,R U tongue,Cup 4,False
+8,-3,7,6.122747483902799,R U tongue,Cup 4,False
+8,-3,7.9,7.018765937138225,R U tongue,Cup 4,False
+8,0,0,2.1404432473008557,R U tongue,Cup 4,False
+8,0,1,3.1360193064513378,R U tongue,Cup 4,False
+8,0,2,4.13159536560182,R U tongue,Cup 4,False
+8,0,3,5.127171424752302,R U tongue,Cup 4,False
+8,0,4,6.122747483902799,R U tongue,Cup 4,False
+8,0,5,7.118323543053281,R U tongue,Cup 4,False
+8,0,6,7.796037640888549,L passive Pin seat,Pin 4,False
+8,0,7,8,,,False
+8,0,7.9,8,,,False
+8,3,0,0.14145753344970466,L U tongue,Cup 4,False
+8,3,1,1.1081572272983127,L U tongue,Cup 4,False
+8,3,2,2.074856921146927,L U tongue,Cup 4,False
+8,3,3,3.0415566149955424,L U tongue,Cup 4,False
+8,3,4,4.0082563088441505,L U tongue,Cup 4,False
+8,3,5,4.974956002692765,L U tongue,Cup 4,False
+8,3,6,5.9416556965413765,L U tongue,Cup 4,False
+8,3,7,6.908355390389988,L U tongue,Cup 4,False
+8,3,7.9,7.279821008804832,L passive Pin seat,Pin 4,False
+9,-3,0,0.0,R U tongue,Cup 4,True
+9,-3,1,0.2432502182163577,R U tongue,Cup 4,False
+9,-3,2,1.2388262773668506,R U tongue,Cup 4,False
+9,-3,3,2.234402336517333,R U tongue,Cup 4,False
+9,-3,4,3.2299783956678154,R U tongue,Cup 4,False
+9,-3,5,4.225554454818308,R U tongue,Cup 4,False
+9,-3,6,5.22113051396879,R U tongue,Cup 4,False
+9,-3,7,6.216706573119269,R U tongue,Cup 4,False
+9,-3,7.9,7.112725026354706,R U tongue,Cup 4,False
+9,0,0,2.234402336517333,R U tongue,Cup 4,False
+9,0,1,3.2299783956678154,R U tongue,Cup 4,False
+9,0,2,4.225554454818308,R U tongue,Cup 4,False
+9,0,3,5.22113051396879,R U tongue,Cup 4,False
+9,0,4,6.003110918808969,L passive Pin seat,Pin 4,False
+9,0,5,6.431517449512794,L passive Pin seat,Pin 4,False
+9,0,6,6.952453493895224,L passive Pin seat,Pin 4,False
+9,0,7,7.549063589137431,L passive Pin seat,Pin 4,False
+9,0,7.9,8,,,False
+9,3,0,0.39737099912318924,L U tongue,Cup 4,False
+9,3,1,1.364070692971804,L U tongue,Cup 4,False
+9,3,2,2.330770386820412,L U tongue,Cup 4,False
+9,3,3,3.2974700806690267,L U tongue,Cup 4,False
+9,3,4,4.264169774517635,L U tongue,Cup 4,False
+9,3,5,5.230869468366221,L U tongue,Cup 4,False
+9,3,6,5.6814363080904355,L passive Pin seat,Pin 4,False
+9,3,7,6.003110918808969,L passive Pin seat,Pin 4,False
+9,3,7.9,6.384273927996039,L passive Pin seat,Pin 4,False
+10,-3,0,0.0,R U tongue,Cup 4,True
+10,-3,1,0.3372093074328385,R U tongue,Cup 4,False
+10,-3,2,1.3327853665833207,R U tongue,Cup 4,False
+10,-3,3,2.328361425733803,R U tongue,Cup 4,False
+10,-3,4,3.323937484884296,R U tongue,Cup 4,False
+10,-3,5,4.319513544034778,R U tongue,Cup 4,False
+10,-3,6,5.31508960318526,R U tongue,Cup 4,False
+10,-3,7,6.310665662335742,R U tongue,Cup 4,False
+10,-3,7.9,7.206684115571179,R U tongue,Cup 4,False
+10,0,0,2.328361425733803,R U tongue,Cup 4,False
+10,0,1,3.323937484884296,R U tongue,Cup 4,False
+10,0,2,4.319513544034778,R U tongue,Cup 4,False
+10,0,3,4.721382821286921,L passive Pin seat,Pin 4,False
+10,0,4,5.087009778816312,L passive Pin seat,Pin 4,False
+10,0,5,5.567805963793413,L passive Pin seat,Pin 4,False
+10,0,6,6.143799574354435,L passive Pin seat,Pin 4,False
+10,0,7,6.79603026571034,L passive Pin seat,Pin 4,False
+10,0,7.9,7.435572531486248,L passive Pin seat,Pin 4,False
+10,3,0,0.6532844647966739,L U tongue,Cup 4,False
+10,3,1,1.6199841586452597,L U tongue,Cup 4,False
+10,3,2,2.5866838524938673,L U tongue,Cup 4,False
+10,3,3,3.553383546342482,L U tongue,Cup 4,False
+10,3,4,4.40961263385296,L passive Pin seat,Pin 4,False
+10,3,5,4.491641334053718,L passive Pin seat,Pin 4,False
+10,3,6,4.721382821286921,L passive Pin seat,Pin 4,False
+10,3,7,5.087009778816312,L passive Pin seat,Pin 4,False
+10,3,7.9,5.515100686041231,L passive Pin seat,Pin 4,False
+11,-3,0,0.0,R U tongue,Cup 4,True
+11,-3,1,0.43116839664930856,R U tongue,Cup 4,False
+11,-3,2,1.4267444557997908,R U tongue,Cup 4,False
+11,-3,3,2.4223205149502838,R U tongue,Cup 4,False
+11,-3,4,3.417896574100766,R U tongue,Cup 4,False
+11,-3,5,4.413472633251248,R U tongue,Cup 4,False
+11,-3,6,5.409048692401741,R U tongue,Cup 4,False
+11,-3,7,6.404624751552224,R U tongue,Cup 4,False
+11,-3,7.9,7.185775009630723,R passive Pin seat,Pin 4,False
+11,0,0,2.4223205149502838,R U tongue,Cup 4,False
+11,0,1,3.40963100353594,L passive Pin seat,Pin 4,False
+11,0,2,3.5055310488357674,L passive Pin seat,Pin 4,False
+11,0,3,3.7758283618913975,L passive Pin seat,Pin 4,False
+11,0,4,4.1975806245948935,L passive Pin seat,Pin 4,False
+11,0,5,4.742564734412168,L passive Pin seat,Pin 4,False
+11,0,6,5.382447420201881,L passive Pin seat,Pin 4,False
+11,0,7,6.096761032192154,L passive Pin seat,Pin 4,False
+11,0,7.9,6.786596662363688,L passive Pin seat,Pin 4,False
+11,3,0,0.9091979304701294,L U tongue,Cup 4,False
+11,3,1,1.8758976243187442,L U tongue,Cup 4,False
+11,3,2,2.842597318167352,L U tongue,Cup 4,False
+11,3,3,3.4095500001810706,L passive Pin seat,Pin 4,False
+11,3,4,3.40963100353594,L passive Pin seat,Pin 4,False
+11,3,5,3.5055310488357674,L passive Pin seat,Pin 4,False
+11,3,6,3.7758283618913975,L passive Pin seat,Pin 4,False
+11,3,7,4.1975806245948935,L passive Pin seat,Pin 4,False
+11,3,7.9,4.682785903535061,L passive Pin seat,Pin 4,False
+12,-3,0,0.0,R U tongue,Cup 4,True
+12,-3,1,0.5251274858657893,R U tongue,Cup 4,False
+12,-3,2,1.5207035450162716,R U tongue,Cup 4,False
+12,-3,3,2.516279604166754,R U tongue,Cup 4,False
+12,-3,4,3.5118556633172364,R U tongue,Cup 4,False
+12,-3,5,4.317146276622284,R passive Pin seat,Pin 4,False
+12,-3,6,5.068654079356535,R passive Pin seat,Pin 4,False
+12,-3,7,5.8741352632004675,R passive Pin seat,Pin 4,False
+12,-3,7.9,6.634580299636216,R passive Pin seat,Pin 4,False
+12,0,0,2.4095500001810706,L passive Pin seat,Pin 4,False
+12,0,1,2.409664619799062,L passive Pin seat,Pin 4,False
+12,0,2,2.5273711469307854,L passive Pin seat,Pin 4,False
+12,0,3,2.8516708538735847,L passive Pin seat,Pin 4,False
+12,0,4,3.3469168520582837,L passive Pin seat,Pin 4,False
+12,0,5,3.969313931906223,L passive Pin seat,Pin 4,False
+12,0,6,4.684494020284607,L passive Pin seat,Pin 4,False
+12,0,7,5.465335303079054,L passive Pin seat,Pin 4,False
+12,0,7.9,6.208905171839263,L passive Pin seat,Pin 4,False
+12,3,0,1.165111396143614,L U tongue,Cup 4,False
+12,3,1,2.1318110899921994,L U tongue,Cup 4,False
+12,3,2,2.4095500001810706,L passive Pin seat,Pin 4,False
+12,3,3,2.4095500001810706,L passive Pin seat,Pin 4,False
+12,3,4,2.409664619799062,L passive Pin seat,Pin 4,False
+12,3,5,2.5273711469307854,L passive Pin seat,Pin 4,False
+12,3,6,2.8516708538735847,L passive Pin seat,Pin 4,False
+12,3,7,3.3469168520582837,L passive Pin seat,Pin 4,False
+12,3,7.9,3.902592831573835,L passive Pin seat,Pin 4,False
+13,-3,0,0.0,R U tongue,Cup 4,True
+13,-3,1,0.6190865750822665,R U tongue,Cup 4,False
+13,-3,2,1.6146626342327488,R U tongue,Cup 4,False
+13,-3,3,2.2425783249637727,R passive Pin seat,Pin 4,False
+13,-3,4,2.9030725216984345,R passive Pin seat,Pin 4,False
+13,-3,5,3.6645496045678927,R passive Pin seat,Pin 4,False
+13,-3,6,4.492021979279869,R passive Pin seat,Pin 4,False
+13,-3,7,5.354294052698527,R passive Pin seat,Pin 4,False
+13,-3,7.9,6.133716916104548,R passive Pin seat,Pin 4,False
+13,0,0,1.4095500001810706,L passive Pin seat,Pin 4,False
+13,0,1,1.4097459273036463,L passive Pin seat,Pin 4,False
+13,0,2,1.5604359895104722,L passive Pin seat,Pin 4,False
+13,0,3,1.9654568222831792,L passive Pin seat,Pin 4,False
+13,0,4,2.557374815863288,L passive Pin seat,Pin 4,False
+13,0,5,3.2739077123273432,L passive Pin seat,Pin 4,False
+13,0,6,4.071477768801559,L passive Pin seat,Pin 4,False
+13,0,7,4.921281351264974,L passive Pin seat,Pin 4,False
+13,0,7.9,5.700704214670901,L passive Pin seat,Pin 4,False
+13,3,0,1.0424763681900149,L passive Pin seat,Pin 4,False
+13,3,1,1.4095500001810706,L passive Pin seat,Pin 4,False
+13,3,2,1.4095500001810706,L passive Pin seat,Pin 4,False
+13,3,3,1.4095500001810706,L passive Pin seat,Pin 4,False
+13,3,4,1.4097459273036463,L passive Pin seat,Pin 4,False
+13,3,5,1.5604359895104722,L passive Pin seat,Pin 4,False
+13,3,6,1.9654568222831792,L passive Pin seat,Pin 4,False
+13,3,7,2.557374815863288,L passive Pin seat,Pin 4,False
+13,3,7.9,3.1980514594149922,L passive Pin seat,Pin 4,False
+14,-3,0,0.0,R U tongue,Cup 4,True
+14,-3,1,0.4667079696949913,R passive Pin seat,Pin 4,False
+14,-3,2,0.8510847111013647,R passive Pin seat,Pin 4,False
+14,-3,3,1.4892643011659672,R passive Pin seat,Pin 4,False
+14,-3,4,2.2689878992929087,R passive Pin seat,Pin 4,False
+14,-3,5,3.122243245129613,R passive Pin seat,Pin 4,False
+14,-3,6,3.9882686489140693,R passive Pin seat,Pin 4,False
+14,-3,7,4.854294052698526,R passive Pin seat,Pin 4,False
+14,-3,7.9,5.633716916104545,R passive Pin seat,Pin 4,False
+14,0,0,0.4095500001810706,L passive Pin seat,Pin 4,False
+14,0,1,0.4100795254708444,L passive Pin seat,Pin 4,False
+14,0,2,0.61886334218507,L passive Pin seat,Pin 4,False
+14,0,3,1.1473005596679282,L passive Pin seat,Pin 4,False
+14,0,4,1.8671050316666327,L passive Pin seat,Pin 4,False
+14,0,5,2.6902756257316764,L passive Pin seat,Pin 4,False
+14,0,6,3.555255947480505,L passive Pin seat,Pin 4,False
+14,0,7,4.421281351264983,L passive Pin seat,Pin 4,False
+14,0,7.9,5.200704214670912,L passive Pin seat,Pin 4,False
+14,3,0,0.23961203537673934,L passive Pin seat,Pin 4,False
+14,3,1,0.4095500001810706,L passive Pin seat,Pin 4,False
+14,3,2,0.4095500001810706,L passive Pin seat,Pin 4,False
+14,3,3,0.4095500001810706,L passive Pin seat,Pin 4,False
+14,3,4,0.4100795254708444,L passive Pin seat,Pin 4,False
+14,3,5,0.61886334218507,L passive Pin seat,Pin 4,False
+14,3,6,1.1473005596679282,L passive Pin seat,Pin 4,False
+14,3,7,1.8671050316666327,L passive Pin seat,Pin 4,False
+14,3,7.9,2.6052423996852454,L passive Pin seat,Pin 4,False
+15,-3,0,0.0,R U tongue,Cup 4,True
+15,-3,1,0.0,R passive Pin seat,Pin 4,True
+15,-3,2,0.07643832972164206,R passive Pin seat,Pin 4,False
+15,-3,3,0.8901924375608103,R passive Pin seat,Pin 4,False
+15,-3,4,1.756217841345159,R passive Pin seat,Pin 4,False
+15,-3,5,2.622243245129609,R passive Pin seat,Pin 4,False
+15,-3,6,3.4882686489140653,R passive Pin seat,Pin 4,False
+15,-3,7,4.354294052698521,R passive Pin seat,Pin 4,False
+15,-3,7.9,5.13371691610454,R passive Pin seat,Pin 4,False
+15,0,0,0.0,L passive Pin seat,Pin 4,True
+15,0,1,0.0,L passive Pin seat,Pin 4,True
+15,0,2,0.0,L passive Pin seat,Pin 4,True
+15,0,3,0.46692631422468617,L passive Pin seat,Pin 4,False
+15,0,4,1.3232051399115605,L passive Pin seat,Pin 4,False
+15,0,5,2.189230543696035,L passive Pin seat,Pin 4,False
+15,0,6,3.055255947480516,L passive Pin seat,Pin 4,False
+15,0,7,3.921281351264994,L passive Pin seat,Pin 4,False
+15,0,7.9,4.70070421467092,L passive Pin seat,Pin 4,False
+15,3,0,0.0,L passive Pin seat,Pin 4,True
+15,3,1,0.0,L passive Pin seat,Pin 4,True
+15,3,2,0.0,L passive Pin seat,Pin 4,True
+15,3,3,0.0,L passive Pin seat,Pin 4,True
+15,3,4,0.0,L passive Pin seat,Pin 4,True
+15,3,5,0.0,L passive Pin seat,Pin 4,True
+15,3,6,0.46692631422468617,L passive Pin seat,Pin 4,False
+15,3,7,1.3232051399115605,L passive Pin seat,Pin 4,False
+15,3,7.9,2.102628003317598,L passive Pin seat,Pin 4,False

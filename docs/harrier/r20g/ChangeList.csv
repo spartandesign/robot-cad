@@ -1,0 +1,17 @@
+Station,Part,Qty per carriage,Candidate,Status or check
+03,Post outer flange,4,VEX 275-1024 steel washer,Gauge OD 9.525 and thickness 0.813 mm
+03,Post hub,4,VEX 276-2018 plastic spacer,Model OD 8.128 and width 4.750 mm
+03,Post fastener set,4,#8 button and low locknut,Envelope only. Prove thread lock and tip clearance before use
+03,Matched band,2,Select from legal inventory,0.8 mm section model. Nominal installed path 129.65 mm. Measure tension
+03,Return stay,2,Mirrored fabricated metal,Check left clearance relief and holes
+03,Shoulder positions,4,Replaces existing float hardware,Check diameter grip and full travel. Do not double count
+03,Fork follower,2,Mirrored formed metal,Check smooth edges and fold relief
+03,Follower fastener sets,4,#8 x 3/8 in envelope,Verify thread projection
+03,Heel bolt positions,2,#8 x 1/2 in envelope,Replaces earlier heel hardware. Check actual joint
+04,Switch assembly,1,VEX 276-2174,Reassign external 20 H
+04,Switch hanger and shim,1 set,Formed bracket and spacer,Check bracket bends and terminal access
+04,Hanger fasteners,2,#8 x 3/8 in envelope,Verify retained length
+04,Switch mounting screws,2,Pilot envelope,Choose from measured switch and test retention
+04,Air line A,1,4 mm OD,1696 mm routing reference plus insertion allowance
+04,Air line B,1,4 mm OD,1794 mm routing reference plus insertion allowance
+04,Moving switch lead,1,Three-wire,Measure through stroke with bend and service allowance
