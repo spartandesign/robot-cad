@@ -21,7 +21,7 @@ body{max-width:850px;margin:auto;padding:24px;background:#eef4f6;color:#10334c;f
 <strong id="msg" role="status"></strong>
 <button id="record">Check and record</button> <button id="stop">Stop and log hold</button></fieldset>
 <script>
-const el=id=>document.getElementById(id), names=['Plate mm','Pair slip mm','Transfer mm','Trip mm','Reset mm per fork','Band walk mm','Return error mm','Return seconds','Measured float mm','Carry residual mm','Switch residual at seat mm'], checks=['Stage offset confirmed','Switch free in carry','Cup tripped switch and load supported before opening','Switch reset during opening','No Pin contact or rubbing','Posts stable and hoses free','Pair cleared and forks reclosed freely'];
+const el=id=>document.getElementById(id), names=['Plate mm','Pair slip mm','Transfer mm','Trip mm','Reset mm per fork','Band walk mm','Return error mm','Return seconds','Measured float mm','Carry residual mm','Switch residual at seat mm'], checks=['Stage offset confirmed','Switch free in carry','Cup tripped switch and load supported before opening','Switch reset during opening','No Pin contact or rubbing','Posts stable, hoses free and both spacer marks unchanged','Pair cleared and forks reclosed freely'];
 el('fields').innerHTML=names.map((n,i)=>'<label>'+n+'<input type="number" step="any" id="n'+i+'"></label>').join('');
 el('checks').innerHTML=checks.map((n,i)=>'<label><select id="c'+i+'"><option value="">Choose</option><option>Yes</option><option>No</option></select>'+n+'</label>').join('');
 const rows=[],target=i=>[0.0, -3.0, 3.0, -1.5, 1.5, 3.0, -3.0, 0.0, 1.5, -1.5, -3.0, 3.0, 0.0, 3.0, -3.0, 1.5, -1.5, 0.0, -3.0, 3.0][i];

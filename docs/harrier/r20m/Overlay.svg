@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="114mm" viewBox="0 0 160 114" font-family="Arial" font-size="3.3" fill="#12344a">
+<text x="8" y="9" font-size="5.5" font-weight="bold">HARRIER  /  R20M    •    Fork inspection overlay</text>
+<text x="8" y="16">Print at 100%. Check the 50 mm reference before use. All dimensions in mm.</text>
+<g transform="translate(43 76) scale(1 -1)" stroke="#132f42" stroke-width=".14" fill="none">
+<path d="M31.75 37.5V46.85H9V49.8H-9V46.85H-31.75V37.5H-14V38.19H-15.01V42.81H-10.39V38.25H-2.31V42.81H-2.08742A2.25 2.25 0 1 0 2.08742 42.81H2.31V38.25H10.39V42.81H15.01V38.19H14V37.5Z"/>
+<rect x="-27.71" y="38.19" width="4.62" height="4.62"/><rect x="23.09" y="38.19" width="4.62" height="4.62"/>
+<path d="M-4 43.65H4M0 36V52" stroke="#c33"/><circle cy="43.65" r="6.35" stroke="#078483" stroke-dasharray="1 .6"/>
+</g>
+<text x="84" y="27">Solid line = tongue perimeter</text><text x="84" y="33">Teal = Ø12.70 nylon spacer</text><text x="84" y="39">Red = screw center at (0, 43.65)</text>
+<text x="8" y="47">View from above. Mirror for left. Open side faces the Cup. End holes at X ±25.40.</text>
+<text x="8" y="53">Use the part as an overlay. Do not freehand drill across an existing opening.</text>
+<text x="8" y="59">The slot has no inner wall. Reject loose, skewed or damaged hardware.</text>
+<g fill="none" stroke="#087a76" stroke-width=".14"><rect x="10" y="68" width="74.6" height="10"/><path d="M47.3 66V80"/></g>
+<text x="89" y="72">74.60 throat reference</text><text x="89" y="77">Off-robot use only</text>
+<text x="8" y="87">Check with calipers. Each inside spacer face should sit 37.30 from the fork centerline.</text>
+<text x="8" y="93">Mark screw and spacer positions. Stop for any drift. Recheck after every hand cycle.</text>
+<path d="M10 100V106M10 103H60M60 100V106" stroke="#132f42" stroke-width=".16"/><text x="64" y="104">50.00 mm print check</text></svg>
