@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Harrier R20I | Hand trials</title>
+<style>
+body{max-width:850px;margin:auto;padding:24px;background:#eef4f6;color:#10334c;font:16px/1.5 system-ui}h1,h2{line-height:1.2}section,fieldset{padding:20px;background:white;border:0;margin:16px 0;border-radius:12px}label{display:block;margin:7px 0}input,select,button{padding:8px;border:1px solid #8295a2;border-radius:5px;font:inherit;max-width:95%}button{background:#076c67;color:white;font-weight:bold;cursor:pointer}button:disabled{opacity:.5}a{color:#076c67}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}.grid input{display:block;width:86%}select{margin-right:8px}strong{color:#973c09}#msg{display:block;padding:10px 0}small{display:block}
+</style>
+<a href="index.html">Harrier R20I</a> &nbsp; / &nbsp; Station 03
+<h1>Carriage hand trials</h1>
+<p>Work with a mentor. Disconnect motor power, isolate and vent air, and support the load. Keep hands out of the fork path. Use the <a target="_blank" href="Harrier-R20I-Build.pdf">build packet</a> for setup and calibration. Stop at any unsafe condition.</p>
+<section><b id="count">0 / 20 passed</b> &nbsp; <button id="save" disabled>Download CSV</button>
+<small>Entries stay in this tab until you leave. Export after each run. A hold ends this series. Save the file before reloading for a fresh series.</small><div id="history"></div></section>
+<section id="prep"><h2>Before loading</h2>
+<label><input type="checkbox"> Mentor accepted thread engagement and washer overlap on all posts.</label>
+<label><input type="checkbox"> Stand, catch and lower Pin secure. Empty travel and hose checks passed.</label>
+<label><input type="checkbox"> Three centered trials passed. Safe switch travel marked. Automatic release disabled.</label>
+<label>Mentor initials <input id="mentor" maxlength="12"></label>
+<button id="start">Begin hand trials</button><strong id="warn"></strong></section>
+<fieldset id="test" disabled><h2 id="title">Run 1 · Set carriage float to 0 mm</h2>
+<p>Confirm the target at the frame. Measure plate travel from the deck and pair slip from the forks. Raise the support one 1 mm shim at a time. Stop before the lever bottoms. Only open after the lower Pin supports the load. Measure reset opening per fork. Time return from full opening to steady center within ±0.5 mm.</p>
+<div class="grid" id="fields"></div><div id="checks"></div>
+<label>Student initials <input id="student" maxlength="12"></label>
+<label>Notes or reason for stopping <input id="notes" size="55"></label>
+<strong id="msg" role="status"></strong>
+<button id="record">Check and record</button> <button id="stop">Stop and log hold</button></fieldset>
+<script>
+const el=id=>document.getElementById(id), names=['Plate mm','Pair slip mm','Transfer mm','Trip mm','Reset mm per fork','Band walk mm','Return error mm','Return seconds'], checks=['Set float confirmed','Switch free in carry','Cup tripped switch and load supported before opening','Switch reset during opening','No Pin contact or rubbing','Posts stable and hoses free','Pair cleared and forks reclosed freely'];
+el('fields').innerHTML=names.map((n,i)=>'<label>'+n+'<input type="number" step="any" id="n'+i+'"></label>').join('');
+el('checks').innerHTML=checks.map((n,i)=>'<label><select id="c'+i+'"><option value="">Choose</option><option>Yes</option><option>No</option></select>'+n+'</label>').join('');
+const rows=[],target=i=>[0,-1.5,1.5,-3,3][Math.floor(i/4)];
+function evaluate(v,c,who){
+const [plate,slip,lift,trip,reset,walk,error,time]=v.map(Number);
+if(c.includes('No')||Math.abs(slip)>1||lift>5||lift<0||trip>5||trip<0||reset>7.9||reset<0||walk!==0||Math.abs(error)>.5||time>.5||time<0)return 'Hold';
+if(!who||c.some(x=>x!=='Yes')||v.some(x=>!x.trim()||!Number.isFinite(Number(x))))return 'Incomplete';
+return trip>0&&lift>=trip&&reset>0&&time>0?'Pass':'Hold'
+}
+el('start').onclick=()=>{
+if(!el('mentor').value.trim()||document.querySelector('#prep input[type=checkbox]:not(:checked)')){el('warn').textContent=' Complete every setup check first.';return}
+el('prep').hidden=true;el('test').disabled=false
+};
+function log(stop){
+let i=rows.length,v=names.map((_,j)=>el('n'+j).value),c=checks.map((_,j)=>el('c'+j).value),who=el('student').value.trim(),result=stop?'Hold':evaluate(v,c,who);
+if(result==='Incomplete'){el('msg').textContent='Complete every measurement, check and initials or log a hold.';return}
+rows.push([new Date().toISOString(),i+1,target(i),...v,...c,who,el('mentor').value,el('notes').value,result]);
+el('save').disabled=false;el('history').textContent+=' '+(i+1)+' '+result+' · ';
+el('count').textContent=rows.filter(r=>r.at(-1)==='Pass').length+' / 20 passed';
+if(result==='Hold'||i===19){el('test').disabled=true;el('msg').textContent=result==='Hold'?'Hold. Support the load, stop and review with your mentor. Export now.':'Hand series complete. Export for mentor review. Lift and scoring remain unverified.';return}
+document.querySelectorAll('#test input:not(#student),#test select').forEach(x=>x.value='');
+el('title').textContent='Run '+(i+2)+' · Set carriage float to '+target(i+1)+' mm';el('msg').textContent='';el('title').scrollIntoView()
+}
+el('record').onclick=()=>log(false);el('stop').onclick=()=>log(true);
+function cell(x){let s=String(x);if(/^\s*[=+@-]/.test(s)&&!Number.isFinite(Number(s)))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
+el('save').onclick=()=>{
+const data=[['UTC','Run','Set float mm',...names,...checks,'Student','Mentor','Notes','Result'],...rows].map(r=>r.map(cell).join(',')).join('\r\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'text/csv'}));a.download='R20I-'+Date.now()+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+</script></html>
