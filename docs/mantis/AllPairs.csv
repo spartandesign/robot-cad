@@ -1,0 +1,360 @@
+a,b,status,calls,detail
+Box Half inch grid 0,Box G3 SteelOut shaft,interval,9,0.023448409014229066
+Box Half inch grid 0,Box GridLeft G3 FitInput shaft,interval,107,0.00873933172707081
+Box Half inch grid 0,Box GridRight G3 FitInput shaft,interval,107,0.00874406373370018
+Box Half inch grid 0,Box GridCompound G3 FitMid shaft,interval,37,0.006767194562447565
+Box Half inch grid 0,Box Rows Star 050 0 TrueFix-1,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 0 TrueFix1,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 2 TrueFix-1,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 2 TrueFix1,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 4 TrueFix 13,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 6 TrueFix 13,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 8 TrueFix,seat,1,0.0
+Box Half inch grid 0,Box Rows Star 050 10 TrueFix,seat,1,0.0
+Box Half inch grid 0,Box G3 post bolt -1 1,seat,1,0.0
+Box Half inch grid 0,Box G3 post bolt 1 1,static-clear,1,0
+Box Half inch grid 0,"Box G3 276-8023 (0, -1)-1",seat,1,0.0
+Box Half inch grid 0,"Box G3 276-8023 (0, -1)1",seat,1,0.0
+Box Half inch grid 0,"Box G3 276-8023 (1, -1) 13",seat,1,0.0
+Box Half inch grid 0,"Box G3 276-8023 (2, -1)",seat,1,0.0
+Box Half inch grid 0,"Box G3 inner 025 (-25.4, -165.1)",seat,1,0.0
+Box Half inch grid 0,"Box G3 inner 025 (-25.4, -127.0)",static-clear,1,0
+Box Half inch grid 0,"Box G3 inner 025 (25.4, -165.1)",seat,1,0.0
+Box Half inch grid 0,"Box G3 inner 025 (25.4, -152.4)",seat,1,0.0
+Box Half inch grid 1,Box G3 SteelOut shaft,interval,9,0.023448409014229066
+Box Half inch grid 1,Box GridLeft G3 FitInput shaft,interval,107,0.00873933172707081
+Box Half inch grid 1,Box GridRight G3 FitInput shaft,interval,107,0.00874406373370018
+Box Half inch grid 1,Box GridCompound G3 FitMid shaft,interval,37,0.006767194562447565
+Box Half inch grid 1,Box Rows Star 050 12 TrueFix-1,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 12 TrueFix1,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 14 TrueFix-1,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 14 TrueFix1,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 16 TrueFix 13,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 18 TrueFix 13,seat,1,0.0
+Box Half inch grid 1,Box Rows Star 050 20 TrueFix,seat,1,0.0
+Box Half inch grid 1,"Box G3 276-8023 (0, 1)-1",seat,1,0.0
+Box Half inch grid 1,"Box G3 276-8023 (0, 1)1",seat,1,0.0
+Box Half inch grid 1,"Box G3 276-8023 (1, 1) 13",seat,1,0.0
+Box Half inch grid 1,"Box G3 276-8023 (2, 1)",seat,1,0.0
+Box Half inch grid 1,"Box G3 outer 1in (-25.4, -165.1)",static-clear,1,0
+Box Half inch grid 1,"Box G3 outer 1in (-25.4, -127.0)",static-clear,1,0
+Box Half inch grid 1,"Box G3 outer 1in (25.4, -165.1)",static-clear,1,0
+Box Half inch grid 1,"Box G3 outer 1in (25.4, -152.4)",static-clear,1,0
+Box Half inch grid 2,Box G3 SteelOut shaft,interval,1,3.412171696001029
+Box Half inch grid 2,Box Fit 2010 body 3 SteelOut,interval,15,0.2788627807169043
+Box Half inch grid 2,Box Fit 2010 set 4 SteelOut,interval,7,0.2565811352379368
+Box Half inch grid 2,Box Fit lock star 17 SteelOut,interval,1,5.830159419648776
+Box Half inch grid 2,Box Fit lock 1028 18 SteelOut,interval,1,3.477010807330803
+Box Half inch grid 2,Box GridLeft G3 FitInput shaft,interval,107,0.00873933172707081
+Box Half inch grid 2,Box GridRight G3 FitInput shaft,interval,107,0.00874406373370018
+Box Half inch grid 2,Box G3 star 025 1 1-1,seat,1,0.0
+Box Half inch grid 2,Box G3 star 025 1 11,seat,1,0.0
+Box Half inch grid 2,Box G3 star 025 2 1-1,seat,1,0.0
+Box Half inch grid 2,Box G3 star 025 2 11,seat,1,0.0
+Box Half inch grid 2,"Box G3 outer 1in (-25.4, -165.1)",seat,1,0.0
+Box Half inch grid 2,"Box G3 outer 1in (-25.4, -127.0)",seat,1,0.0
+Box Half inch grid 2,"Box G3 outer 1in (25.4, -165.1)",seat,1,0.0
+Box Half inch grid 2,"Box G3 outer 1in (25.4, -152.4)",seat,1,0.0
+Box Fit 2010 body 1 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 2010 set 2 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 2010 set 2 SteelOut,Box Fit 2010 body 1 SteelOut,static-clear,1,0
+Box Fit 2010 body 3 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 2010 set 4 SteelOut,Box G3 SteelOut shaft,separated,0,0
+Box Fit 2010 set 4 SteelOut,Box Fit 2010 body 3 SteelOut,static-clear,1,0
+Box G3 7747SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box G3 8235SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box G3 8235SteelOut,Box G3 7747SteelOut,static-clear,1,0
+Box Fit 2018 spacer 7 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 2018 spacer 8 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 2018 spacer 9 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1024 spacer 10 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1024 spacer 11 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1024 spacer 12 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1024 spacer 13 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1024 spacer 14 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1141 crank 15 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit 1065 lock 16 SteelOut,Box G3 SteelOut shaft,static-clear,1,0
+Box Fit lock star 17 SteelOut,Box Fit 2010 body 3 SteelOut,separated,0,0
+Box Fit lock star 17 SteelOut,Box Fit 1141 crank 15 SteelOut,seat,1,0.0
+Box Fit lock star 17 SteelOut,Box Fit 1065 lock 16 SteelOut,static-clear,1,0
+Box Fit lock 1028 18 SteelOut,Box Fit 2010 body 3 SteelOut,separated,0,0
+Box Fit lock 1028 18 SteelOut,Box Fit lock star 17 SteelOut,static-clear,1,0
+Box Fit pivot lower star 19 SteelOut,Box Fit 1141 crank 15 SteelOut,seat,1,0.0
+Box Fit pivot 1027 21 SteelOut,Box Fit pivot lower star 19 SteelOut,static-clear,1,0
+Box Fit 1141 coupler 0 SteelLink,Box Fit pivot lower star 19 SteelOut,interval,511,0.04420943405849459
+Box GridLeft G3 FitInput shaft,Box G3 7747SteelOut,interval,7,5.907421487085651
+Box GridLeft G3 7368FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2010 body 2 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2010 set 3 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2010 set 3 FitInput,Box GridLeft Fit 2010 body 2 FitInput,static-clear,1,0
+Box GridLeft Fit 2010 body 4 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2010 set 5 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2010 set 5 FitInput,Box GridLeft Fit 2010 body 4 FitInput,static-clear,1,0
+Box GridLeft Fit 1024 spacer 6 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 1024 spacer 7 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 1024 spacer 8 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 1024 spacer 9 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2019 spacer 10 FitInput,Box G3 7747SteelOut,interval,9,0.013890889310699706
+Box GridLeft Fit 2019 spacer 10 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 2019 spacer 11 FitInput,Box G3 7747SteelOut,interval,9,0.013890889310699706
+Box GridLeft Fit 2019 spacer 11 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 1024 spacer 12 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridLeft Fit 1024 spacer 13 FitInput,Box GridLeft G3 FitInput shaft,static-clear,1,0
+Box GridRight G3 FitInput shaft,Box G3 7747SteelOut,interval,7,5.907417686199009
+Box GridRight G3 7368FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2010 body 2 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2010 set 3 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2010 set 3 FitInput,Box GridRight Fit 2010 body 2 FitInput,static-clear,1,0
+Box GridRight Fit 2010 body 4 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2010 set 5 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2010 set 5 FitInput,Box GridRight Fit 2010 body 4 FitInput,static-clear,1,0
+Box GridRight Fit 1024 spacer 6 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 1024 spacer 7 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 1024 spacer 8 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 1024 spacer 9 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2019 spacer 10 FitInput,Box G3 7747SteelOut,interval,9,0.013901496139851588
+Box GridRight Fit 2019 spacer 10 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 2019 spacer 11 FitInput,Box G3 7747SteelOut,interval,9,0.013901496139842706
+Box GridRight Fit 2019 spacer 11 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 1024 spacer 12 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridRight Fit 1024 spacer 13 FitInput,Box GridRight G3 FitInput shaft,static-clear,1,0
+Box GridCompound G3 FitMid shaft,Box G3 7747SteelOut,interval,15,0.6145514613456871
+Box GridCompound G3 7747FitMid,Box G3 SteelOut shaft,interval,30,0.01794628588711733
+Box GridCompound G3 7747FitMid,Box Fit 2018 spacer 7 SteelOut,interval,127,0.3877210846447864
+Box GridCompound G3 7747FitMid,Box Fit 2018 spacer 8 SteelOut,interval,127,0.3877210846447864
+Box GridCompound G3 7747FitMid,Box Fit 2018 spacer 9 SteelOut,interval,127,0.3877210846447864
+Box GridCompound G3 7747FitMid,Box Fit 1024 spacer 10 SteelOut,interval,255,0.10689935997082839
+Box GridCompound G3 7747FitMid,Box Fit 1024 spacer 11 SteelOut,interval,255,0.10689935997082839
+Box GridCompound G3 7747FitMid,Box GridLeft G3 FitInput shaft,interval,60,0.003354339882357671
+Box GridCompound G3 7747FitMid,Box GridLeft G3 7368FitInput,tooth-review,0,
+Box GridCompound G3 7747FitMid,Box GridLeft Fit 1024 spacer 9 FitInput,interval,466,0.0003614127549339541
+Box GridCompound G3 7747FitMid,Box GridLeft Fit 2019 spacer 10 FitInput,interval,190,0.014419428514733879
+Box GridCompound G3 7747FitMid,Box GridRight G3 FitInput shaft,interval,60,0.0033543398653748113
+Box GridCompound G3 7747FitMid,Box GridRight G3 7368FitInput,tooth-review,0,
+Box GridCompound G3 7747FitMid,Box GridRight Fit 1024 spacer 9 FitInput,interval,466,0.00035690944328958807
+Box GridCompound G3 7747FitMid,Box GridRight Fit 2019 spacer 10 FitInput,interval,190,0.014419071533519068
+Box GridCompound G3 7747FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound G3 8235FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound G3 8235FitMid,Box GridCompound G3 7747FitMid,static-clear,1,0
+Box GridCompound G3 7368FitMid,Box G3 7747SteelOut,tooth-review,0,
+Box GridCompound G3 7368FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 2010 body 4 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 2010 set 5 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 2010 set 5 FitMid,Box GridCompound Fit 2010 body 4 FitMid,static-clear,1,0
+Box GridCompound Fit 2010 body 6 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 2010 set 7 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 2010 set 7 FitMid,Box GridCompound Fit 2010 body 6 FitMid,static-clear,1,0
+Box GridCompound Fit 1024 spacer 8 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 9 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 10 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 11 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 12 FitMid,Box G3 7747SteelOut,interval,126,0.07914860379094696
+Box GridCompound Fit 1024 spacer 12 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 13 FitMid,Box G3 7747SteelOut,interval,126,0.07914860379094696
+Box GridCompound Fit 1024 spacer 13 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 14 FitMid,Box G3 7747SteelOut,interval,126,0.07914860379094696
+Box GridCompound Fit 1024 spacer 14 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 15 FitMid,Box G3 7747SteelOut,interval,126,0.07914860379094696
+Box GridCompound Fit 1024 spacer 15 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 16 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 17 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box GridCompound Fit 1024 spacer 18 FitMid,Box GridCompound G3 FitMid shaft,static-clear,1,0
+Box Rows Star 050 0 TrueFix1,Box GridRight Fit 2010 body 2 FitInput,interval,28,0.17893716151673367
+Box Rows Star 050 0 TrueFix1,Box GridRight Fit 2010 set 3 FitInput,interval,9,0.8638372916197827
+Box Rows Star 050 0 TrueFix1,Box GridRight Fit 1024 spacer 6 FitInput,interval,20,0.039375753938760916
+Box Rows Star 050 0 TrueFix1,Box GridRight Fit 1024 spacer 7 FitInput,interval,20,0.039375753938760916
+Box Rows Star 050 0 TrueFix1,Box GridRight Fit 1024 spacer 8 FitInput,interval,20,0.039375753938760916
+Box Rows 1028 1 TrueFix-1,Box Rows Star 050 0 TrueFix-1,static-clear,1,0
+Box Rows 1028 1 TrueFix1,Box GridRight Fit 2010 body 2 FitInput,interval,54,0.09227416355041651
+Box Rows 1028 1 TrueFix1,Box GridRight Fit 2010 set 3 FitInput,interval,12,0.22541903380236938
+Box Rows 1028 1 TrueFix1,Box Rows Star 050 0 TrueFix1,static-clear,1,0
+Box Rows Star 050 2 TrueFix-1,Box GridLeft Fit 2010 body 2 FitInput,interval,28,0.1789371615166626
+Box Rows Star 050 2 TrueFix-1,Box GridLeft Fit 2010 set 3 FitInput,interval,10,0.17267956039767096
+Box Rows Star 050 2 TrueFix-1,Box GridLeft Fit 1024 spacer 6 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 2 TrueFix-1,Box GridLeft Fit 1024 spacer 7 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 2 TrueFix-1,Box GridLeft Fit 1024 spacer 8 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 2 TrueFix1,Box GridRight Fit 2010 body 2 FitInput,interval,28,0.17893716151667682
+Box Rows Star 050 2 TrueFix1,Box GridRight Fit 2010 set 3 FitInput,interval,10,0.24161464531430354
+Box Rows Star 050 2 TrueFix1,Box GridRight Fit 1024 spacer 6 FitInput,interval,20,0.03937575393873605
+Box Rows Star 050 2 TrueFix1,Box GridRight Fit 1024 spacer 7 FitInput,interval,20,0.03937575393873605
+Box Rows Star 050 2 TrueFix1,Box GridRight Fit 1024 spacer 8 FitInput,interval,20,0.03937575393873605
+Box Rows 1028 3 TrueFix-1,Box GridLeft Fit 2010 body 2 FitInput,interval,54,0.09227416365039698
+Box Rows 1028 3 TrueFix-1,Box GridLeft Fit 2010 set 3 FitInput,interval,15,0.21574459929223044
+Box Rows 1028 3 TrueFix-1,Box Rows Star 050 2 TrueFix-1,static-clear,1,0
+Box Rows 1028 3 TrueFix1,Box GridRight Fit 2010 body 2 FitInput,interval,54,0.0922741636504325
+Box Rows 1028 3 TrueFix1,Box GridRight Fit 2010 set 3 FitInput,interval,16,0.19200463548183144
+Box Rows 1028 3 TrueFix1,Box Rows Star 050 2 TrueFix1,static-clear,1,0
+Box Rows Star 050 4 TrueFix 13,Box GridLeft Fit 2010 body 2 FitInput,interval,28,0.17893716151671946
+Box Rows Star 050 4 TrueFix 13,Box GridLeft Fit 2010 set 3 FitInput,interval,9,0.16809020475472458
+Box Rows Star 050 4 TrueFix 13,Box GridLeft Fit 1024 spacer 6 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 4 TrueFix 13,Box GridLeft Fit 1024 spacer 7 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 4 TrueFix 13,Box GridLeft Fit 1024 spacer 8 FitInput,interval,20,0.03937575393871695
+Box Rows 1028 5 TrueFix 13,Box GridLeft Fit 2010 body 2 FitInput,interval,54,0.09227416360043161
+Box Rows 1028 5 TrueFix 13,Box GridLeft Fit 2010 set 3 FitInput,interval,13,0.190032615926492
+Box Rows 1028 5 TrueFix 13,Box GridCompound Fit 2010 body 4 FitMid,interval,14,0.25717161087849916
+Box Rows 1028 5 TrueFix 13,Box Rows Star 050 4 TrueFix 13,static-clear,1,0
+Box Rows Star 050 6 TrueFix 13,Box GridRight Fit 2010 body 2 FitInput,interval,28,0.1789371615166626
+Box Rows Star 050 6 TrueFix 13,Box GridRight Fit 2010 set 3 FitInput,interval,10,0.17267956039768606
+Box Rows Star 050 6 TrueFix 13,Box GridRight Fit 1024 spacer 6 FitInput,interval,20,0.039375753938721836
+Box Rows Star 050 6 TrueFix 13,Box GridRight Fit 1024 spacer 7 FitInput,interval,20,0.039375753938721836
+Box Rows Star 050 6 TrueFix 13,Box GridRight Fit 1024 spacer 8 FitInput,interval,20,0.039375753938721836
+Box Rows 1028 7 TrueFix 13,Box GridRight Fit 2010 body 2 FitInput,interval,54,0.0922741635904556
+Box Rows 1028 7 TrueFix 13,Box GridRight Fit 2010 set 3 FitInput,interval,15,0.2157445992322966
+Box Rows 1028 7 TrueFix 13,Box GridCompound Fit 2010 body 4 FitMid,interval,14,0.25335752977805526
+Box Rows 1028 7 TrueFix 13,Box Rows Star 050 6 TrueFix 13,static-clear,1,0
+Box Rows 1028 9 TrueFix,Box Fit 2010 body 1 SteelOut,interval,5,0.2571884153919115
+Box Rows 1028 9 TrueFix,Box GridCompound Fit 2010 body 4 FitMid,interval,14,0.2551533587144499
+Box Rows 1028 9 TrueFix,Box Rows Star 050 8 TrueFix,static-clear,1,0
+Box Rows 1028 11 TrueFix,Box Fit 2010 body 1 SteelOut,interval,5,0.25998101267899476
+Box Rows 1028 11 TrueFix,Box Rows Star 050 10 TrueFix,static-clear,1,0
+Box Rows Star 050 12 TrueFix-1,Box GridLeft Fit 2010 body 4 FitInput,interval,28,0.17893716151673367
+Box Rows Star 050 12 TrueFix-1,Box GridLeft Fit 2010 set 5 FitInput,interval,9,0.8638889869790667
+Box Rows Star 050 12 TrueFix-1,Box GridLeft Fit 1024 spacer 12 FitInput,interval,20,0.03937575393875603
+Box Rows Star 050 12 TrueFix-1,Box GridLeft Fit 1024 spacer 13 FitInput,interval,20,0.03937575393875603
+Box Rows Star 050 12 TrueFix1,Box GridRight Fit 2010 body 4 FitInput,interval,28,0.17893716151673367
+Box Rows Star 050 12 TrueFix1,Box GridRight Fit 2010 set 5 FitInput,interval,9,0.8638871483656558
+Box Rows Star 050 12 TrueFix1,Box GridRight Fit 1024 spacer 12 FitInput,interval,20,0.039375753938760916
+Box Rows Star 050 12 TrueFix1,Box GridRight Fit 1024 spacer 13 FitInput,interval,20,0.039375753938760916
+Box Rows 1028 13 TrueFix-1,Box GridLeft Fit 2010 body 4 FitInput,interval,54,0.09227416355042362
+Box Rows 1028 13 TrueFix-1,Box GridLeft Fit 2010 set 5 FitInput,interval,12,0.22541903380236894
+Box Rows 1028 13 TrueFix-1,Box Rows Star 050 12 TrueFix-1,static-clear,1,0
+Box Rows 1028 13 TrueFix1,Box GridRight Fit 2010 body 4 FitInput,interval,54,0.09227416355041651
+Box Rows 1028 13 TrueFix1,Box GridRight Fit 2010 set 5 FitInput,interval,12,0.22541903380236938
+Box Rows 1028 13 TrueFix1,Box Rows Star 050 12 TrueFix1,static-clear,1,0
+Box Rows Star 050 14 TrueFix-1,Box Fit 1141 crank 15 SteelOut,interval,2,0.2306567782065052
+Box Rows Star 050 14 TrueFix-1,Box GridLeft Fit 2010 body 4 FitInput,interval,28,0.17893716151667682
+Box Rows Star 050 14 TrueFix-1,Box GridLeft Fit 2010 set 5 FitInput,interval,10,0.24161464531426002
+Box Rows Star 050 14 TrueFix-1,Box GridLeft Fit 1024 spacer 12 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 14 TrueFix-1,Box GridLeft Fit 1024 spacer 13 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 14 TrueFix1,Box Fit 1141 crank 15 SteelOut,interval,2,0.4907585395868459
+Box Rows Star 050 14 TrueFix1,Box GridRight Fit 2010 body 4 FitInput,interval,28,0.17893716151667682
+Box Rows Star 050 14 TrueFix1,Box GridRight Fit 2010 set 5 FitInput,interval,10,0.24161464531430354
+Box Rows Star 050 14 TrueFix1,Box GridRight Fit 1024 spacer 12 FitInput,interval,20,0.03937575393873605
+Box Rows Star 050 14 TrueFix1,Box GridRight Fit 1024 spacer 13 FitInput,interval,20,0.03937575393873605
+Box Rows 1028 15 TrueFix-1,Box GridLeft Fit 2010 body 4 FitInput,interval,54,0.09227416365043961
+Box Rows 1028 15 TrueFix-1,Box GridLeft Fit 2010 set 5 FitInput,interval,16,0.1920046354818381
+Box Rows 1028 15 TrueFix-1,Box Rows Star 050 14 TrueFix-1,static-clear,1,0
+Box Rows 1028 15 TrueFix1,Box GridRight Fit 2010 body 4 FitInput,interval,54,0.0922741636504325
+Box Rows 1028 15 TrueFix1,Box GridRight Fit 2010 set 5 FitInput,interval,16,0.19200463548183144
+Box Rows 1028 15 TrueFix1,Box Rows Star 050 14 TrueFix1,static-clear,1,0
+Box Rows Star 050 16 TrueFix 13,Box GridLeft Fit 2010 body 4 FitInput,interval,28,0.17893716151671946
+Box Rows Star 050 16 TrueFix 13,Box GridLeft Fit 2010 set 5 FitInput,interval,9,0.16809020475472458
+Box Rows Star 050 16 TrueFix 13,Box GridLeft Fit 1024 spacer 12 FitInput,interval,20,0.03937575393871695
+Box Rows Star 050 16 TrueFix 13,Box GridLeft Fit 1024 spacer 13 FitInput,interval,20,0.03937575393871695
+Box Rows 1028 17 TrueFix 13,Box GridLeft Fit 2010 body 4 FitInput,interval,54,0.09227416360043161
+Box Rows 1028 17 TrueFix 13,Box GridLeft Fit 2010 set 5 FitInput,interval,13,0.190032615926492
+Box Rows 1028 17 TrueFix 13,Box GridCompound Fit 2010 body 6 FitMid,interval,14,0.25717161087849916
+Box Rows 1028 17 TrueFix 13,Box Rows Star 050 16 TrueFix 13,static-clear,1,0
+Box Rows Star 050 18 TrueFix 13,Box GridRight Fit 2010 body 4 FitInput,interval,28,0.1789371615166626
+Box Rows Star 050 18 TrueFix 13,Box GridRight Fit 2010 set 5 FitInput,interval,10,0.17267956039768606
+Box Rows Star 050 18 TrueFix 13,Box GridRight Fit 1024 spacer 12 FitInput,interval,20,0.039375753938721836
+Box Rows Star 050 18 TrueFix 13,Box GridRight Fit 1024 spacer 13 FitInput,interval,20,0.039375753938721836
+Box Rows 1028 19 TrueFix 13,Box GridRight Fit 2010 body 4 FitInput,interval,54,0.0922741635904556
+Box Rows 1028 19 TrueFix 13,Box GridRight Fit 2010 set 5 FitInput,interval,15,0.2157445992322966
+Box Rows 1028 19 TrueFix 13,Box GridCompound Fit 2010 body 6 FitMid,interval,14,0.25335752977805526
+Box Rows 1028 19 TrueFix 13,Box Rows Star 050 18 TrueFix 13,static-clear,1,0
+Box Rows Star 050 20 TrueFix,Box Fit 1141 crank 15 SteelOut,interval,19,0.012349263076758099
+Box Rows 1028 21 TrueFix,Box GridCompound Fit 2010 body 6 FitMid,interval,14,0.2551533587144499
+Box Rows 1028 21 TrueFix,Box Rows Star 050 20 TrueFix,static-clear,1,0
+Box G3 V5 shell 1-1,Box GridLeft G3 FitInput shaft,interval,15,1.2439543779145847
+Box G3 V5 shell 11,Box GridRight G3 FitInput shaft,interval,15,1.2439525042328308
+Box G3 star 025 1 1-1,Box G3 V5 20 1-1,static-clear,1,0
+Box G3 star 025 1 1-1,Box G3 V5 shell 1-1,static-clear,1,0
+Box G3 star 025 1 11,Box G3 V5 20 11,static-clear,1,0
+Box G3 star 025 1 11,Box G3 V5 shell 11,static-clear,1,0
+Box G3 star 025 2 1-1,Box G3 V5 19 1-1,static-clear,1,0
+Box G3 star 025 2 1-1,Box G3 V5 shell 1-1,static-clear,1,0
+Box G3 star 025 2 11,Box G3 V5 19 11,static-clear,1,0
+Box G3 star 025 2 11,Box G3 V5 shell 11,static-clear,1,0
+Box G3 nylon -1 1,Box G3 tower post -1 1,seat,1,0.0
+Box G3 tower bolt -1 1,Box G3 seat  -1 1,seat,1,0.0
+Box G3 tower bolt -1 1,Box G3 tower post -1 1,static-clear,1,0
+Box G3 post bolt -1 1,Box G3 tower post -1 1,static-clear,1,0
+Box G3 post bolt -1 1,Box G3 nylon -1 1,static-clear,1,0
+Box G3 post bolt -1 1,Box G3 washer -1 01,static-clear,1,0
+Box G3 post bolt -1 1,Box G3 washer -1 11,static-clear,1,0
+Box G3 post bolt -1 1,Box G3 washer -1 21,static-clear,1,0
+Box G3 tower post 1 1,Box G3 tower post -1 1,static-clear,1,0
+Box G3 tower post 1 1,Box G3 nylon -1 1,static-clear,1,0
+Box G3 nylon 1 1,Box G3 tower post -1 1,static-clear,1,0
+Box G3 nylon 1 1,Box G3 tower post 1 1,seat,1,0.0
+Box G3 tower bolt 1 1,Box G3 seat  1 1,seat,1,0.0
+Box G3 tower bolt 1 1,Box G3 tower post 1 1,static-clear,1,0
+Box G3 post bolt 1 1,Box G3 tower post 1 1,static-clear,1,0
+Box G3 post bolt 1 1,Box G3 nylon 1 1,static-clear,1,0
+Box G3 post bolt 1 1,Box G3 washer 1 01,static-clear,1,0
+Box G3 post bolt 1 1,Box G3 washer 1 11,static-clear,1,0
+Box G3 post bolt 1 1,Box G3 washer 1 21,static-clear,1,0
+"Box G3 276-8023 (0, -1)-1",Box GridLeft G3 FitInput shaft,interval,511,0.011892285793123243
+"Box G3 276-8023 (0, -1)-1",Box Rows Star 050 0 TrueFix-1,static-clear,1,0
+"Box G3 276-8023 (0, -1)-1",Box Rows Star 050 2 TrueFix-1,static-clear,1,0
+"Box G3 276-8023 (0, -1)1",Box GridRight G3 FitInput shaft,interval,511,0.011883550207651555
+"Box G3 276-8023 (0, -1)1",Box Rows Star 050 0 TrueFix1,static-clear,1,0
+"Box G3 276-8023 (0, -1)1",Box Rows Star 050 2 TrueFix1,static-clear,1,0
+"Box G3 276-8023 (1, -1) 13",Box GridCompound G3 FitMid shaft,interval,255,0.03427139724015551
+"Box G3 276-8023 (1, -1) 13",Box Rows Star 050 4 TrueFix 13,static-clear,1,0
+"Box G3 276-8023 (1, -1) 13",Box Rows Star 050 6 TrueFix 13,static-clear,1,0
+"Box G3 276-8023 (2, -1)",Box G3 SteelOut shaft,interval,63,0.0293103202924484
+"Box G3 276-8023 (2, -1)",Box Rows Star 050 8 TrueFix,static-clear,1,0
+"Box G3 276-8023 (2, -1)",Box Rows Star 050 10 TrueFix,static-clear,1,0
+"Box G3 276-8023 (0, 1)-1",Box GridLeft G3 FitInput shaft,interval,511,0.011892285793125616
+"Box G3 276-8023 (0, 1)-1",Box Rows Star 050 12 TrueFix-1,static-clear,1,0
+"Box G3 276-8023 (0, 1)-1",Box Rows Star 050 14 TrueFix-1,static-clear,1,0
+"Box G3 276-8023 (0, 1)1",Box GridRight G3 FitInput shaft,interval,511,0.011883550207651014
+"Box G3 276-8023 (0, 1)1",Box Rows Star 050 12 TrueFix1,static-clear,1,0
+"Box G3 276-8023 (0, 1)1",Box Rows Star 050 14 TrueFix1,static-clear,1,0
+"Box G3 276-8023 (1, 1) 13",Box GridCompound G3 FitMid shaft,interval,255,0.03427139724015551
+"Box G3 276-8023 (1, 1) 13",Box Rows Star 050 16 TrueFix 13,static-clear,1,0
+"Box G3 276-8023 (1, 1) 13",Box Rows Star 050 18 TrueFix 13,static-clear,1,0
+"Box G3 276-8023 (2, 1)",Box G3 SteelOut shaft,interval,63,0.029310320292449343
+"Box G3 276-8023 (2, 1)",Box Rows Star 050 20 TrueFix,static-clear,1,0
+"Box G3 inner 025 (-25.4, -165.1)","Box G3 1016 (-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1016 (-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 0(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 1(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 2(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 3(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 4(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1024 5(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1025 (-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1066 0(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1066 1(-25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -165.1)","Box G3 1066 extra (-25.4, -165.1)",static-clear,1,0
+"Box G3 inner 025 (-25.4, -127.0)","Box G3 1016 (-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1016 (-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 0(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 1(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 2(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 3(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 4(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1024 5(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1025 (-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1066 0(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1066 1(-25.4, -127.0)",static-clear,1,0
+"Box G3 outer 1in (-25.4, -127.0)","Box G3 1066 extra (-25.4, -127.0)",static-clear,1,0
+"Box G3 inner 025 (25.4, -165.1)","Box G3 1016 (25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1016 (25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 0(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 1(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 2(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 3(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 4(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1024 5(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1025 (25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1066 0(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1066 1(25.4, -165.1)",static-clear,1,0
+"Box G3 outer 1in (25.4, -165.1)","Box G3 1066 extra (25.4, -165.1)",static-clear,1,0
+"Box G3 inner 025 (25.4, -152.4)","Box G3 1016 (25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1016 (25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 0(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 1(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 2(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 3(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 4(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1024 5(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1025 (25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1066 0(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1066 1(25.4, -152.4)",static-clear,1,0
+"Box G3 outer 1in (25.4, -152.4)","Box G3 1066 extra (25.4, -152.4)",static-clear,1,0
+Box C9 lower pivot 1024 0,Box Fit pivot lower star 19 SteelOut,static-clear,1,0
+Box C9 lower pivot 1024 1,Box Fit pivot lower star 19 SteelOut,static-clear,1,0

@@ -1,0 +1,10 @@
+﻿Station,Stock,Grid blank,Quantity,Special instruction
+2,275-1140,5 x 9,2,inside and outside
+2,275-1140,4 x 9,1,remove edge D4 through D6 only
+2,276-2289,23 holes,2,tower
+2,276-2289,25 holes,2,center
+2,276-2289,13 holes,2,bridge
+3,276-2289,7 holes,2,wrist
+3,275-1140,4 x 5,1,range bracket
+4,275-1140,19 holes,1,battery plate
+4,217-6484,33 holes,4,verify orientation and ends on stock 35H

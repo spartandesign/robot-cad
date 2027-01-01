@@ -1,0 +1,85 @@
+{
+  "status": "planning only",
+  "smart": {
+    "1": {
+      "label": "L 13",
+      "path_mm": 202.2,
+      "verified": false,
+      "reversed": null
+    },
+    "2": {
+      "label": "L 21",
+      "path_mm": 210.1,
+      "verified": false,
+      "reversed": null
+    },
+    "3": {
+      "label": "R 13",
+      "path_mm": 162.4,
+      "verified": false,
+      "reversed": null
+    },
+    "4": {
+      "label": "R 21",
+      "path_mm": 188.9,
+      "verified": false,
+      "reversed": null
+    },
+    "5": {
+      "label": "Lift upper",
+      "path_mm": 376.5,
+      "verified": false,
+      "reversed": null
+    },
+    "6": {
+      "label": "Lift lower",
+      "path_mm": 297.6,
+      "verified": false,
+      "reversed": null
+    },
+    "11": {
+      "label": "Long pod",
+      "path_mm": 353.7,
+      "verified": false,
+      "reversed": null
+    },
+    "12": {
+      "label": "Side pod",
+      "path_mm": 168.6,
+      "verified": false,
+      "reversed": null
+    },
+    "13": {
+      "label": "IMU",
+      "path_mm": 391.2,
+      "verified": false,
+      "reversed": null
+    },
+    "8": {
+      "label": "Radio",
+      "path_mm": 86.7,
+      "verified": false,
+      "reversed": null
+    },
+    "7": {
+      "label": "Claw",
+      "path_mm": 1156.9,
+      "verified": false,
+      "reversed": null
+    },
+    "14": {
+      "label": "Throat",
+      "path_mm": 1132.9,
+      "verified": false,
+      "reversed": null
+    }
+  },
+  "battery": {
+    "label": "Battery",
+    "path_mm": 472.1,
+    "verified": false,
+    "reversed": null
+  },
+  "three_wire": {},
+  "home": null
+}

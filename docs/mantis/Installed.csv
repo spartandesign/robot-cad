@@ -1,0 +1,10 @@
+first,second,lift deg,CAD gap mm,intersection volume if close mm3
+GridLeft G3 7368FitInput,GridCompound G3 7747FitMid,-35.32,0.0,0.0
+GridLeft G3 7368FitInput,GridCompound G3 7747FitMid,0,3.552713678800501e-15,3.716672661387934e-05
+GridLeft G3 7368FitInput,GridCompound G3 7747FitMid,32,0.0,0.0
+GridRight G3 7368FitInput,GridCompound G3 7747FitMid,-35.32,4.674485638644946e-13,0.0
+GridRight G3 7368FitInput,GridCompound G3 7747FitMid,0,0.0,3.716672324098185e-05
+GridRight G3 7368FitInput,GridCompound G3 7747FitMid,32,0.0,0.0
+GridCompound G3 7368FitMid,G3 7747SteelOut,-35.32,0.0,1.9166524563941908e-05
+GridCompound G3 7368FitMid,G3 7747SteelOut,0,1.6618747495413206e-07,0.0
+GridCompound G3 7368FitMid,G3 7747SteelOut,32,0.0,0.0

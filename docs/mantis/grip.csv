@@ -1,0 +1,57 @@
+object,offset mm,type,depth mm,lift deg,hit open,first contact jaw deg,contact
+Pin,0,0,65,-32.73335620909016,,30.2,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Pin,0,0,75,-32.73335620909016,,28.26,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Pin,0,0,85,-32.73335620909016,,26.58,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Pin,0,0,100,-32.73335620909016,,24.45,V4 FingerL V5 kit 82
+Pin,-12.7,0,65,-32.73335620909016,V4 FingerL V5 kit 82,,V4 FingerL V5 kit 82
+Pin,-12.7,0,75,-32.73335620909016,V4 FingerL V5 kit 82,,V4 FingerL V5 kit 82
+Pin,-12.7,0,85,-32.73335620909016,,38.5,V4 FingerL V5 kit 82
+Pin,-12.7,0,100,-32.73335620909016,,35.23,V4 FingerL V5 kit 82
+Pin,12.7,0,65,-32.73335620909016,V4 FingerR V5 kit 81,,V4 FingerR V5 kit 81
+Pin,12.7,0,75,-32.73335620909016,V4 FingerR V5 kit 81,,V4 FingerR V5 kit 81
+Pin,12.7,0,85,-32.73335620909016,,38.5,V4 FingerR V5 kit 81
+Pin,12.7,0,100,-32.73335620909016,,35.23,V4 FingerR V5 kit 81
+Pin,-25.4,0,65,-32.73335620909016,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82
+Pin,-25.4,0,75,-32.73335620909016,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82
+Pin,-25.4,0,85,-32.73335620909016,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82
+Pin,-25.4,0,100,-32.73335620909016,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 67|V4 FingerL V5 kit 68|V4 FingerL V5 kit 82
+Pin,25.4,0,65,-32.73335620909016,V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81
+Pin,25.4,0,75,-32.73335620909016,V4 FingerR V5 kit 4|V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 4|V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81
+Pin,25.4,0,85,-32.73335620909016,V4 FingerR V5 kit 4|V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 63|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 4|V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 63|V4 FingerR V5 kit 81
+Pin,25.4,0,100,-32.73335620909016,V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 61|V4 FingerR V5 kit 62|V4 FingerR V5 kit 81
+Pin,0,20,65,-32.73335620909016,,29.63,V4 FingerR V5 kit 81
+Pin,0,20,75,-32.73335620909016,,27.8,V4 FingerR V5 kit 81
+Pin,0,20,85,-32.73335620909016,,26.24,V4 FingerR V5 kit 81
+Pin,0,20,100,-32.73335620909016,,23.84,V4 FingerR V5 kit 4
+Pin,0,90,65,-32.73335620909016,V4 Palm V5 kit 1|V4 Palm V5 kit 12|V4 Palm V5 kit 18|V4 Palm V5 kit 28|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9,,V4 Palm V5 kit 1|V4 Palm V5 kit 12|V4 Palm V5 kit 18|V4 Palm V5 kit 28|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9
+Pin,0,90,75,-32.73335620909016,V4 Palm V5 kit 1|V4 Palm V5 kit 18|V4 Palm V5 kit 28|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9,,V4 Palm V5 kit 1|V4 Palm V5 kit 18|V4 Palm V5 kit 28|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9
+Pin,0,90,85,-32.73335620909016,V4 Palm V5 kit 1|V4 Palm V5 kit 18|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9,,V4 Palm V5 kit 1|V4 Palm V5 kit 18|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9
+Pin,0,90,100,-32.73335620909016,,24.79,V4 FingerR V5 kit 5
+Cup,0,0,65,-32.73335620909016,,23.35,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Cup,0,0,75,-32.73335620909016,,21.94,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Cup,0,0,85,-32.73335620909016,,20.64,V4 FingerR V5 kit 81|V4 FingerL V5 kit 82
+Cup,0,0,100,-32.73335620909016,,20.45,V4 FingerL V5 kit 8
+Cup,-12.7,0,65,-32.73335620909016,,37.4,V4 FingerL V5 kit 82
+Cup,-12.7,0,75,-32.73335620909016,,34.92,V4 FingerL V5 kit 82
+Cup,-12.7,0,85,-32.73335620909016,,32.83,V4 FingerL V5 kit 82
+Cup,-12.7,0,100,-32.73335620909016,,31.31,V4 FingerL V5 kit 8
+Cup,12.7,0,65,-32.73335620909016,,37.4,V4 FingerR V5 kit 81
+Cup,12.7,0,75,-32.73335620909016,,34.92,V4 FingerR V5 kit 81
+Cup,12.7,0,85,-32.73335620909016,,32.83,V4 FingerR V5 kit 81
+Cup,12.7,0,100,-32.73335620909016,,31.08,V4 FingerR V5 kit 5
+Cup,-25.4,0,65,-32.73335620909016,V4 FingerL V5 kit 82,,V4 FingerL V5 kit 82
+Cup,-25.4,0,75,-32.73335620909016,V4 FingerL V5 kit 69|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 69|V4 FingerL V5 kit 82
+Cup,-25.4,0,85,-32.73335620909016,V4 FingerL V5 kit 7|V4 FingerL V5 kit 8|V4 FingerL V5 kit 69|V4 FingerL V5 kit 70|V4 FingerL V5 kit 71|V4 FingerL V5 kit 78|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 7|V4 FingerL V5 kit 8|V4 FingerL V5 kit 69|V4 FingerL V5 kit 70|V4 FingerL V5 kit 71|V4 FingerL V5 kit 78|V4 FingerL V5 kit 82
+Cup,-25.4,0,100,-32.73335620909016,V4 FingerL V5 kit 7|V4 FingerL V5 kit 8|V4 FingerL V5 kit 69|V4 FingerL V5 kit 70|V4 FingerL V5 kit 71|V4 FingerL V5 kit 82,,V4 FingerL V5 kit 7|V4 FingerL V5 kit 8|V4 FingerL V5 kit 69|V4 FingerL V5 kit 70|V4 FingerL V5 kit 71|V4 FingerL V5 kit 82
+Cup,25.4,0,65,-32.73335620909016,V4 FingerR V5 kit 81,,V4 FingerR V5 kit 81
+Cup,25.4,0,75,-32.73335620909016,V4 FingerR V5 kit 65|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 65|V4 FingerR V5 kit 81
+Cup,25.4,0,85,-32.73335620909016,V4 FingerR V5 kit 4|V4 FingerR V5 kit 5|V4 FingerR V5 kit 64|V4 FingerR V5 kit 65|V4 FingerR V5 kit 66|V4 FingerR V5 kit 75|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 4|V4 FingerR V5 kit 5|V4 FingerR V5 kit 64|V4 FingerR V5 kit 65|V4 FingerR V5 kit 66|V4 FingerR V5 kit 75|V4 FingerR V5 kit 81
+Cup,25.4,0,100,-32.73335620909016,V4 FingerR V5 kit 4|V4 FingerR V5 kit 5|V4 FingerR V5 kit 64|V4 FingerR V5 kit 65|V4 FingerR V5 kit 66|V4 FingerR V5 kit 81,,V4 FingerR V5 kit 4|V4 FingerR V5 kit 5|V4 FingerR V5 kit 64|V4 FingerR V5 kit 65|V4 FingerR V5 kit 66|V4 FingerR V5 kit 81
+Cup,0,20,65,-32.73335620909016,V4 Range 275-1140 4x5,,V4 Range 275-1140 4x5
+Cup,0,20,75,-32.73335620909016,,20.22,V4 FingerR V5 kit 65|V4 FingerR V5 kit 81|V4 FingerL V5 kit 69|V4 FingerL V5 kit 82
+Cup,0,20,85,-32.73335620909016,,20.95,V4 FingerL V5 kit 8
+Cup,0,20,100,-32.73335620909016,,17.41,V4 FingerR V5 kit 4
+Cup,0,90,65,-32.73335620909016,V4 Palm V5 kit 0|V4 Palm V5 kit 12|V4 Palm V5 kit 22|V4 Palm V5 kit 31|V4 Palm V5 kit 38|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9,,V4 Palm V5 kit 0|V4 Palm V5 kit 12|V4 Palm V5 kit 22|V4 Palm V5 kit 31|V4 Palm V5 kit 38|V4 SectorR V5 kit 2|V4 SectorL V5 kit 9
+Cup,0,90,75,-32.73335620909016,V4 Palm V5 kit 0|V4 Palm V5 kit 12|V4 Palm V5 kit 22|V4 Palm V5 kit 31|V4 Palm V5 kit 38|V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerL V5 kit 8|V4 SectorL V5 kit 9,,V4 Palm V5 kit 0|V4 Palm V5 kit 12|V4 Palm V5 kit 22|V4 Palm V5 kit 31|V4 Palm V5 kit 38|V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerL V5 kit 8|V4 SectorL V5 kit 9
+Cup,0,90,85,-32.73335620909016,V4 Palm V5 kit 0|V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerR V5 kit 55|V4 FingerR V5 kit 57|V4 FingerR V5 kit 76|V4 FingerR V5 kit 81|V4 FingerL V5 kit 8|V4 FingerL V5 kit 59|V4 FingerL V5 kit 60|V4 FingerL V5 kit 79|V4 FingerL V5 kit 82|V4 SectorL V5 kit 9,,V4 Palm V5 kit 0|V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerR V5 kit 55|V4 FingerR V5 kit 57|V4 FingerR V5 kit 76|V4 FingerR V5 kit 81|V4 FingerL V5 kit 8|V4 FingerL V5 kit 59|V4 FingerL V5 kit 60|V4 FingerL V5 kit 79|V4 FingerL V5 kit 82|V4 SectorL V5 kit 9
+Cup,0,90,100,-32.73335620909016,V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerR V5 kit 81|V4 FingerL V5 kit 8|V4 FingerL V5 kit 82|V4 SectorL V5 kit 9,,V4 SectorR V5 kit 2|V4 FingerR V5 kit 5|V4 FingerR V5 kit 81|V4 FingerL V5 kit 8|V4 FingerL V5 kit 82|V4 SectorL V5 kit 9

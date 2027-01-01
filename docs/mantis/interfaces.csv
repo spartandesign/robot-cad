@@ -1,0 +1,75 @@
+a,b,status,calls,detail
+Box G3 SteelOut shaft,V4 Center Center 25H 276-2289 R,interval,2,3.639671947229033
+Box G3 SteelOut shaft,V4 Rear 13H L section R,interval,11,1.9796257859002182
+Box Fit 2010 body 1 SteelOut,V4 Center Center 25H 276-2289 R,interval,4,0.6544216544378401
+Box Fit 2010 body 1 SteelOut,V4 Rear 13H L section R,interval,18,0.5264890118263317
+Box Fit 2010 set 2 SteelOut,V4 Center Center 25H 276-2289 R,interval,2,2.1915989486207224
+Box Fit 2010 set 2 SteelOut,V4 Rear 13H L section R,interval,11,1.2442554854668906
+Box Fit 1141 coupler 0 SteelLink,Box Fit pivot upper star 4 SteelTop,interval,511,0.013747854149534333
+Box GridLeft G3 FitInput shaft,V4 Center Center 25H 276-2289 R,interval,5,19.910423971226813
+Box GridLeft G3 7368FitInput,Box 84T driven,interval,7,4.466548336095471
+Box GridLeft Fit 2010 body 2 FitInput,V4 Center Center 25H 276-2289 R,interval,5,8.068788717436554
+Box GridLeft Fit 2010 set 3 FitInput,V4 Center Center 25H 276-2289 R,interval,5,10.937483616667606
+Box GridRight G3 FitInput shaft,V4 Center Center 25H 276-2289 R,interval,2,25.318109500020398
+Box GridRight Fit 2010 body 2 FitInput,V4 Center Center 25H 276-2289 R,interval,2,6.939237042342683
+Box GridRight Fit 2010 set 3 FitInput,V4 Center Center 25H 276-2289 R,interval,2,14.755428148732108
+Box GridCompound G3 FitMid shaft,V4 Center Center 25H 276-2289 R,interval,2,5.48557328387065
+Box GridCompound Fit 2010 body 4 FitMid,V4 Center Center 25H 276-2289 R,interval,3,1.5857246391266102
+Box GridCompound Fit 2010 set 5 FitMid,V4 Center Center 25H 276-2289 R,interval,2,0.4452087818925179
+Box Rows Star 050 0 TrueFix-1,V4 Center Center 25H 276-2289 R,interval,7,2.239519344110086
+Box Rows 1028 1 TrueFix-1,V4 Center Center 25H 276-2289 R,interval,7,1.4924973595990636
+Box Rows Star 050 2 TrueFix-1,V4 Center Center 25H 276-2289 R,interval,5,9.737110368451113
+Box Rows Star 050 2 TrueFix1,V4 Center Center 25H 276-2289 R,interval,2,30.103760158557463
+Box Rows Star 050 2 TrueFix1,V4 Rear 13H L section R,interval,5,15.145017206436357
+Box Rows 1028 3 TrueFix-1,V4 Center Center 25H 276-2289 R,interval,5,8.745124657158414
+Box Rows 1028 3 TrueFix1,V4 Center Center 25H 276-2289 R,interval,2,29.178527863595207
+Box Rows 1028 3 TrueFix1,V4 Rear 13H L section R,interval,5,14.844716917125687
+Box Rows Star 050 4 TrueFix 13,V4 Center Center 25H 276-2289 R,interval,5,34.93255612748342
+Box Rows 1028 5 TrueFix 13,V4 Center Center 25H 276-2289 R,interval,5,33.94938987576077
+Box Rows Star 050 6 TrueFix 13,V4 Center Center 25H 276-2289 R,interval,2,18.943326772477263
+Box Rows 1028 7 TrueFix 13,V4 Center Center 25H 276-2289 R,interval,2,17.96084005660515
+Box Rows Star 050 8 TrueFix,V4 Center Center 25H 276-2289 R,interval,2,5.724969845428944
+Box Rows Star 050 8 TrueFix,V4 Rear 13H L section R,interval,11,1.193204210613926
+Box Rows 1028 9 TrueFix,V4 Center Center 25H 276-2289 R,interval,2,5.089699286335232
+Box Rows 1028 9 TrueFix,V4 Rear 13H L section R,interval,11,0.893767412095162
+Box Rows Star 050 10 TrueFix,V4 Center Center 25H 276-2289 R,interval,4,5.724969845428944
+Box Rows Star 050 10 TrueFix,V4 Rear 13H L section R,interval,17,0.16224192095033985
+Box Rows 1028 11 TrueFix,V4 Center Center 25H 276-2289 R,interval,4,5.426519745428948
+Box Rows 1028 11 TrueFix,V4 Rear 13H L section R,interval,23,0.6401817815359792
+Box G3 seat  -1 1,V4 Tower Tower 23H 276-2289 R,seat,1,0.0
+Box G3 tower post -1 1,V4 Tower Tower 23H 276-2289 R,seat,1,0.0
+Box G3 tower post -1 1,V4 Center Center 25H 276-2289 R,interval,2,50.468309742511366
+Box G3 tower post -1 1,V4 Rear 13H L section R,interval,2,15.655694643496247
+Box G3 nylon -1 1,V4 Center Center 25H 276-2289 R,interval,2,47.71098602776112
+Box G3 nylon -1 1,V4 Rear 13H L section R,interval,2,12.898370928746026
+Box G3 tower bolt -1 1,V4 Tower Tower 23H 276-2289 R,static-clear,1,0
+Box G3 tower bolt -1 1,V4 Center Center 25H 276-2289 R,interval,2,50.25015550636823
+Box G3 tower bolt -1 1,V4 Rear 13H L section R,interval,2,15.603832165627033
+Box G3 post bolt -1 1,V4 Center Center 25H 276-2289 R,interval,2,50.1549915221168
+Box G3 post bolt -1 1,V4 Rear 13H L section R,interval,2,15.408183957379713
+Box G3 seat  1 1,V4 Tower Tower 23H 276-2289 R,seat,1,0.0
+Box G3 tower post 1 1,V4 Tower Tower 23H 276-2289 R,seat,1,0.0
+Box G3 tower post 1 1,V4 Center Center 25H 276-2289 R,interval,2,46.44064278983839
+Box G3 tower post 1 1,V4 Rear 13H L section R,interval,2,11.628027690823274
+Box G3 nylon 1 1,V4 Center Center 25H 276-2289 R,interval,2,43.683318886058515
+Box G3 nylon 1 1,V4 Rear 13H L section R,interval,2,8.870703787043382
+Box G3 tower bolt 1 1,V4 Tower Tower 23H 276-2289 R,static-clear,1,0
+Box G3 tower bolt 1 1,V4 Center Center 25H 276-2289 R,interval,2,46.22535351462787
+Box G3 tower bolt 1 1,V4 Rear 13H L section R,interval,2,11.597462344835954
+Box G3 post bolt 1 1,V4 Center Center 25H 276-2289 R,interval,2,46.13046408347989
+Box G3 post bolt 1 1,V4 Rear 13H L section R,interval,2,11.392126480242247
+"Box G3 276-8023 (0, -1)-1",V4 Center Center 25H 276-2289 R,interval,7,1.4640202833639222
+"Box G3 276-8023 (0, -1)1",V4 Center Center 25H 276-2289 R,interval,2,29.1605803448209
+"Box G3 276-8023 (0, -1)1",V4 Rear 13H L section R,interval,5,14.805587618982955
+"Box G3 276-8023 (1, -1) 13",V4 Center Center 25H 276-2289 R,interval,5,34.562311228500675
+"Box G3 276-8023 (2, -1)",V4 Center Center 25H 276-2289 R,interval,4,5.387369745428913
+"Box G3 276-8023 (2, -1)",V4 Rear 13H L section R,interval,23,0.5433427915258795
+"Box G3 1016 (-25.4, -127.0)",Box 84T driven,interval,7,4.904948384980944
+"Box G3 inner 025 (-25.4, -127.0)",Box 84T driven,interval,7,5.153728188102438
+"Box G3 1016 (25.4, -152.4)",Box 84T driven,interval,62,0.4727071489437724
+"Box G3 inner 025 (25.4, -152.4)",Box 84T driven,interval,31,0.8660571229719025
+V4 Tower brace 11H,Box G3 tower post -1 1,static-clear,1,0
+V4 Tower brace 11H,Box G3 tower bolt -1 1,static-clear,1,0
+V4 Tower brace 11H,Box G3 tower post 1 1,static-clear,1,0
+X R front 217-6484 33H,Box G3 V5 5 1-1,static-clear,1,0
+X R front 217-6484 33H,Box G3 V5 5 11,static-clear,1,0
