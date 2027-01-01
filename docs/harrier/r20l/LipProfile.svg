@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279.4mm" height="215.9mm" viewBox="0 0 1100 850" fill="#17364d" font-family="Arial" font-size="19">
+<rect width="1100" height="850" fill="white"/>
+<rect x="0" y="0" width="1100" height="117" fill="#14344a"/>
+<text x="46" y="42" fill="#8cddce">HARRIER  /  R20L     •     STATION 03     /     CONCEPT PROFILE     /     MM</text>
+<text x="46" y="90" font-weight="bold" fill="#fff" font-size="34">Cup centering tongue</text>
+<text x="48" y="158" font-weight="bold" font-size="23">Right fork • section through center</text>
+<text x="48" y="190">Left side mirrors the right about Y = 0.</text>
+<rect x="50" y="220" width="512" height="412" fill="#edf4f5" rx="14"/>
+<g transform="translate(-500 265) scale(20 -20)">
+<path d="M37.5 0 L46.85 0 L46.85 -1.4224 L38.44 -1.4224 L37.65 -3.32 L37.21 -8.6 L41.16 -14.18 L40 -15 L35.75 -9 L36.25 -3 Z" fill="#138379" stroke="#15334b" stroke-width=".08"/>
+<path d="M28 1H38.007L36.275 -2L35.83 -3L35.26 -9L34.73 -15H28Z" fill="#3d82be" opacity=".4"/>
+<path d="M37.5 0L36.25 -3L35.75 -9L40 -15" stroke="#f59830" fill="none" stroke-width=".2"/>
+</g>
+<g fill="#a63f19" font-weight="bold"><text x="226" y="255">A</text><text x="201" y="332">B</text><text x="188" y="452">C</text><text x="278" y="590">D</text></g>
+<text x="80" y="395">Cup</text><text x="306" y="319">Support face</text>
+<text x="331" y="521">Lower flare</text><path d="M325 514L281 528" stroke="#17364d"/>
+<text x="602" y="244" font-size="23" font-weight="bold">Inside profile</text>
+<text x="602" y="281">Point</text><text x="756" y="281">|Y|</text><text x="891" y="281">Z</text>
+<path stroke="#9bb4bc" d="M602 291H1025M602 335H1025M602 379H1025M602 423H1025M602 467H1025"/>
+<g font-size="21"><text x="602" y="321">A</text><text x="756" y="321">37.50</text><text x="891" y="321">270.00</text>
+<text x="602" y="365">B</text><text x="756" y="365">36.25</text><text x="891" y="365">267.00</text>
+<text x="602" y="409">C</text><text x="756" y="409">35.75</text><text x="891" y="409">261.00</text>
+<text x="602" y="453">D</text><text x="756" y="453">40.00</text><text x="891" y="453">255.00</text></g>
+<text x="602" y="505">Carriage coordinates • centered on X = 0</text>
+<text x="602" y="540">Formed strip spans X = −8 to +8.</text>
+<text x="602" y="575">Nominal tongue thickness 1.4224 mm.</text>
+<text x="602" y="610">Each fork can travel outward 7.90 mm.</text>
+<text x="48" y="686" font-weight="bold" fill="#a63f19">Prototype only • Do not use as a flat cutting pattern.</text>
+<text x="48" y="720">The model uses sharp corners. Actual bends require a measured bend radius and allowance.</text>
+<text x="48" y="753">Fit a matched pair on the bench before cutting a set. Check the support with multiple real Cups.</text>
+<text x="48" y="786">No added fastener or sensor. Verify the parent material and fabrication method before competition.</text>
+</svg>

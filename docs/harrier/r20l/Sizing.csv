@@ -1,0 +1,7 @@
+Configuration,Axis,Low part,High part,Low mm,High mm,Span mm,Target mm,Total margin mm
+Start,X,H RF Outer 276-6465-002,spring pawl,-75.5162,374.69762,450.21382,450.85,0.63618
+Start,Y,LF H8 carrier M4x16 slim,RF H8 carrier M4x16 slim,-225.20449,225.20449,450.40898,450.85,0.44102
+Start,Z,L tire 7.3,L rack v2 layout 4,0.0,444.86096,444.86096,450.85,5.98904
+Fourth,X,R goal lead,spring pawl,-199.825,374.69762,574.52262,609.6,35.07738
+Fourth,Y,LF H8 carrier M4x16 slim,RF H8 carrier M4x16 slim,-225.20449,225.20449,450.40898,609.6,159.19102
+Fourth,Z,L tire 7.3,L rack v2 layout 4,0.0,1249.04233,1249.04233,1270,20.95767

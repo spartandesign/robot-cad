@@ -1,0 +1,9 @@
+﻿Metric,Value,Units,Source
+Bore,10,mm,"assumed, verify on actual build"
+Rod,4,mm,"assumed, verify on actual build"
+Stroke,25,mm,"assumed, verify on actual build"
+Test pressure,75,psi,"assumed, verify on actual build"
+Cap force,40.61,N,"assumed, verify on actual build"
+Return force,34.12,N,"assumed, verify on actual build"
+"Twin dock, 20 cycles",882,mL free air,"assumed, verify on actual build"
+One 200 mL tank at 100 down to 75 psi,340,mL free air,"assumed, verify on actual build"

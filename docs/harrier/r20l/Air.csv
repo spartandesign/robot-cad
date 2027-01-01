@@ -1,0 +1,10 @@
+﻿Valve,Function,Bore mm,Rod mm,Stroke mm,Cylinder count,Cycles per run,Regulated psi,Tube ID mm,Total switched length mm,Measured starting psi,Measured end psi
+V1,Guides,,,,,,,,,,
+V2,Sweep,,,,,,,,,,
+V3,Bias,,,,,,,,,,
+V4,Fork spread,,,,,,,,,,
+V5,Rack pawl,,,,,,,,,,
+V6,Central index,,,,,,,,,,
+V7,V31 shift,,,,,,,,,,
+V8,Cascade pawl,,,,,,,,,,
+V9,Dock wings,,,,,,,,,,

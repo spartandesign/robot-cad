@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 296" font-family="Arial" font-size="16" fill="#153648">
+<rect width="940" height="296" rx="12" fill="#edf4f5"/>
+<g font-size="19" font-weight="bold"><text x="22" y="32">Guide • top view, right side</text><text x="484" y="32">Return post • head at right</text></g>
+<path d="M144 63H383V146H144V231H119V63Z" fill="none" stroke="#be5325" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M153 63H383V146H144V231H127V127H153Z" fill="#146e75"/>
+<path d="M119 63H153V127H127V231H119Z" fill="#f5b879"/>
+<text x="180" y="90" fill="white">Outer 7.60 mm</text><text x="180" y="119" fill="white">3.175 mm total cut</text>
+<path d="M69 188H122M135 217H181" stroke="#172e45"/><text x="20" y="183">0.80</text><text x="190" y="222">1.70 wall</text>
+<text x="22" y="270">Orange shows removal from original face.</text>
+<rect x="522" y="131" width="333" height="28" fill="#e38f33"/><rect x="545" y="105" width="85" height="80" fill="#697888"/><rect x="630" y="77" width="38" height="138" fill="#146e75"/><rect x="668" y="104" width="76" height="82" fill="#add5d4"/><rect x="744" y="81" width="76" height="128" fill="#576676"/><rect x="820" y="106" width="53" height="78" rx="12" fill="#e38f33"/>
+<g fill="white" text-anchor="middle"><text x="587" y="150">Keps</text><text x="649" y="150">B</text><text x="782" y="150">D</text></g><text x="701" y="150">C</text><text x="841" y="150">E</text>
+<text x="482" y="65">B stay 1.575 • C hub 3.175 • D flange 3.175</text>
+<text x="482" y="241">E head 2.21 • tip projects 0.694 nominal</text>
+<text x="482" y="270">Dimensions in mm • schematic only</text></svg>
