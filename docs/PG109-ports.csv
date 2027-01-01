@@ -1,0 +1,30 @@
+Provisional port,Device,Programming role,Outstanding check
+1,Left front,Proposed only,"Confirm direction, gear cartridge and load"
+2,Left rear,Proposed only,"Confirm direction, gear cartridge and load"
+3,Right front,Proposed only,"Confirm direction, gear cartridge and load"
+4,Right rear,Proposed only,"Confirm direction, gear cartridge and load"
+5,Lower lift,Proposed only,"Confirm direction, gear cartridge and load"
+6,Upper lift,Proposed only,"Confirm direction, gear cartridge and load"
+7,Reserved,Proposed only,"Confirm direction, gear cartridge and load"
+8,Reserved,Proposed only,"Confirm direction, gear cartridge and load"
+9,Inertial,EZ heading,Check orientation and calibration
+10,Forward rotation,EZ odometry,Wheel diameter and signed offset
+11,Lateral rotation,EZ odometry,Wheel diameter and signed offset
+12,Left distance,PROS wall correction,Check beam and connector
+13,Right distance,PROS wall correction,Check beam and connector
+14,Front left distance,PROS loader alignment,Verify dock and cable
+15,Front right distance,PROS loader alignment,Verify dock and cable
+16,Optical,PROS Cup detection,Test actual colors and range
+17,Lift rotation,PROS lift control,Verify keyed drive and ratio
+18,Jaw rotation,PROS grip feedback,Verify keyed coupling and moving lead
+19,Four-bar rotation,PROS linkage control,Verify keyed coupling and moving lead
+20,AI Vision or GPS,PROS optional,One available if eight motors and one radio. No mount verified
+21,Radio,Field communication,Verify actual port
+ADI A,Limit switch,Lift homing,Verify actuation before hard stop and reconcile solenoid ports
+ADI B,Left toggle,Proposed valve,Check harness and default state
+ADI C,Right toggle,Proposed valve,Check harness and default state
+ADI D,Shift,Proposed valve,Check harness and default state
+ADI E,Claw,Proposed valve,Check harness and default state
+ADI F,Four-bar if pneumatic,Proposed valve,Check harness and default state
+ADI G,Reserve,Unassigned,Verify
+ADI H,Reserve,Unassigned,Verify
