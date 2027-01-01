@@ -1,0 +1,33 @@
+Model,Guide,Hardware,Aligned index mm,Aligned STEP distance mm,Overlap mm3,Continuous XY lower bound mm,Conservative bound before relief mm
+Start,L guide 343 J relief,L 0 275-1066 flange,126.8724,0.9624,0.0,0.9624,0.9624
+Start,L guide 343 J relief,L 0 return button 276-4992,126.8724,1.34405,0.0,1.1861,0.0
+Start,L guide 343 J relief,L 1 275-1066 flange,76.0724,0.9624,0.0,0.9624,0.9624
+Start,L guide 343 J relief,L 1 return button 276-4992,76.0724,1.34405,0.0,1.1861,0.0
+Start,L guide 388 J relief,L 0 275-1066 flange,171.8724,0.9624,0.0,0.9624,0.9624
+Start,L guide 388 J relief,L 0 return button 276-4992,171.8724,1.34405,0.0,1.1861,0.0
+Start,L guide 388 J relief,L 1 275-1066 flange,121.0724,0.9624,0.0,0.9624,0.9624
+Start,L guide 388 J relief,L 1 return button 276-4992,121.0724,1.34405,0.0,1.1861,0.0
+Start,R guide 343 J relief,R 0 275-1066 flange,126.8724,0.9624,0.0,0.9624,0.9624
+Start,R guide 343 J relief,R 0 return button 276-4992,126.8724,1.34405,0.0,1.1861,0.0
+Start,R guide 343 J relief,R 1 275-1066 flange,76.0724,0.9624,0.0,0.9624,0.9624
+Start,R guide 343 J relief,R 1 return button 276-4992,76.0724,1.34405,0.0,1.1861,0.0
+Start,R guide 388 J relief,R 0 275-1066 flange,171.8724,0.9624,0.0,0.9624,0.9624
+Start,R guide 388 J relief,R 0 return button 276-4992,171.8724,1.34405,0.0,1.1861,0.0
+Start,R guide 388 J relief,R 1 275-1066 flange,121.0724,0.9624,0.0,0.9624,0.9624
+Start,R guide 388 J relief,R 1 return button 276-4992,121.0724,1.34405,0.0,1.1861,0.0
+Fourth,L guide 343 J relief,L 0 275-1066 flange,126.8724,0.9624,0.0,0.9624,0.9624
+Fourth,L guide 343 J relief,L 0 return button 276-4992,126.8724,1.34405,0.0,1.1861,0.0
+Fourth,L guide 343 J relief,L 1 275-1066 flange,76.0724,0.9624,0.0,0.9624,0.9624
+Fourth,L guide 343 J relief,L 1 return button 276-4992,76.0724,1.34405,0.0,1.1861,0.0
+Fourth,L guide 388 J relief,L 0 275-1066 flange,171.8724,0.9624,0.0,0.9624,0.9624
+Fourth,L guide 388 J relief,L 0 return button 276-4992,171.8724,1.34405,0.0,1.1861,0.0
+Fourth,L guide 388 J relief,L 1 275-1066 flange,121.0724,0.9624,0.0,0.9624,0.9624
+Fourth,L guide 388 J relief,L 1 return button 276-4992,121.0724,1.34405,0.0,1.1861,0.0
+Fourth,R guide 343 J relief,R 0 275-1066 flange,126.8724,0.9624,0.0,0.9624,0.9624
+Fourth,R guide 343 J relief,R 0 return button 276-4992,126.8724,1.34405,0.0,1.1861,0.0
+Fourth,R guide 343 J relief,R 1 275-1066 flange,76.0724,0.9624,0.0,0.9624,0.9624
+Fourth,R guide 343 J relief,R 1 return button 276-4992,76.0724,1.34405,0.0,1.1861,0.0
+Fourth,R guide 388 J relief,R 0 275-1066 flange,171.8724,0.9624,0.0,0.9624,0.9624
+Fourth,R guide 388 J relief,R 0 return button 276-4992,171.8724,1.34405,0.0,1.1861,0.0
+Fourth,R guide 388 J relief,R 1 275-1066 flange,121.0724,0.9624,0.0,0.9624,0.9624
+Fourth,R guide 388 J relief,R 1 return button 276-4992,121.0724,1.34405,0.0,1.1861,0.0
