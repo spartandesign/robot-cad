@@ -1,0 +1,11 @@
+﻿Part,Qty,Action,Gate
+Bench base,1,245 x 350 x 15 mm,Fixture only
+Backboard,1,320 x 450 x 15,Fixture only
+Brace,2,"49.75 x 325 right triangle, thickness 12",Fixture only
+Guide coupon,1,"210 x 50 x 2, template 1",Fixture only
+Pin support,1,92 diameter x 11.409 high,Verify actual seated datum
+Coupon pins,4,"4 diameter, 2.5 free grip",Captive hardware review
+Coupon returns,2,51 nominal center span,Match measured curves
+Revised channels,2,template 2,Scrap trial only
+Dock shafts,2,53 and 36 mm,Confirm shaft fit before cut
+Dock plates,2,3 x 8 hole blanks from 275-1140,Inspect hole layout first

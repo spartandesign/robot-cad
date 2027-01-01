@@ -1,0 +1,244 @@
+Y,Moved,Other,Gap,Overlap
+0,L U track,V4 service A,22.5374,0
+-3,L U track,V4 service A,21.9684,0
+3,L U track,V4 service A,23.4496,0
+0,L U track,V4 service B,12.2854,0
+-3,L U track,V4 service B,10.8247,0
+3,L U track,V4 service B,14.1763,0
+0,L U truck,V4 service A,31.9819,0
+-3,L U truck,V4 service A,29.825,0
+3,L U truck,V4 service A,34.259,0
+0,L U truck,V4 service B,27.2425,0
+-3,L U truck,V4 service B,24.4798,0
+3,L U truck,V4 service B,30.0479,0
+0,L U runner,V4 service A,31.037,0
+-3,L U runner,V4 service A,28.8146,0
+3,L U runner,V4 service A,33.3743,0
+0,L U runner,V4 service B,26.7385,0
+-3,L U runner,V4 service B,23.923,0
+3,L U runner,V4 service B,29.588,0
+0,L U stop 7,V4 service A,27.2206,0
+-3,L U stop 7,V4 service A,26.5783,0
+3,L U stop 7,V4 service A,28.1491,0
+0,L U stop 7,V4 service B,16.8681,0
+-3,L U stop 7,V4 service B,15.518,0
+3,L U stop 7,V4 service B,18.5701,0
+0,L U limit screw 7,V4 service A,25.3327,0
+-3,L U limit screw 7,V4 service A,24.5547,0
+3,L U limit screw 7,V4 service A,26.4078,0
+0,L U limit screw 7,V4 service B,15.4777,0
+-3,L U limit screw 7,V4 service B,13.8602,0
+3,L U limit screw 7,V4 service B,17.4267,0
+0,L U nut 7,V4 service A,33.0319,0
+-3,L U nut 7,V4 service A,32.4838,0
+3,L U nut 7,V4 service A,33.8237,0
+0,L U nut 7,V4 service B,22.2332,0
+-3,L U nut 7,V4 service B,21.1765,0
+3,L U nut 7,V4 service B,23.5998,0
+0,L U green line,V4 service A,26.8626,0
+-3,L U green line,V4 service A,25.2534,0
+3,L U green line,V4 service A,28.6814,0
+0,L U green line,V4 service B,19.9029,0
+-3,L U green line,V4 service B,17.4278,0
+3,L U green line,V4 service B,22.4957,0
+0,L U pointer,V4 service A,30.9593,0
+-3,L U pointer,V4 service A,28.7313,0
+3,L U pointer,V4 service A,33.3018,0
+0,L U pointer,V4 service B,26.6994,0
+-3,L U pointer,V4 service B,23.8797,0
+3,L U pointer,V4 service B,29.5525,0
+0,R W stock 276-2288,Tube RA,48.433,0
+-3,R W stock 276-2288,Tube RA,49.0776,0
+3,R W stock 276-2288,Tube RA,47.7884,0
+0,R W stock 276-2288,Tube RB,64.3059,0
+-3,R W stock 276-2288,Tube RB,67.3011,0
+3,R W stock 276-2288,Tube RB,61.3112,0
+0,R W fixed post,Tube RA,31.9935,0
+-3,R W fixed post,Tube RA,34.9935,0
+3,R W fixed post,Tube RA,28.9935,0
+0,R W fixed post,Tube RB,41.1903,0
+-3,R W fixed post,Tube RB,44.1761,0
+3,R W fixed post,Tube RB,38.1941,0
+0,R W top screw,Tube RA,46.3452,0
+-3,R W top screw,Tube RA,47.4523,0
+3,R W top screw,Tube RA,44.1944,0
+0,R W top screw,Tube RB,44.1129,0
+-3,R W top screw,Tube RB,46.5257,0
+3,R W top screw,Tube RB,41.4461,0
+0,R W top nut,Tube RA,46.1173,0
+-3,R W top nut,Tube RA,48.4568,0
+3,R W top nut,Tube RA,43.8488,0
+0,R W top nut,Tube RB,45.3518,0
+-3,R W top nut,Tube RB,48.1792,0
+3,R W top nut,Tube RB,42.508,0
+0,R W link screw,Tube RA,46.9965,0
+-3,R W link screw,Tube RA,47.3271,0
+3,R W link screw,Tube RA,46.6587,0
+0,R W link screw,Tube RB,79.9022,0
+-3,R W link screw,Tube RB,82.8816,0
+3,R W link screw,Tube RB,76.9242,0
+0,R W link nut,Tube RA,47.8677,0
+-3,R W link nut,Tube RA,48.2095,0
+3,R W link nut,Tube RA,47.5173,0
+0,R W link nut,Tube RB,79.3807,0
+-3,R W link nut,Tube RB,82.32,0
+3,R W link nut,Tube RB,76.4353,0
+0,R W link shim,Tube RA,54.2822,0
+-3,R W link shim,Tube RA,54.626,0
+3,R W link shim,Tube RA,53.9295,0
+0,R W link shim,Tube RB,79.8722,0
+-3,R W link shim,Tube RB,82.8516,0
+3,R W link shim,Tube RB,76.8942,0
+0,L W stock 276-2288,Tube RA,62.2555,0
+-3,L W stock 276-2288,Tube RA,62.668,0
+3,L W stock 276-2288,Tube RA,61.8503,0
+0,L W stock 276-2288,Tube RB,85.2484,0
+-3,L W stock 276-2288,Tube RB,85.2798,0
+3,L W stock 276-2288,Tube RB,85.217,0
+0,L W fixed heel nut 110.35,V4 service A,30.0998,0
+-3,L W fixed heel nut 110.35,V4 service A,28.1042,0
+3,L W fixed heel nut 110.35,V4 service A,32.2254,0
+0,L W fixed heel nut 110.35,V4 service B,26.3136,0
+-3,L W fixed heel nut 110.35,V4 service B,23.9201,0
+3,L W fixed heel nut 110.35,V4 service B,28.8061,0
+0,L W fixed post,Tube RA,52.1754,0
+-3,L W fixed post,Tube RA,52.3512,0
+3,L W fixed post,Tube RA,52.0109,0
+0,L W fixed post,Tube RB,68.1383,0
+-3,L W fixed post,Tube RB,68.1608,0
+3,L W fixed post,Tube RB,68.1159,0
+0,L W fixed post,V4 service A,24.4814,0
+-3,L W fixed post,V4 service A,22.443,0
+3,L W fixed post,V4 service A,26.6891,0
+0,L W fixed post,V4 service B,20.0431,0
+-3,L W fixed post,V4 service B,17.2238,0
+3,L W fixed post,V4 service B,22.9029,0
+0,L W top screw,Tube RA,49.5868,0
+-3,L W top screw,Tube RA,49.8297,0
+3,L W top screw,Tube RA,49.3551,0
+0,L W top screw,Tube RB,66.2848,0
+-3,L W top screw,Tube RB,66.3095,0
+3,L W top screw,Tube RB,66.2601,0
+0,L W top nut,Tube RA,54.3318,0
+-3,L W top nut,Tube RA,54.5487,0
+3,L W top nut,Tube RA,54.1254,0
+0,L W top nut,Tube RB,70.3596,0
+-3,L W top nut,Tube RB,70.3826,0
+3,L W top nut,Tube RB,70.3366,0
+0,L W link screw,Tube RA,75.2531,0
+-3,L W link screw,Tube RA,75.8222,0
+3,L W link screw,Tube RA,74.6879,0
+0,L W link nut,Tube RA,79.119,0
+-3,L W link nut,Tube RA,79.6588,0
+3,L W link nut,Tube RA,78.5834,0
+0,L W link shim,Tube RA,77.8815,0
+-3,L W link shim,Tube RA,78.4326,0
+3,L W link shim,Tube RA,77.3347,0
+0,W bridge,Tube RA,41.6321,0
+-3,W bridge,Tube RA,44.0124,0
+3,W bridge,Tube RA,39.3336,0
+0,W bridge,Tube RB,41.6727,0
+-3,W bridge,Tube RB,44.5592,0
+3,W bridge,Tube RB,38.7856,0
+0,W center shoulder,Tube RA,52.0683,0
+-3,W center shoulder,Tube RA,52.4706,0
+3,W center shoulder,Tube RA,51.6748,0
+0,W center shoulder,Tube RB,91.888,0
+-3,W center shoulder,Tube RB,91.8864,0
+3,W center shoulder,Tube RB,91.8899,0
+0,W center spacer,Tube RA,55.8727,0
+-3,W center spacer,Tube RA,56.221,0
+3,W center spacer,Tube RA,55.5334,0
+0,W center spacer,Tube RB,93.5213,0
+-3,W center spacer,Tube RB,93.5198,0
+3,W center spacer,Tube RB,93.5231,0
+0,W center lock,Tube RA,50.0297,0
+-3,W center lock,Tube RA,50.4129,0
+3,W center lock,Tube RA,49.656,0
+0,W center lock,Tube RB,89.4123,0
+-3,W center lock,Tube RB,89.4107,0
+3,W center lock,Tube RB,89.4141,0
+0,W line A,V4 service A,0.0,0.0
+-3,W line A,V4 service A,0.0,37.6991
+3,W line A,V4 service A,3.0,0
+0,W line A,V4 service B,6.9859,0
+-3,W line A,V4 service B,6.9859,0
+3,W line A,V4 service B,7.6028,0
+0,W line B,V4 service A,6.9859,0
+-3,W line B,V4 service A,6.9859,0
+3,W line B,V4 service A,7.6028,0
+0,W line B,V4 service B,0.0,0.0
+-3,W line B,V4 service B,0.0,37.6991
+3,W line B,V4 service B,3.0,0
+0,L W heel spacer 110.35,V4 service A,29.7873,0
+-3,L W heel spacer 110.35,V4 service A,27.7917,0
+3,L W heel spacer 110.35,V4 service A,31.9129,0
+0,L W heel spacer 110.35,V4 service B,24.5938,0
+-3,L W heel spacer 110.35,V4 service B,22.0511,0
+3,L W heel spacer 110.35,V4 service B,27.2134,0
+0,W rocker,Tube RA,54.0681,0
+-3,W rocker,Tube RA,54.2101,0
+3,W rocker,Tube RA,53.9372,0
+0,W rocker,Tube RB,84.0599,0
+-3,W rocker,Tube RB,84.0587,0
+3,W rocker,Tube RB,84.0613,0
+0,R W tie,Tube RA,52.5304,0
+-3,R W tie,Tube RA,52.9016,0
+3,R W tie,Tube RA,52.1459,0
+0,R W tie,Tube RB,77.0098,0
+-3,R W tie,Tube RB,80.0064,0
+3,R W tie,Tube RB,74.0134,0
+0,R W inner pin,Tube RA,52.4591,0
+-3,R W inner pin,Tube RA,52.6469,0
+3,R W inner pin,Tube RA,52.2825,0
+0,R W inner pin,Tube RB,84.8464,0
+-3,R W inner pin,Tube RB,84.8449,0
+3,R W inner pin,Tube RB,84.8481,0
+0,R W inner nut,Tube RA,57.7121,0
+-3,R W inner nut,Tube RA,57.8806,0
+3,R W inner nut,Tube RA,57.5539,0
+0,R W inner nut,Tube RB,88.5885,0
+-3,R W inner nut,Tube RB,88.587,0
+3,R W inner nut,Tube RB,88.5902,0
+0,R W inner shim,Tube RA,55.9746,0
+-3,R W inner shim,Tube RA,56.1498,0
+3,R W inner shim,Tube RA,55.8099,0
+0,R W inner shim,Tube RB,87.3614,0
+-3,R W inner shim,Tube RB,87.3599,0
+3,R W inner shim,Tube RB,87.363,0
+0,L W tie,Tube RA,64.0196,0
+-3,L W tie,Tube RA,64.4334,0
+3,L W tie,Tube RA,63.6129,0
+0,L W inner pin,Tube RA,62.7285,0
+-3,L W inner pin,Tube RA,63.1971,0
+3,L W inner pin,Tube RA,62.2663,0
+0,L W inner nut,Tube RA,67.0966,0
+-3,L W inner nut,Tube RA,67.5335,0
+3,L W inner nut,Tube RA,66.6662,0
+0,L W inner shim,Tube RA,65.6569,0
+-3,L W inner shim,Tube RA,66.1044,0
+3,L W inner shim,Tube RA,65.2159,0
+0,L slotted channel,V4 service A,26.99,0
+-3,L slotted channel,V4 service A,24.9198,0
+3,L slotted channel,V4 service A,29.1113,0
+0,L slotted channel,V4 service B,20.1039,0
+-3,L slotted channel,V4 service B,19.1892,0
+3,L slotted channel,V4 service B,21.3705,0
+0,L long heel,V4 service A,30.5998,0
+-3,L long heel,V4 service A,28.6042,0
+3,L long heel,V4 service A,32.7254,0
+0,L long heel,V4 service B,24.8926,0
+-3,L long heel,V4 service B,22.289,0
+3,L long heel,V4 service B,27.5628,0
+0,L threaded reel envelope,V4 service A,30.4498,0
+-3,L threaded reel envelope,V4 service A,28.4542,0
+3,L threaded reel envelope,V4 service A,32.5754,0
+0,L threaded reel envelope,V4 service B,30.0941,0
+-3,L threaded reel envelope,V4 service B,27.533,0
+3,L threaded reel envelope,V4 service B,32.4408,0
+0,L elastic,V4 service A,30.3998,0
+-3,L elastic,V4 service A,28.4042,0
+3,L elastic,V4 service A,32.5254,0
+0,L elastic,V4 service B,30.5331,0
+-3,L elastic,V4 service B,28.226,0
+3,L elastic,V4 service B,32.9181,0

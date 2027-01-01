@@ -1,0 +1,11 @@
+﻿Criterion,Weight,Evidence 0-4,Next decision
+Acquisition,18,2,Test mat pickup at five offsets per pose
+Scoring,16,2,Measure false seats and open only under support
+Reliability,14,1,"Replace reels, separate hose force from friction"
+Mobility,12,2,Prove both shifts and stopping distance
+Toggle,10,1,Check pad return against both colors
+Automation,10,1,Test failed inputs and timeout
+Student build,8,1,Replace precision slots with a stock guide if filing varies
+Loader,5,1,Validate extraction during driver control
+Maintenance,4,1,Swap battery and bands without removing mast
+Stability,3,1,"Weigh four corners, deployed and stowed"

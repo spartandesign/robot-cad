@@ -1,0 +1,142 @@
+Pose,Y mm,Moved,Fixed,Gap mm,Overlap mm3
+Start,0,L keyed sleeve,L index rail,0.3,0
+Start,-3,L keyed sleeve,L index rail,0.0,203.354
+Start,3,L keyed sleeve,L index rail,0.0,230.3415
+Start,0,L keyed sleeve,L lower bridge,2.0,0
+Start,-3,L keyed sleeve,L lower bridge,2.0,0
+Start,3,L keyed sleeve,L lower bridge,0.2,0
+Start,0,L keyed sleeve,P P17 folded stay,1.7,0
+Start,-3,L keyed sleeve,P P17 folded stay,1.7,0
+Start,3,L keyed sleeve,P P17 folded stay,1.7,0
+Start,0,R keyed sleeve,R index rail,0.3,0
+Start,-3,R keyed sleeve,R index rail,0.0,230.3415
+Start,3,R keyed sleeve,R index rail,0.0,203.354
+Start,0,R keyed sleeve,R lower bridge,2.0,0
+Start,-3,R keyed sleeve,R lower bridge,0.2,0
+Start,3,R keyed sleeve,R lower bridge,2.0,0
+Start,0,P equalizer,L rack link,1.5,0
+Start,-3,P equalizer,L rack link,0.0,1.6669
+Start,3,P equalizer,L rack link,4.5,0
+Start,0,P equalizer,R rack link,1.5,0
+Start,-3,P equalizer,R rack link,4.5,0
+Start,3,P equalizer,R rack link,0.0,1.6669
+Start,0,P equalizer,L index rail,2.5,0
+Start,-3,P equalizer,L index rail,0.0,2.9931
+Start,3,P equalizer,L index rail,5.5,0
+Start,0,P equalizer,R index rail,2.5,0
+Start,-3,P equalizer,R index rail,5.5,0
+Start,3,P equalizer,R index rail,0.0,2.9931
+Start,0,P equalizer,P V6 rod,0.3,0
+Start,-3,P equalizer,P V6 rod,0.0,27.4684
+Start,3,P equalizer,P V6 rod,0.0,27.4684
+Start,0,V6 jam nut allowance 198.65,P V6 rod,0.05,0
+Start,-3,V6 jam nut allowance 198.65,P V6 rod,0.0,18.4888
+Start,3,V6 jam nut allowance 198.65,P V6 rod,0.0,18.4888
+Start,0,V6 jam nut allowance 205,P V6 rod,0.05,0
+Start,-3,V6 jam nut allowance 205,P V6 rod,0.0,18.4888
+Start,3,V6 jam nut allowance 205,P V6 rod,0.0,18.4888
+Start,0,L U track,P P17 folded stay,5.2087,0
+Start,-3,L U track,P P17 folded stay,5.2087,0
+Start,3,L U track,P P17 folded stay,5.2087,0
+Start,0,L U truck,P P17 folded stay,6.5573,0
+Start,-3,L U truck,P P17 folded stay,6.5573,0
+Start,3,L U truck,P P17 folded stay,6.5573,0
+Start,0,L U stop 1,P P17 folded stay,13.6703,0
+Start,-3,L U stop 1,P P17 folded stay,13.3508,0
+Start,3,L U stop 1,P P17 folded stay,13.6703,0
+Start,0,L U limit screw 1,P P17 folded stay,16.8066,0
+Start,-3,L U limit screw 1,P P17 folded stay,16.3809,0
+Start,3,L U limit screw 1,P P17 folded stay,17.6837,0
+Start,0,L U nut 1,P P17 folded stay,14.2866,0
+Start,-3,L U nut 1,P P17 folded stay,13.8609,0
+Start,3,L U nut 1,P P17 folded stay,15.1637,0
+Start,0,R U mount bolt 2,R rack link,6.2248,0
+Start,-3,R U mount bolt 2,R rack link,3.3687,0
+Start,3,R U mount bolt 2,R rack link,9.1567,0
+Start,0,R U mount bolt 2,R lower bridge,6.4865,0
+Start,-3,R U mount bolt 2,R lower bridge,4.3698,0
+Start,3,R U mount bolt 2,R lower bridge,9.006,0
+Start,0,R U mount nut 2,R index rail,4.45,0
+Start,-3,R U mount nut 2,R index rail,1.45,0
+Start,3,R U mount nut 2,R index rail,7.45,0
+Start,0,R U mount nut 2,R lower bridge,5.2941,0
+Start,-3,R U mount nut 2,R lower bridge,2.856,0
+Start,3,R U mount nut 2,R lower bridge,7.9774,0
+Start,0,L U mount bolt 2,L rack link,6.2248,0
+Start,-3,L U mount bolt 2,L rack link,9.1567,0
+Start,3,L U mount bolt 2,L rack link,3.3687,0
+Start,0,L U mount bolt 2,L lower bridge,6.4865,0
+Start,-3,L U mount bolt 2,L lower bridge,9.006,0
+Start,3,L U mount bolt 2,L lower bridge,4.3698,0
+Start,0,L U mount nut 2,L index rail,4.45,0
+Start,-3,L U mount nut 2,L index rail,7.45,0
+Start,3,L U mount nut 2,L index rail,1.45,0
+Start,0,L U mount nut 2,L lower bridge,5.2941,0
+Start,-3,L U mount nut 2,L lower bridge,7.9774,0
+Start,3,L U mount nut 2,L lower bridge,2.856,0
+Start,0,L V channel,L index rail,2.7005,0
+Start,-3,L V channel,L index rail,4.5,0
+Start,3,L V channel,L index rail,0.05,0
+Start,0,L V channel,L lower bridge,2.6217,0
+Start,-3,L V channel,L lower bridge,5.392,0
+Start,3,L V channel,L lower bridge,1.0564,0
+Start,0,L V channel,P P17 folded stay,1.269,0
+Start,-3,L V channel,P P17 folded stay,2.1349,0
+Start,3,L V channel,P P17 folded stay,1.269,0
+Start,0,R V channel,R index rail,2.7005,0
+Start,-3,R V channel,R index rail,0.05,0
+Start,3,R V channel,R index rail,4.5,0
+Start,0,R V channel,R lower bridge,2.6217,0
+Start,-3,R V channel,R lower bridge,1.0564,0
+Start,3,R V channel,R lower bridge,5.392,0
+Start,0,V4 barrel,P V6 276-8646 barrel,2.13,0
+Start,-3,V4 barrel,P V6 276-8646 barrel,2.13,0
+Start,3,V4 barrel,P V6 276-8646 barrel,2.13,0
+Start,0,W center shoulder,P V6 276-8646 barrel,1.975,0
+Start,-3,W center shoulder,P V6 276-8646 barrel,2.04,0
+Start,3,W center shoulder,P V6 276-8646 barrel,2.04,0
+Start,0,W center lock,P V6 276-8646 barrel,0.8772,0
+Start,-3,W center lock,P V6 276-8646 barrel,0.8772,0
+Start,3,W center lock,P V6 276-8646 barrel,0.8772,0
+Fourth,0,L keyed sleeve,L index rail,0.3,0
+Fourth,-3,L keyed sleeve,L index rail,0.0,203.354
+Fourth,3,L keyed sleeve,L index rail,0.0,230.3415
+Fourth,0,R keyed sleeve,R index rail,0.3,0
+Fourth,-3,R keyed sleeve,R index rail,0.0,230.3415
+Fourth,3,R keyed sleeve,R index rail,0.0,203.354
+Fourth,0,P equalizer,L index rail,2.5,0
+Fourth,-3,P equalizer,L index rail,0.0,2.9931
+Fourth,3,P equalizer,L index rail,5.5,0
+Fourth,0,P equalizer,R index rail,2.5,0
+Fourth,-3,P equalizer,R index rail,5.5,0
+Fourth,3,P equalizer,R index rail,0.0,2.9931
+Fourth,0,P equalizer,P V6 rod,0.3,0
+Fourth,-3,P equalizer,P V6 rod,0.0,27.4684
+Fourth,3,P equalizer,P V6 rod,0.0,27.4684
+Fourth,0,V6 jam nut allowance 198.65,P V6 rod,0.05,0
+Fourth,-3,V6 jam nut allowance 198.65,P V6 rod,0.0,18.4888
+Fourth,3,V6 jam nut allowance 198.65,P V6 rod,0.0,18.4888
+Fourth,0,V6 jam nut allowance 205,P V6 rod,0.05,0
+Fourth,-3,V6 jam nut allowance 205,P V6 rod,0.0,18.4888
+Fourth,3,V6 jam nut allowance 205,P V6 rod,0.0,18.4888
+Fourth,0,R U mount nut 2,R index rail,4.45,0
+Fourth,-3,R U mount nut 2,R index rail,1.45,0
+Fourth,3,R U mount nut 2,R index rail,7.45,0
+Fourth,0,L U mount nut 2,L index rail,4.45,0
+Fourth,-3,L U mount nut 2,L index rail,7.45,0
+Fourth,3,L U mount nut 2,L index rail,1.45,0
+Fourth,0,L V channel,L index rail,2.7005,0
+Fourth,-3,L V channel,L index rail,4.5,0
+Fourth,3,L V channel,L index rail,0.05,0
+Fourth,0,R V channel,R index rail,2.7005,0
+Fourth,-3,R V channel,R index rail,0.05,0
+Fourth,3,R V channel,R index rail,4.5,0
+Fourth,0,V4 barrel,P V6 276-8646 barrel,2.13,0
+Fourth,-3,V4 barrel,P V6 276-8646 barrel,2.13,0
+Fourth,3,V4 barrel,P V6 276-8646 barrel,2.13,0
+Fourth,0,W center shoulder,P V6 276-8646 barrel,1.975,0
+Fourth,-3,W center shoulder,P V6 276-8646 barrel,2.04,0
+Fourth,3,W center shoulder,P V6 276-8646 barrel,2.04,0
+Fourth,0,W center lock,P V6 276-8646 barrel,0.8772,0
+Fourth,-3,W center lock,P V6 276-8646 barrel,0.8772,0
+Fourth,3,W center lock,P V6 276-8646 barrel,0.8772,0

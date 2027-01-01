@@ -1,0 +1,18 @@
+lateral mm,D guide gap,E guide gap,left lever contact,right lever contact,E first contact mm before dock or blank
+-10,0.0,0.0,True,False,70.78
+-5,0.0,0.0,True,False,61.88
+-3,0.0,0.0,True,False,58.05
+-2.5,0.0,0.0,True,False,56.02
+-2,0.0,0.4073,True,True,
+-1.5,0.0,0.9073,True,True,
+-1,0.0,1.4073,True,True,
+-0.5,0.0,1.9073,True,True,
+0,0.4073,2.4073,True,True,
+0.5,0.0,1.9073,True,True,
+1,0.0,1.4073,True,True,
+1.5,0.0,0.9073,True,True,
+2,0.0,0.4073,True,True,
+2.5,0.0,0.0,False,True,56.02
+3,0.0,0.0,False,True,58.05
+5,0.0,0.0,False,True,61.88
+10,0.0,0.0,False,True,70.78

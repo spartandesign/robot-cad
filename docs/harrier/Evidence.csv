@@ -1,0 +1,16 @@
+﻿System,Status,Source,Demonstrated,Open or invalidated by
+Start,Verified,FinalStart.csv,Static modeled box only,"Wires, plates and new hardware"
+Expansion,Unverified,FinalFourth.csv,One end pose,Continuous sweep
+Float E,Revision required,Echeck.csv,No sampled rigid penetrations,"Stock hardware, elastic and fatigue"
+Seat C,Pilot ready,Csweep.csv,Coupon fit study only,"Secure all joints and catch, dry review only"
+Return sequence,Blocked,Recenter.csv and Drop.csv,Early return hits Cup,Hold slide until forks open
+Automatic release,Blocked,witness.hpp,No actuator command,"Sensor mount, wire faults and independent height"
+Hose,Revision required,StartExtra.csv and FourthExtra.csv,3 mm end mismatch at limits,Real flex and proof of motion
+Drive,Unverified,Station01.csv,Four V31 motor instances,Test both gears under load
+Cascade,Unverified,BaselineTiming.csv,Conditional rise estimates,"Weigh and measure force, skew and descent"
+Intake,Unverified,GameTests.csv,No physical samples,"Floor, Loader and steering"
+Toggle,Unverified,Station04.csv,Legacy puller,"Test colors, pad wear and interlock"
+Systems,Revision required,Ports.csv,88 W proposed,"Label audit, air duty and measured cable routes"
+Compliance,Unverified,Inspection.csv,Design cross-check only,Inspector and student evidence
+Onshape,Revision required,Assembly tree,STEP groups,"Native joints, unique versions and eight-document split"
+COG,Unverified,GameTests.csv,No measured mass,"Corner scales, tethered stability test"

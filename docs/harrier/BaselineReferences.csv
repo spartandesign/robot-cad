@@ -1,0 +1,12 @@
+File,Library folder,X mm,Y mm,Z mm,CAD reference only
+5x25 Steel Plate (275-1140).step,R315,63.5,1.1684,317.5,Physical quantity unknown
+2x2x25 Steel Angle (275-1142).step,R315,317.5,25.4,25.4,Physical quantity unknown
+1x25 Steel Bar (275-1141).step,R406service,12.7,1.4224,317.5,Physical quantity unknown
+1_8 Nylon Spacer (275-1066-001).step,R315,12.7,3.175,12.7,Physical quantity unknown
+#8-32 Low Profile Nut (276-7767).step,R406service,7.3323,4.7625,6.35,Physical quantity unknown
+#8-32 Nylock Nut (275-1027).step,R315,9.3726,4.9043,8.1169,Physical quantity unknown
+0.375 Inch Star Drive Screw.step,R406service,7.9248,11.7348,7.9248,Physical quantity unknown
+1.00 Inch Star Drive Screw.step,R315,7.9248,27.6098,7.9248,Physical quantity unknown
+Limit Switch (276-2174).step,R406service,64.3076,12.55,40.2266,Physical quantity unknown
+Low Profile Bearing Flat (276-8023).step,R386,34,6.85,8.6,Includes locating features. No stock count
+3 Shaft (276-2011-002).step,R315,3.175,3.175,76.2,Cut and relieved in model only

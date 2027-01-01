@@ -1,0 +1,38 @@
+﻿Port,Device / function,ID / rating,Integration,Commissioning check
+1,Left A,11 W,EZ drive,Verify signs in BOTH gears and dedicate to drive.
+2,Left B,11 W,EZ drive,Verify signs in BOTH gears and dedicate to drive.
+3,Right A,11 W,EZ drive,Verify signs in BOTH gears and dedicate to drive.
+4,Right B,11 W,EZ drive,Verify signs in BOTH gears and dedicate to drive.
+5,Winch,11 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+6,Intake,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+7,Horizontal sweep,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+8,Shuttle,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+9,Cradle,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+10,Rack,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+11,Traverse,5.5 W,PROS motor,"Log position, velocity, current and temperature. Test unloaded first."
+12,IMU,276-4855,EZ drive,Fixed orientation. Calibrate stationary. Verify 90° turns after each gear change.
+13,Left tracking wheel,276-6050,EZ left tracker,2 in nominal. Push straight 1 m. Measure actual rolling diameter and offset.
+14,Back tracking wheel,276-6050,EZ back tracker,2 in nominal. Push sideways. Check rotation compensation on full turns.
+15,Left range,276-4852,PROS Distance,Measure flat reference. Validate common target before computing yaw.
+16,Right range,276-4852,PROS Distance,202 mm baseline. Check both sensors at 3 known ranges. Reject missing returns.
+17,Moving side Optical,276-7043,PROS Optical,P17 samples both Cup halves in clear staging. Check strain relief through full travel.
+18,AI Vision,276-8659,PROS AIVision,Tune signatures for actual objects. Compare centroids to driver view at 3 ranges. Reject ambiguous targets.
+19,GPS,276-7405,PROS GPS,Rear view. Set measured offset and orientation. Accept field corrections only with visible strip and stable quality.
+20,3-wire expander,276-5299,PROS external ADI,Moved from right shelf. External port 20 plus letter. Confirm switch logic on Brain.
+21,Robot radio,276-4831,VEXnet,Reserve port. Field-connect and test disabled mode.
+Brain A,Guides,V1,Digital output,Folded guides
+Brain B,Sweep,V2,Digital output,Sweep clear
+Brain C,Bias,V3,Digital output,Bias relaxed
+Brain D,Fork spread,V4,Digital output,Hold closed. Spread only when supported
+Brain E,Rack pawl,V5,Digital output,Rack locked
+Brain F,Central index,V6,Digital output,Single central index. Check both stops
+Brain G,V31 shift,V7,Digital output,Both sides same gear. Unload before shift
+Brain H,Cascade pawl,V8,Digital output,Cascade locked. Independent of dock
+20 A,Left goal contact,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 B,Right goal contact,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 C,Left wing home,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 D,Left wing out,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 E,Right wing home,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 F,Right wing out,R19D concept,PROS ADI,Verify separately. This supersedes the R18G expander plan.
+20 G,Dock wings,V9,Digital output,Wings home. Independent of both pawls
+20 H,Cup unload witness • proposed only,276-2174,"External ADI input, log only","At rest open, loaded closed, reopen only during supported drop. Broken wire mimics release."

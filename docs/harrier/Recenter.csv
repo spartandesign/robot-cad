@@ -1,0 +1,460 @@
+Return relative to seated object mm,Sequence,Step,Fork opening each mm,Distance mm capped 7,Nearest fork feature,Object,Mesh contact
+0,return before opening,0,0.0,1.858565979651417,R U tongue,Cup 4,False
+0,return before opening,1,0.49375,2.350131658856981,R U tongue,Cup 4,False
+0,return before opening,2,0.9875,2.8416973380625348,R U tongue,Cup 4,False
+0,return before opening,3,1.4812500000000002,3.333263017268088,R U tongue,Cup 4,False
+0,return before opening,4,1.975,3.8248286964736415,R U tongue,Cup 4,False
+0,return before opening,5,2.46875,4.316394375679188,R U tongue,Cup 4,False
+0,return before opening,6,2.9625000000000004,4.807960054884742,R U tongue,Cup 4,False
+0,return before opening,7,3.4562500000000003,5.299525734090288,R U tongue,Cup 4,False
+0,return before opening,8,3.95,5.791091413295844,R U tongue,Cup 4,False
+0,return before opening,9,4.4437500000000005,6.282657092501398,R U tongue,Cup 4,False
+0,return before opening,10,4.9375,6.774222771706948,R U tongue,Cup 4,False
+0,return before opening,11,5.43125,7,,,False
+0,return before opening,12,5.925000000000001,7,,,False
+0,return before opening,13,6.41875,7,,,False
+0,return before opening,14,6.9125000000000005,7,,,False
+0,return before opening,15,7.40625,7,,,False
+0,return before opening,16,7.9,7,,,False
+0,return after opening,0,7.9,7,,,False
+0,return after opening,1,7.9,7,,,False
+0,return after opening,2,7.9,7,,,False
+0,return after opening,3,7.9,7,,,False
+0,return after opening,4,7.9,7,,,False
+0,return after opening,5,7.9,7,,,False
+0,return after opening,6,7.9,7,,,False
+0,return after opening,7,7.9,7,,,False
+0,return after opening,8,7.9,7,,,False
+0,return after opening,9,7.9,7,,,False
+0,return after opening,10,7.9,7,,,False
+0,return after opening,11,7.9,7,,,False
+0,return after opening,12,7.9,7,,,False
+0,return after opening,13,7.9,7,,,False
+0,return after opening,14,7.9,7,,,False
+0,return after opening,15,7.9,7,,,False
+0,return after opening,16,7.9,7,,,False
+0,withdraw after opening,0,7.9,7,,,False
+0,withdraw after opening,1,7.9,7,,,False
+0,withdraw after opening,2,7.9,6.994117003878051,L keeper -26,Pin 4,False
+0,withdraw after opening,3,7.9,5.856760463366897,L keeper -26,Pin 4,False
+0,withdraw after opening,4,7.9,5.664619699251706,L keeper -26,Pin 4,False
+0,withdraw after opening,5,7.9,6.428781105577981,L keeper -26,Pin 4,False
+0,withdraw after opening,6,7.9,7,,,False
+0,withdraw after opening,7,7.9,7,,,False
+0,withdraw after opening,8,7.9,7,,,False
+0,withdraw after opening,9,7.9,7,,,False
+0,withdraw after opening,10,7.9,7,,,False
+0,withdraw after opening,11,7.9,7,,,False
+0,withdraw after opening,12,7.9,7,,,False
+0,withdraw after opening,13,7.9,7,,,False
+0,withdraw after opening,14,7.9,7,,,False
+0,withdraw after opening,15,7.9,7,,,False
+0,withdraw after opening,16,7.9,7,,,False
+-0.5,return before opening,0,0.0,1.3607779500761812,R U tongue,Cup 4,False
+-0.5,return before opening,1,0.49375,1.8523436292817346,R U tongue,Cup 4,False
+-0.5,return before opening,2,0.9875,2.343909308487288,R U tongue,Cup 4,False
+-0.5,return before opening,3,1.4812500000000002,2.835474987692842,R U tongue,Cup 4,False
+-0.5,return before opening,4,1.975,3.3270406668983954,R U tongue,Cup 4,False
+-0.5,return before opening,5,2.46875,3.8186063461039415,R U tongue,Cup 4,False
+-0.5,return before opening,6,2.9625000000000004,4.310172025309495,R U tongue,Cup 4,False
+-0.5,return before opening,7,3.4562500000000003,4.801737704515041,R U tongue,Cup 4,False
+-0.5,return before opening,8,3.95,5.293303383720602,R U tongue,Cup 4,False
+-0.5,return before opening,9,4.4437500000000005,5.784869062926151,R U tongue,Cup 4,False
+-0.5,return before opening,10,4.9375,6.276434742131702,R U tongue,Cup 4,False
+-0.5,return before opening,11,5.43125,6.768000421337251,R U tongue,Cup 4,False
+-0.5,return before opening,12,5.925000000000001,7,,,False
+-0.5,return before opening,13,6.41875,7,,,False
+-0.5,return before opening,14,6.9125000000000005,7,,,False
+-0.5,return before opening,15,7.40625,7,,,False
+-0.5,return before opening,16,7.9,7,,,False
+-0.5,return after opening,0,7.9,7,,,False
+-0.5,return after opening,1,7.9,7,,,False
+-0.5,return after opening,2,7.9,7,,,False
+-0.5,return after opening,3,7.9,7,,,False
+-0.5,return after opening,4,7.9,7,,,False
+-0.5,return after opening,5,7.9,7,,,False
+-0.5,return after opening,6,7.9,7,,,False
+-0.5,return after opening,7,7.9,7,,,False
+-0.5,return after opening,8,7.9,7,,,False
+-0.5,return after opening,9,7.9,7,,,False
+-0.5,return after opening,10,7.9,7,,,False
+-0.5,return after opening,11,7.9,7,,,False
+-0.5,return after opening,12,7.9,7,,,False
+-0.5,return after opening,13,7.9,7,,,False
+-0.5,return after opening,14,7.9,7,,,False
+-0.5,return after opening,15,7.9,7,,,False
+-0.5,return after opening,16,7.9,7,,,False
+-0.5,withdraw after opening,0,7.9,7,,,False
+-0.5,withdraw after opening,1,7.9,7,,,False
+-0.5,withdraw after opening,2,7.9,6.563757990261947,R keeper -26,Cup 4,False
+-0.5,withdraw after opening,3,7.9,5.409566814655491,R keeper -26,Cup 4,False
+-0.5,withdraw after opening,4,7.9,5.215155348135763,R keeper -26,Cup 4,False
+-0.5,withdraw after opening,5,7.9,5.990938298668403,R keeper -26,Cup 4,False
+-0.5,withdraw after opening,6,7.9,7,,,False
+-0.5,withdraw after opening,7,7.9,7,,,False
+-0.5,withdraw after opening,8,7.9,7,,,False
+-0.5,withdraw after opening,9,7.9,7,,,False
+-0.5,withdraw after opening,10,7.9,7,,,False
+-0.5,withdraw after opening,11,7.9,7,,,False
+-0.5,withdraw after opening,12,7.9,7,,,False
+-0.5,withdraw after opening,13,7.9,7,,,False
+-0.5,withdraw after opening,14,7.9,7,,,False
+-0.5,withdraw after opening,15,7.9,7,,,False
+-0.5,withdraw after opening,16,7.9,7,,,False
+0.5,return before opening,0,0.0,1.790466371050839,L U tongue,Cup 4,False
+0.5,return before opening,1,0.49375,2.2677743448885677,L U tongue,Cup 4,False
+0.5,return before opening,2,0.9875,2.745082318726332,L U tongue,Cup 4,False
+0.5,return before opening,3,1.4812500000000002,3.2223902925640746,L U tongue,Cup 4,False
+0.5,return before opening,4,1.975,3.6996982664018323,L U tongue,Cup 4,False
+0.5,return before opening,5,2.46875,4.177006240239567,L U tongue,Cup 4,False
+0.5,return before opening,6,2.9625000000000004,4.654314214077332,L U tongue,Cup 4,False
+0.5,return before opening,7,3.4562500000000003,5.120830037776099,L U tongue,Cup 4,False
+0.5,return before opening,8,3.95,5.54843008089469,L U tongue,Cup 4,False
+0.5,return before opening,9,4.4437500000000005,5.976030124013224,L U tongue,Cup 4,False
+0.5,return before opening,10,4.9375,6.4036301671318085,L U tongue,Cup 4,False
+0.5,return before opening,11,5.43125,6.831230210250396,L U tongue,Cup 4,False
+0.5,return before opening,12,5.925000000000001,7,,,False
+0.5,return before opening,13,6.41875,7,,,False
+0.5,return before opening,14,6.9125000000000005,7,,,False
+0.5,return before opening,15,7.40625,7,,,False
+0.5,return before opening,16,7.9,7,,,False
+0.5,return after opening,0,7.9,7,,,False
+0.5,return after opening,1,7.9,7,,,False
+0.5,return after opening,2,7.9,7,,,False
+0.5,return after opening,3,7.9,7,,,False
+0.5,return after opening,4,7.9,7,,,False
+0.5,return after opening,5,7.9,7,,,False
+0.5,return after opening,6,7.9,7,,,False
+0.5,return after opening,7,7.9,7,,,False
+0.5,return after opening,8,7.9,7,,,False
+0.5,return after opening,9,7.9,7,,,False
+0.5,return after opening,10,7.9,7,,,False
+0.5,return after opening,11,7.9,7,,,False
+0.5,return after opening,12,7.9,7,,,False
+0.5,return after opening,13,7.9,7,,,False
+0.5,return after opening,14,7.9,7,,,False
+0.5,return after opening,15,7.9,7,,,False
+0.5,return after opening,16,7.9,7,,,False
+0.5,withdraw after opening,0,7.9,7,,,False
+0.5,withdraw after opening,1,7.9,7,,,False
+0.5,withdraw after opening,2,7.9,6.505673511033314,L keeper -26,Pin 4,False
+0.5,withdraw after opening,3,7.9,5.358889801531004,L keeper -26,Pin 4,False
+0.5,withdraw after opening,4,7.9,5.164856441816244,L keeper -26,Pin 4,False
+0.5,withdraw after opening,5,7.9,5.937286875684992,L keeper -26,Pin 4,False
+0.5,withdraw after opening,6,7.9,7,,,False
+0.5,withdraw after opening,7,7.9,7,,,False
+0.5,withdraw after opening,8,7.9,7,,,False
+0.5,withdraw after opening,9,7.9,7,,,False
+0.5,withdraw after opening,10,7.9,7,,,False
+0.5,withdraw after opening,11,7.9,7,,,False
+0.5,withdraw after opening,12,7.9,7,,,False
+0.5,withdraw after opening,13,7.9,7,,,False
+0.5,withdraw after opening,14,7.9,7,,,False
+0.5,withdraw after opening,15,7.9,7,,,False
+0.5,withdraw after opening,16,7.9,7,,,False
+-1,return before opening,0,0.0,0.8629899205009347,R U tongue,Cup 4,False
+-1,return before opening,1,0.49375,1.3545555997064882,R U tongue,Cup 4,False
+-1,return before opening,2,0.9875,1.8461212789120416,R U tongue,Cup 4,False
+-1,return before opening,3,1.4812500000000002,2.337686958117595,R U tongue,Cup 4,False
+-1,return before opening,4,1.975,2.8292526373231484,R U tongue,Cup 4,False
+-1,return before opening,5,2.46875,3.320818316528695,R U tongue,Cup 4,False
+-1,return before opening,6,2.9625000000000004,3.8123839957342485,R U tongue,Cup 4,False
+-1,return before opening,7,3.4562500000000003,4.303949674939795,R U tongue,Cup 4,False
+-1,return before opening,8,3.95,4.795515354145366,R U tongue,Cup 4,False
+-1,return before opening,9,4.4437500000000005,5.287081033350913,R U tongue,Cup 4,False
+-1,return before opening,10,4.9375,5.778646712556466,R U tongue,Cup 4,False
+-1,return before opening,11,5.43125,6.270212391762016,R U tongue,Cup 4,False
+-1,return before opening,12,5.925000000000001,6.761778070967569,R U tongue,Cup 4,False
+-1,return before opening,13,6.41875,7,,,False
+-1,return before opening,14,6.9125000000000005,7,,,False
+-1,return before opening,15,7.40625,7,,,False
+-1,return before opening,16,7.9,7,,,False
+-1,return after opening,0,7.9,7,,,False
+-1,return after opening,1,7.9,7,,,False
+-1,return after opening,2,7.9,7,,,False
+-1,return after opening,3,7.9,7,,,False
+-1,return after opening,4,7.9,7,,,False
+-1,return after opening,5,7.9,7,,,False
+-1,return after opening,6,7.9,7,,,False
+-1,return after opening,7,7.9,7,,,False
+-1,return after opening,8,7.9,7,,,False
+-1,return after opening,9,7.9,7,,,False
+-1,return after opening,10,7.9,7,,,False
+-1,return after opening,11,7.9,7,,,False
+-1,return after opening,12,7.9,7,,,False
+-1,return after opening,13,7.9,7,,,False
+-1,return after opening,14,7.9,7,,,False
+-1,return after opening,15,7.9,7,,,False
+-1,return after opening,16,7.9,7,,,False
+-1,withdraw after opening,0,7.9,7,,,False
+-1,withdraw after opening,1,7.9,7,,,False
+-1,withdraw after opening,2,7.9,6.076294034171056,R keeper -26,Cup 4,False
+-1,withdraw after opening,3,7.9,4.9118772581808985,R keeper -26,Cup 4,False
+-1,withdraw after opening,4,7.9,4.715412240035417,R keeper -26,Cup 4,False
+-1,withdraw after opening,5,7.9,5.497347406961169,R keeper -26,Cup 4,False
+-1,withdraw after opening,6,7.9,7,,,False
+-1,withdraw after opening,7,7.9,7,,,False
+-1,withdraw after opening,8,7.9,7,,,False
+-1,withdraw after opening,9,7.9,7,,,False
+-1,withdraw after opening,10,7.9,7,,,False
+-1,withdraw after opening,11,7.9,7,,,False
+-1,withdraw after opening,12,7.9,7,,,False
+-1,withdraw after opening,13,7.9,7,,,False
+-1,withdraw after opening,14,7.9,7,,,False
+-1,withdraw after opening,15,7.9,7,,,False
+-1,withdraw after opening,16,7.9,7,,,False
+1,return before opening,0,0.0,1.3071165241265317,L U tongue,Cup 4,False
+1,return before opening,1,0.49375,1.7844244979642672,L U tongue,Cup 4,False
+1,return before opening,2,0.9875,2.261732471802025,L U tongue,Cup 4,False
+1,return before opening,3,1.4812500000000002,2.739040445639767,L U tongue,Cup 4,False
+1,return before opening,4,1.975,3.216348419477532,L U tongue,Cup 4,False
+1,return before opening,5,2.46875,3.69365639331526,L U tongue,Cup 4,False
+1,return before opening,6,2.9625000000000004,4.170964367153025,L U tongue,Cup 4,False
+1,return before opening,7,3.4562500000000003,4.6482723409907605,L U tongue,Cup 4,False
+1,return before opening,8,3.95,5.115417379002465,L U tongue,Cup 4,False
+1,return before opening,9,4.4437500000000005,5.54301742212105,L U tongue,Cup 4,False
+1,return before opening,10,4.9375,5.970617465239584,L U tongue,Cup 4,False
+1,return before opening,11,5.43125,6.398217508358171,L U tongue,Cup 4,False
+1,return before opening,12,5.925000000000001,6.825817551476701,L U tongue,Cup 4,False
+1,return before opening,13,6.41875,7,,,False
+1,return before opening,14,6.9125000000000005,7,,,False
+1,return before opening,15,7.40625,7,,,False
+1,return before opening,16,7.9,7,,,False
+1,return after opening,0,7.9,7,,,False
+1,return after opening,1,7.9,7,,,False
+1,return after opening,2,7.9,7,,,False
+1,return after opening,3,7.9,7,,,False
+1,return after opening,4,7.9,7,,,False
+1,return after opening,5,7.9,7,,,False
+1,return after opening,6,7.9,7,,,False
+1,return after opening,7,7.9,7,,,False
+1,return after opening,8,7.9,7,,,False
+1,return after opening,9,7.9,7,,,False
+1,return after opening,10,7.9,7,,,False
+1,return after opening,11,7.9,7,,,False
+1,return after opening,12,7.9,7,,,False
+1,return after opening,13,7.9,7,,,False
+1,return after opening,14,7.9,7,,,False
+1,return after opening,15,7.9,7,,,False
+1,return after opening,16,7.9,7,,,False
+1,withdraw after opening,0,7.9,7,,,False
+1,withdraw after opening,1,7.9,7,,,False
+1,withdraw after opening,2,7.9,6.017287716997872,L keeper -26,Pin 4,False
+1,withdraw after opening,3,7.9,4.86101913969511,L keeper -26,Pin 4,False
+1,withdraw after opening,4,7.9,4.6650931843807815,L keeper -26,Pin 4,False
+1,withdraw after opening,5,7.9,5.447341038059401,L keeper -26,Pin 4,False
+1,withdraw after opening,6,7.9,7,,,False
+1,withdraw after opening,7,7.9,7,,,False
+1,withdraw after opening,8,7.9,7,,,False
+1,withdraw after opening,9,7.9,7,,,False
+1,withdraw after opening,10,7.9,7,,,False
+1,withdraw after opening,11,7.9,7,,,False
+1,withdraw after opening,12,7.9,7,,,False
+1,withdraw after opening,13,7.9,7,,,False
+1,withdraw after opening,14,7.9,7,,,False
+1,withdraw after opening,15,7.9,7,,,False
+1,withdraw after opening,16,7.9,7,,,False
+-2,return before opening,0,0.0,0.0,R U tongue,Cup 4,True
+-2,return before opening,1,0.49375,0.35897954055600595,R U tongue,Cup 4,False
+-2,return before opening,2,0.9875,0.8505452197615594,R U tongue,Cup 4,False
+-2,return before opening,3,1.4812500000000002,1.3421108989671129,R U tongue,Cup 4,False
+-2,return before opening,4,1.975,1.8336765781726663,R U tongue,Cup 4,False
+-2,return before opening,5,2.46875,2.3252422573782128,R U tongue,Cup 4,False
+-2,return before opening,6,2.9625000000000004,2.8168079365837664,R U tongue,Cup 4,False
+-2,return before opening,7,3.4562500000000003,3.308373615789313,R U tongue,Cup 4,False
+-2,return before opening,8,3.95,3.799939294994873,R U tongue,Cup 4,False
+-2,return before opening,9,4.4437500000000005,4.29150497420042,R U tongue,Cup 4,False
+-2,return before opening,10,4.9375,4.783070653405973,R U tongue,Cup 4,False
+-2,return before opening,11,5.43125,5.27463633261152,R U tongue,Cup 4,False
+-2,return before opening,12,5.925000000000001,5.766202011817076,R U tongue,Cup 4,False
+-2,return before opening,13,6.41875,6.257767691022626,R U tongue,Cup 4,False
+-2,return before opening,14,6.9125000000000005,6.74933337022818,R U tongue,Cup 4,False
+-2,return before opening,15,7.40625,7,,,False
+-2,return before opening,16,7.9,7,,,False
+-2,return after opening,0,7.9,7,,,False
+-2,return after opening,1,7.9,7,,,False
+-2,return after opening,2,7.9,7,,,False
+-2,return after opening,3,7.9,7,,,False
+-2,return after opening,4,7.9,7,,,False
+-2,return after opening,5,7.9,7,,,False
+-2,return after opening,6,7.9,7,,,False
+-2,return after opening,7,7.9,7,,,False
+-2,return after opening,8,7.9,7,,,False
+-2,return after opening,9,7.9,7,,,False
+-2,return after opening,10,7.9,7,,,False
+-2,return after opening,11,7.9,7,,,False
+-2,return after opening,12,7.9,7,,,False
+-2,return after opening,13,7.9,7,,,False
+-2,return after opening,14,7.9,7,,,False
+-2,return after opening,15,7.9,7,,,False
+-2,return after opening,16,7.9,7,,,False
+-2,withdraw after opening,0,7.9,7,,,False
+-2,withdraw after opening,1,7.9,7,,,False
+-2,withdraw after opening,2,7.9,5.101366121989263,R keeper -26,Cup 4,False
+-2,withdraw after opening,3,7.9,3.916498145231713,R keeper -26,Cup 4,False
+-2,withdraw after opening,4,7.9,3.715926023834725,R keeper -26,Cup 4,False
+-2,withdraw after opening,5,7.9,4.511816577973942,R keeper -26,Cup 4,False
+-2,withdraw after opening,6,7.9,6.291598007503879,R keeper -26,Cup 4,False
+-2,withdraw after opening,7,7.9,7,,,False
+-2,withdraw after opening,8,7.9,7,,,False
+-2,withdraw after opening,9,7.9,7,,,False
+-2,withdraw after opening,10,7.9,7,,,False
+-2,withdraw after opening,11,7.9,7,,,False
+-2,withdraw after opening,12,7.9,7,,,False
+-2,withdraw after opening,13,7.9,7,,,False
+-2,withdraw after opening,14,7.9,7,,,False
+-2,withdraw after opening,15,7.9,7,,,False
+-2,withdraw after opening,16,7.9,7,,,False
+2,return before opening,0,0.0,0.3404168302779169,L U tongue,Cup 4,False
+2,return before opening,1,0.49375,0.8177248041156523,L U tongue,Cup 4,False
+2,return before opening,2,0.9875,1.295032777953417,L U tongue,Cup 4,False
+2,return before opening,3,1.4812500000000002,1.7723407517911522,L U tongue,Cup 4,False
+2,return before opening,4,1.975,2.249648725628917,L U tongue,Cup 4,False
+2,return before opening,5,2.46875,2.726956699466652,L U tongue,Cup 4,False
+2,return before opening,6,2.9625000000000004,3.204264673304417,L U tongue,Cup 4,False
+2,return before opening,7,3.4562500000000003,3.6815726471421453,L U tongue,Cup 4,False
+2,return before opening,8,3.95,4.158880620979916,L U tongue,Cup 4,False
+2,return before opening,9,4.4437500000000005,4.636188594817681,L U tongue,Cup 4,False
+2,return before opening,10,4.9375,5.10459206145519,L U tongue,Cup 4,False
+2,return before opening,11,5.43125,5.532192104573718,L U tongue,Cup 4,False
+2,return before opening,12,5.925000000000001,5.959792147692308,L U tongue,Cup 4,False
+2,return before opening,13,6.41875,6.387392190810839,L U tongue,Cup 4,False
+2,return before opening,14,6.9125000000000005,6.814992233929427,L U tongue,Cup 4,False
+2,return before opening,15,7.40625,7,,,False
+2,return before opening,16,7.9,7,,,False
+2,return after opening,0,7.9,7,,,False
+2,return after opening,1,7.9,7,,,False
+2,return after opening,2,7.9,7,,,False
+2,return after opening,3,7.9,7,,,False
+2,return after opening,4,7.9,7,,,False
+2,return after opening,5,7.9,7,,,False
+2,return after opening,6,7.9,7,,,False
+2,return after opening,7,7.9,7,,,False
+2,return after opening,8,7.9,7,,,False
+2,return after opening,9,7.9,7,,,False
+2,return after opening,10,7.9,7,,,False
+2,return after opening,11,7.9,7,,,False
+2,return after opening,12,7.9,7,,,False
+2,return after opening,13,7.9,7,,,False
+2,return after opening,14,7.9,7,,,False
+2,return after opening,15,7.9,7,,,False
+2,return after opening,16,7.9,7,,,False
+2,withdraw after opening,0,7.9,7,,,False
+2,withdraw after opening,1,7.9,7,,,False
+2,withdraw after opening,2,7.9,5.0450381765084895,L keeper -26,Pin 4,False
+2,withdraw after opening,3,7.9,3.865277816023325,L keeper -26,Pin 4,False
+2,withdraw after opening,4,7.9,3.6655666695098583,L keeper -26,Pin 4,False
+2,withdraw after opening,5,7.9,4.469528365477745,L keeper -26,Pin 4,False
+2,withdraw after opening,6,7.9,6.254092192665803,L keeper -26,Pin 4,False
+2,withdraw after opening,7,7.9,7,,,False
+2,withdraw after opening,8,7.9,7,,,False
+2,withdraw after opening,9,7.9,7,,,False
+2,withdraw after opening,10,7.9,7,,,False
+2,withdraw after opening,11,7.9,7,,,False
+2,withdraw after opening,12,7.9,7,,,False
+2,withdraw after opening,13,7.9,7,,,False
+2,withdraw after opening,14,7.9,7,,,False
+2,withdraw after opening,15,7.9,7,,,False
+2,withdraw after opening,16,7.9,7,,,False
+-3,return before opening,0,0.0,0.0,R U tongue,Cup 4,True
+-3,return before opening,1,0.49375,0.0,R U tongue,Cup 4,True
+-3,return before opening,2,0.9875,0.0,R U tongue,Cup 4,True
+-3,return before opening,3,1.4812500000000002,0.34653483981663064,R U tongue,Cup 4,False
+-3,return before opening,4,1.975,0.8381005190221841,R U tongue,Cup 4,False
+-3,return before opening,5,2.46875,1.3296661982277305,R U tongue,Cup 4,False
+-3,return before opening,6,2.9625000000000004,1.8212318774332839,R U tongue,Cup 4,False
+-3,return before opening,7,3.4562500000000003,2.3127975566388304,R U tongue,Cup 4,False
+-3,return before opening,8,3.95,2.804363235844391,R U tongue,Cup 4,False
+-3,return before opening,9,4.4437500000000005,3.295928915049937,R U tongue,Cup 4,False
+-3,return before opening,10,4.9375,3.7874945942554907,R U tongue,Cup 4,False
+-3,return before opening,11,5.43125,4.279060273461037,R U tongue,Cup 4,False
+-3,return before opening,12,5.925000000000001,4.770625952666591,R U tongue,Cup 4,False
+-3,return before opening,13,6.41875,5.2621916318721444,R U tongue,Cup 4,False
+-3,return before opening,14,6.9125000000000005,5.753757311077697,R U tongue,Cup 4,False
+-3,return before opening,15,7.40625,6.245322990283247,R U tongue,Cup 4,False
+-3,return before opening,16,7.9,6.736888669488797,R U tongue,Cup 4,False
+-3,return after opening,0,7.9,7,,,False
+-3,return after opening,1,7.9,7,,,False
+-3,return after opening,2,7.9,7,,,False
+-3,return after opening,3,7.9,7,,,False
+-3,return after opening,4,7.9,7,,,False
+-3,return after opening,5,7.9,7,,,False
+-3,return after opening,6,7.9,7,,,False
+-3,return after opening,7,7.9,7,,,False
+-3,return after opening,8,7.9,7,,,False
+-3,return after opening,9,7.9,7,,,False
+-3,return after opening,10,7.9,7,,,False
+-3,return after opening,11,7.9,7,,,False
+-3,return after opening,12,7.9,7,,,False
+-3,return after opening,13,7.9,7,,,False
+-3,return after opening,14,7.9,7,,,False
+-3,return after opening,15,7.9,6.923559180579516,R U tongue,Cup 4,False
+-3,return after opening,16,7.9,6.736888669488797,R U tongue,Cup 4,False
+-3,withdraw after opening,0,7.9,6.736888669488797,R U tongue,Cup 4,False
+-3,withdraw after opening,1,7.9,6.286376416416652,R keeper -26,Cup 4,False
+-3,withdraw after opening,2,7.9,4.126444126835859,R keeper -26,Cup 4,False
+-3,withdraw after opening,3,7.9,2.9211190322825287,R keeper -26,Cup 4,False
+-3,withdraw after opening,4,7.9,2.716439807634033,R keeper -26,Cup 4,False
+-3,withdraw after opening,5,7.9,3.532681883495585,R keeper -26,Cup 4,False
+-3,withdraw after opening,6,7.9,5.3531295854540675,R keeper -26,Cup 4,False
+-3,withdraw after opening,7,7.9,7,,,False
+-3,withdraw after opening,8,7.9,7,,,False
+-3,withdraw after opening,9,7.9,7,,,False
+-3,withdraw after opening,10,7.9,7,,,False
+-3,withdraw after opening,11,7.9,7,,,False
+-3,withdraw after opening,12,7.9,7,,,False
+-3,withdraw after opening,13,7.9,7,,,False
+-3,withdraw after opening,14,7.9,7,,,False
+-3,withdraw after opening,15,7.9,7,,,False
+-3,withdraw after opening,16,7.9,7,,,False
+3,return before opening,0,0.0,0.0,L U tongue,Cup 4,True
+3,return before opening,1,0.49375,0.0,L U tongue,Cup 4,True
+3,return before opening,2,0.9875,0.3283330841048021,L U tongue,Cup 4,False
+3,return before opening,3,1.4812500000000002,0.8056410579425445,L U tongue,Cup 4,False
+3,return before opening,4,1.975,1.282949031780309,L U tongue,Cup 4,False
+3,return before opening,5,2.46875,1.7602570056180664,L U tongue,Cup 4,False
+3,return before opening,6,2.9625000000000004,2.237564979455802,L U tongue,Cup 4,False
+3,return before opening,7,3.4562500000000003,2.7148729532935665,L U tongue,Cup 4,False
+3,return before opening,8,3.95,3.1921809271313086,L U tongue,Cup 4,False
+3,return before opening,9,4.4437500000000005,3.6694889009690663,L U tongue,Cup 4,False
+3,return before opening,10,4.9375,4.146796874806802,L U tongue,Cup 4,False
+3,return before opening,11,5.43125,4.624104848644566,L U tongue,Cup 4,False
+3,return before opening,12,5.925000000000001,5.093766743907852,L U tongue,Cup 4,False
+3,return before opening,13,6.41875,5.521366787026444,L U tongue,Cup 4,False
+3,return before opening,14,6.9125000000000005,5.948966830144976,L U tongue,Cup 4,False
+3,return before opening,15,7.40625,6.376566873263561,L U tongue,Cup 4,False
+3,return before opening,16,7.9,6.804166916382096,L U tongue,Cup 4,False
+3,return after opening,0,7.9,7,,,False
+3,return after opening,1,7.9,7,,,False
+3,return after opening,2,7.9,7,,,False
+3,return after opening,3,7.9,7,,,False
+3,return after opening,4,7.9,7,,,False
+3,return after opening,5,7.9,7,,,False
+3,return after opening,6,7.9,7,,,False
+3,return after opening,7,7.9,7,,,False
+3,return after opening,8,7.9,7,,,False
+3,return after opening,9,7.9,7,,,False
+3,return after opening,10,7.9,7,,,False
+3,return after opening,11,7.9,7,,,False
+3,return after opening,12,7.9,7,,,False
+3,return after opening,13,7.9,7,,,False
+3,return after opening,14,7.9,7,,,False
+3,return after opening,15,7.9,6.966546679591686,L U tongue,Cup 4,False
+3,return after opening,16,7.9,6.804166916382096,L U tongue,Cup 4,False
+3,withdraw after opening,0,7.9,6.804166916382096,L U tongue,Cup 4,False
+3,withdraw after opening,1,7.9,6.252621634189279,L keeper -26,Pin 4,False
+3,withdraw after opening,2,7.9,4.077834374226784,L keeper -26,Pin 4,False
+3,withdraw after opening,3,7.9,2.869536492351538,L keeper -26,Pin 4,False
+3,withdraw after opening,4,7.9,2.6660401546389347,L keeper -26,Pin 4,False
+3,withdraw after opening,5,7.9,3.4926413797883313,L keeper -26,Pin 4,False
+3,withdraw after opening,6,7.9,5.310843357810489,L keeper -26,Pin 4,False
+3,withdraw after opening,7,7.9,7,,,False
+3,withdraw after opening,8,7.9,7,,,False
+3,withdraw after opening,9,7.9,7,,,False
+3,withdraw after opening,10,7.9,7,,,False
+3,withdraw after opening,11,7.9,7,,,False
+3,withdraw after opening,12,7.9,7,,,False
+3,withdraw after opening,13,7.9,7,,,False
+3,withdraw after opening,14,7.9,7,,,False
+3,withdraw after opening,15,7.9,7,,,False
+3,withdraw after opening,16,7.9,7,,,False

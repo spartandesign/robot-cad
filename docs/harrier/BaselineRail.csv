@@ -1,0 +1,38 @@
+moving,fixed,min gap mm,index,spread per side
+L slide block,L stop bar,0.0,70,0
+L slide block,L outer header,1.4224000000000032,70,0
+L slide block,L X rail,0.1999962696629609,70,0
+L slide block,drum support -68,2.1634752136319944,70,0
+R slide block,R stop bar,0.0,70,0
+R slide block,R outer header,1.4224000000000032,70,0
+R slide block,R X rail,0.1999962696629609,70,0
+tow lug,L X rail,4.000003730337085,70,0
+tow lug,drum -68,5.172397454317125,70,0
+tow lug,cord 420,0.2997877697465062,70,0
+L bearing cheek,L outer header,4.938139503902256,70,0
+L keyed sleeve,L outer header,2.299996223195649,260,0
+R keyed sleeve,R outer header,2.299996223195649,260,0
+R U mount nut 3,R outer header,3.8045232265638314,260,0
+R U mount nut 3,R X rail,5.361404549319495,260,0
+L U mount bolt 3,L outer header,5.4410662231955484,260,0
+L U mount nut 3,L outer header,2.9210662231955666,260,0
+L U mount nut 3,L X rail,5.361404549319495,260,0
+L V channel,L stop bolt 0,4.997703228091502,260,0
+L V channel,L outer header,3.3396523560259417,260,0
+R V channel,R stop bolt 0,4.997703228091502,260,0
+R V channel,R outer header,3.3396523560259417,260,0
+R W fixed heel screw 97.65,R outer header,5.541066223195571,260,0
+R W fixed heel nut 97.65,R outer header,3.0710662231956576,260,0
+R W fixed heel screw 110.35,R outer header,5.541066223195571,260,0
+R W fixed heel nut 110.35,R outer header,3.0710662231956576,260,0
+R W top screw,R outer header,4.245199999999997,88,0
+L W fixed heel screw 97.65,L outer header,5.541066223195571,260,0
+L W fixed heel nut 97.65,L outer header,3.0710662231956576,260,0
+L W fixed heel screw 110.35,L outer header,5.541066223195571,260,0
+L W fixed heel nut 110.35,L outer header,3.0710662231956576,260,0
+L W top screw,L outer header,4.245199999999997,88,0
+W bridge,drum -68,4.553711163343678,119,0
+L W heel spacer 97.65,L outer header,5.451811934371538,260,0
+L W heel spacer 110.35,L outer header,5.451811934371538,260,0
+R W heel spacer 97.65,R outer header,5.451811934371538,260,0
+R W heel spacer 110.35,R outer header,5.451811934371538,260,0

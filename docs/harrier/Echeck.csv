@@ -1,0 +1,86 @@
+Y,Part,Other,Gap,Common
+0,L index rail,L slotted channel,4.4943,0
+0,R index rail,R slotted channel,4.4943,0
+0,P V6 276-8646 barrel,W center lock,0.8772,0
+0,L 72.25 shoulder envelope,L slotted channel,0.18,0
+0,L 84.95 shoulder envelope,L slotted channel,0.18,0
+0,L sleeve extension concept,L slotted channel,0.0,0.0
+0,R 72.25 shoulder envelope,R slotted channel,0.18,0
+0,R 84.95 shoulder envelope,R slotted channel,0.18,0
+0,R sleeve extension concept,R slotted channel,0.0,0.0
+-3,L index rail,L slotted channel,4.5,0
+-3,R index rail,R slotted channel,2.816,0
+-3,P V6 276-8646 barrel,W center lock,0.8772,0
+-3,L 72.25 shoulder envelope,L slotted channel,0.0,0.0
+-3,L 84.95 shoulder envelope,L slotted channel,0.0,0.0
+-3,L sleeve extension concept,L slotted channel,0.0,0.0
+-3,R 72.25 shoulder envelope,R slotted channel,0.0,0.0
+-3,R 84.95 shoulder envelope,R W fixed heel nut 97.65,2.2145,0
+-3,R 84.95 shoulder envelope,R W fixed post,0.7398,0
+-3,R 84.95 shoulder envelope,R W heel spacer 97.65,0.9775,0
+-3,R 84.95 shoulder envelope,R slotted channel,0.0,0.0
+-3,R 84.95 lock,R W fixed heel screw 97.65,3.47,0
+-3,R 84.95 lock,R W fixed heel nut 97.65,1.68,0
+-3,R sleeve extension concept,R W fixed heel screw 97.65,3.27,0
+-3,R sleeve extension concept,R W fixed heel nut 97.65,0.8,0
+-3,R sleeve extension concept,R W heel spacer 97.65,1.6485,0
+-3,R sleeve extension concept,R slotted channel,0.0,0.0
+3,L index rail,L slotted channel,2.816,0
+3,R index rail,R slotted channel,4.5,0
+3,P V6 276-8646 barrel,W center lock,0.8772,0
+3,L 72.25 shoulder envelope,L slotted channel,0.0,0.0
+3,L 84.95 shoulder envelope,L W fixed heel nut 97.65,2.2145,0
+3,L 84.95 shoulder envelope,L W fixed post,0.7398,0
+3,L 84.95 shoulder envelope,L W heel spacer 97.65,0.9775,0
+3,L 84.95 shoulder envelope,L slotted channel,0.0,0.0
+3,L 84.95 lock,L W fixed heel screw 97.65,3.47,0
+3,L 84.95 lock,L W fixed heel nut 97.65,1.68,0
+3,L sleeve extension concept,L W fixed heel screw 97.65,3.27,0
+3,L sleeve extension concept,L W fixed heel nut 97.65,0.8,0
+3,L sleeve extension concept,L W heel spacer 97.65,1.6485,0
+3,L sleeve extension concept,L slotted channel,0.0,0.0
+3,R 72.25 shoulder envelope,R slotted channel,0.0,0.0
+3,R 84.95 shoulder envelope,R slotted channel,0.0,0.0
+3,R sleeve extension concept,R slotted channel,0.0,0.0
+-2,L index rail,L slotted channel,4.5,0
+-2,R index rail,R slotted channel,3.1845,0
+-2,P V6 276-8646 barrel,W center lock,0.8772,0
+-2,L 72.25 shoulder envelope,L slotted channel,0.18,0
+-2,L 84.95 shoulder envelope,L slotted channel,0.18,0
+-2,L sleeve extension concept,L slotted channel,0.0,0.0
+-2,R 72.25 shoulder envelope,R slotted channel,0.18,0
+-2,R 84.95 shoulder envelope,R W fixed post,0.8363,0
+-2,R 84.95 shoulder envelope,R slotted channel,0.18,0
+-2,R sleeve extension concept,R W heel spacer 97.65,2.1663,0
+-2,R sleeve extension concept,R slotted channel,0.0,0.0
+-1,L index rail,L slotted channel,4.5,0
+-1,R index rail,R slotted channel,3.7885,0
+-1,P V6 276-8646 barrel,W center lock,0.8772,0
+-1,L 72.25 shoulder envelope,L slotted channel,0.18,0
+-1,L 84.95 shoulder envelope,L slotted channel,0.18,0
+-1,L sleeve extension concept,L slotted channel,0.0,0.0
+-1,R 72.25 shoulder envelope,R slotted channel,0.18,0
+-1,R 84.95 shoulder envelope,R W fixed post,1.5746,0
+-1,R 84.95 shoulder envelope,R slotted channel,0.18,0
+-1,R sleeve extension concept,R slotted channel,0.0,0.0
+1,L index rail,L slotted channel,3.7885,0
+1,R index rail,R slotted channel,4.5,0
+1,P V6 276-8646 barrel,W center lock,0.8772,0
+1,L 72.25 shoulder envelope,L slotted channel,0.18,0
+1,L 84.95 shoulder envelope,L W fixed post,1.5746,0
+1,L 84.95 shoulder envelope,L slotted channel,0.18,0
+1,L sleeve extension concept,L slotted channel,0.0,0.0
+1,R 72.25 shoulder envelope,R slotted channel,0.18,0
+1,R 84.95 shoulder envelope,R slotted channel,0.18,0
+1,R sleeve extension concept,R slotted channel,0.0,0.0
+2,L index rail,L slotted channel,3.1845,0
+2,R index rail,R slotted channel,4.5,0
+2,P V6 276-8646 barrel,W center lock,0.8772,0
+2,L 72.25 shoulder envelope,L slotted channel,0.18,0
+2,L 84.95 shoulder envelope,L W fixed post,0.8363,0
+2,L 84.95 shoulder envelope,L slotted channel,0.18,0
+2,L sleeve extension concept,L W heel spacer 97.65,2.1663,0
+2,L sleeve extension concept,L slotted channel,0.0,0.0
+2,R 72.25 shoulder envelope,R slotted channel,0.18,0
+2,R 84.95 shoulder envelope,R slotted channel,0.18,0
+2,R sleeve extension concept,R slotted channel,0.0,0.0
