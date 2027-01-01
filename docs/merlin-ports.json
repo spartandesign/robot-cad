@@ -1,0 +1,36 @@
+{
+  "enabled": false,
+  "smart": {
+    "1": "Left front",
+    "2": "Left rear",
+    "3": "Right front",
+    "4": "Right rear",
+    "5": "Lift candidate",
+    "6": "Arm reserved",
+    "7": "IMU",
+    "8": "Lift rotation",
+    "9": "Wrist rotation",
+    "10": "Forward tracking",
+    "11": "Side tracking",
+    "12": "Front distance",
+    "13": "Goal distance",
+    "14": "Optical candidate",
+    "15": "Spare",
+    "16": "Spare",
+    "17": "Spare",
+    "18": "Spare",
+    "19": "Spare",
+    "20": "Spare",
+    "21": "Radio"
+  },
+  "three_wire": {
+    "A": "Jaw solenoid",
+    "B": "Gear selector",
+    "C": "Bottom switch",
+    "D": "Top switch",
+    "E": "Wrist home",
+    "F": "Spare",
+    "G": "Spare",
+    "H": "Spare"
+  }
+}
