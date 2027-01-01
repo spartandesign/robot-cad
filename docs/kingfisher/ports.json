@@ -1,0 +1,39 @@
+{
+  "enabled": false,
+  "proposal": {
+    "1": "drive_L1",
+    "2": "drive_L2",
+    "3": "lift_L",
+    "4": "lift_R",
+    "5": "reserve",
+    "6": "reserve",
+    "7": "reserve",
+    "8": "reserve",
+    "9": "drive_R1",
+    "10": "drive_R2",
+    "11": "pod_forward",
+    "12": "pod_lateral",
+    "13": "IMU",
+    "14": "reserve",
+    "15": "reserve",
+    "16": "reserve",
+    "17": "lift_angle",
+    "18": "presence",
+    "19": "reserve",
+    "20": "reserve",
+    "21": "radio",
+    "A": "shift",
+    "B": "fold",
+    "C": "pin",
+    "D": "jaw",
+    "E": "home",
+    "F": "keeper",
+    "G": "carriage",
+    "H": "proposed_clear"
+  },
+  "missing": [
+    "deployed",
+    "clear hardware"
+  ],
+  "expanderProposal": "P14 ADI A deployed"
+}
