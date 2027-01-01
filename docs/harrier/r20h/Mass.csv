@@ -1,0 +1,58 @@
+Part,Status,Change mm3,Assumed density g per cc,Signed grams
+L 72.25 shoulder envelope,change,7.8151000000000295,7.85,0.0613
+L 84.95 shoulder envelope,change,43.15410000000003,7.85,0.3388
+R 72.25 shoulder envelope,change,7.8151000000000295,7.85,0.0613
+R 84.95 shoulder envelope,change,43.15410000000003,7.85,0.3388
+L H heel,new,275.509,7.85,2.1627
+L 0 276-2018 cut 3mm,new,113.2658,1.15,0.1303
+L 0 275-1024,new,45.5904,7.85,0.3579
+L 0 return button,new,195.8978,7.85,1.5378
+L 0 return lock 275-1026,new,181.9674,7.85,1.4284
+L 1 276-2018 cut 3mm,new,113.2658,1.15,0.1303
+L 1 275-1024,new,45.5904,7.85,0.3579
+L 1 return button,new,195.8978,7.85,1.5378
+L 1 return lock 275-1026,new,181.9674,7.85,1.4284
+L return stay,new,2444.4769,2.7,6.6001
+L arm 65.9 bolt,new,227.2245,7.85,1.7837
+L arm 65.9 lock,new,161.503,7.85,1.2678
+L arm 78.6 bolt,new,227.2245,7.85,1.7837
+L arm 78.6 lock,new,161.503,7.85,1.2678
+L flat follower,new,521.6621,2.7,1.4085
+L hex follower,new,535.0735,2.7,1.4447
+L arm end bolt,new,229.9373,7.85,1.805
+L taut loop,new,65.1683,1.0,0.0652
+R H heel,new,275.509,7.85,2.1627
+R 0 276-2018 cut 3mm,new,113.2658,1.15,0.1303
+R 0 275-1024,new,45.5904,7.85,0.3579
+R 0 return button,new,195.8978,7.85,1.5378
+R 0 return lock 275-1026,new,181.9674,7.85,1.4284
+R 1 276-2018 cut 3mm,new,113.2658,1.15,0.1303
+R 1 275-1024,new,45.5904,7.85,0.3579
+R 1 return button,new,195.8978,7.85,1.5378
+R 1 return lock 275-1026,new,181.9674,7.85,1.4284
+R return stay,new,2485.843,2.7,6.7118
+R arm 65.9 bolt,new,227.2245,7.85,1.7837
+R arm 65.9 lock,new,161.503,7.85,1.2678
+R arm 78.6 bolt,new,227.2245,7.85,1.7837
+R arm 78.6 lock,new,161.503,7.85,1.2678
+R flat follower,new,521.6621,2.7,1.4085
+R hex follower,new,535.0735,2.7,1.4447
+R arm end bolt,new,229.9373,7.85,1.805
+R taut loop,new,65.1683,1.0,0.0652
+P20 H 276-2174,new,7169.5473,1.65,11.8298
+switch pilot 77.125,new,153.5374,7.85,1.2053
+switch pilot 96.17500000000001,new,153.5374,7.85,1.2053
+hanger 65.9 bolt,new,227.2245,7.85,1.7837
+hanger 65.9 lock,new,161.503,7.85,1.2678
+hanger 78.6 bolt,new,227.2245,7.85,1.7837
+hanger 78.6 lock,new,161.503,7.85,1.2678
+hanger shim,new,330.269,2.7,0.8917
+witness hanger,new,1906.2762,2.7,5.1469
+L long heel,removed,-391.691,7.85,-3.0748
+L threaded reel envelope,removed,-78.701,2.7,-0.2125
+L threaded reel envelope,removed,-133.983,2.7,-0.3618
+L elastic,removed,-150.67,1,-0.1507
+R long heel,removed,-391.691,7.85,-3.0748
+R threaded reel envelope,removed,-78.701,2.7,-0.2125
+R threaded reel envelope,removed,-133.983,2.7,-0.3618
+R elastic,removed,-150.67,1,-0.1507
