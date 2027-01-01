@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TALON R14.16 | Evidence review</title>
+<style>
+body{margin:0;background:#eef2f5;color:#172e43;font:16px/1.5 system-ui}main{max-width:870px;margin:auto;padding:20px}section,header{background:white;padding:22px;border-radius:14px;margin-bottom:16px}header{background:#152f48;color:white}header small{color:#8ce8cd;font-weight:700;letter-spacing:1px}h1,h2,p{margin:0 0 10px}h1{font-size:27px}h2{font-size:19px}label{font-weight:600;display:block;margin:8px 0}input,button{font:inherit;box-sizing:border-box;padding:8px;width:100%;border:1px solid #a7bfcb;border-radius:6px}input[type=checkbox]{width:auto}button{background:#006962;color:white;cursor:pointer;margin:12px 0 0}button:disabled{opacity:.45;cursor:default}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.notice{white-space:pre-wrap;background:#fff2df;color:#823613;padding:12px;font-weight:600;overflow-wrap:anywhere}.clear{color:#095750;background:#e0f5ee}small{color:#465f72}fieldset{border:0;padding:0;margin:0;min-width:0}fieldset:disabled{opacity:.6}@media print{button,input[type=file]{display:none}section{break-inside:avoid}body{font-size:12px}header{color:#172e43}header small{color:#006962}}
+</style><main><header><small>TALON &nbsp; / &nbsp; R14.16 &nbsp; • &nbsp; W FIXTURE</small><h1>Guarded winch evidence review</h1>Offline record review only. Keep V31 disconnected. No hardware control or load authorization.</header>
+<section><h2>1 &nbsp; Check one original R14.15 run</h2><p>Choose the unedited CSV downloaded by the team recorder. File contents stay here. Paper results require the separate signed review in the field guide.</p>
+<input type=file id=file accept=".csv" aria-label="Original R14.15 CSV"><div class=notice role=status id=status>HOLD • No unloaded record supplied.</div>
+<small>Checks all 25 rows, identity, order, time, measured gaps, torque margin, angles, three switch patterns, visual checks, retention, transitions and stability. A file alone cannot authenticate observations or exclude off-record interruptions.</small></section>
+<section><h2>2 &nbsp; Document a qualified adult’s independent review</h2><fieldset disabled id=gate><div class=cols><label>Reviewer<input id=reviewer></label><label>Approved procedure ID<input id=plan></label><label>Fixture and instrument IDs<input id=rig></label></div>
+<div id=pre></div></fieldset></section>
+<section><h2>3 &nbsp; Review one static hold record</h2><p>Use a separate report for each approved stage. Enter observed magnitudes in drum units. Use the maximum uncertainty over the range. Attach the raw trace. No preset test load is provided.</p><fieldset disabled id=stage>
+<div class=cols id=numbers></div><div id=proof></div></fieldset>
+<div id=out role=status class=notice>HOLD • Awaiting evidence.</div>
+<p><small>Stop the physical test immediately on any fault, uncertainty, unexpected motion or signal loss. Record failures on the field sheet even if data are incomplete. Changing the input file clears the report. Print or save before leaving.</small></p>
+<button onclick="window.print()">Print review or save PDF</button></section></main>
+<script>
+const head='Started UTC|Run ID|Mentor|Band ID|Start mark|Min torque margin (N mm)|Keeper gap (mm)|Setup attested|tooth|recorded|status|reason|openAngle|openBits|openSeen|homeAngle|homeBits|homeSeen|seatAngle|seatBits|seatSeen|index|capture|wear|trace|stable|ms|notes'.split('|');
+function csv(text){
+ let a=[],r=[],s='',q=false,end=false;
+ for(let c of text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n')+'\n'){
+ if(c==='"'){if(q){q=false;end=true}else if(end){q=true;end=false;s+='"'}else if(!s)q=true;else throw Error('Malformed quote')}
+ else if(!q&&(c===','||c==='\n')){r.push(s);s='';end=false;if(c==='\n'){a.push(r);r=[]}}
+ else{if(end)throw Error('Malformed CSV');s+=c}}
+ if(q)throw Error('Unclosed quote');while(a.length&&a.at(-1).length===1&&a.at(-1)[0]==='')a.pop();return a
+}
+const num=x=>typeof x==='string'&&/^-?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?$/i.test(x)&&Number.isFinite(+x);
+function review(text){
+ let a=csv(text),h=a.shift();if(JSON.stringify(h)!==JSON.stringify(head))throw Error('Expected the original R14.15 recorder columns. Check the export.');
+ if(a.length!==25)throw Error('Expected 25 records. Found '+a.length+'. Do not merge runs.');
+ let first=a[0],prev=Date.parse(first[0]),times=[];
+ if(!Number.isFinite(prev)||new Date(prev).toISOString()!==first[0])throw Error('Invalid start time');
+ for(let [i,r] of a.entries()){
+ const check=(ok,label)=>{if(!ok)throw Error('Row '+(i+1)+' • '+label)};
+ check(r.length===head.length,'column count');
+ check(r.slice(0,8).every((v,j)=>v.trim()&&v===first[j]),'mixed runs or missing setup');
+ check([5,6].every(j=>num(r[j])&&+r[j]>0)&&r[7]==='Yes','setup, margin or gap');
+ check(r[8]===String(i+1),'missing, repeated or out-of-order tooth');
+ let t=Date.parse(r[9]);check(Number.isFinite(t)&&t>prev&&new Date(t).toISOString()===r[9]&&t<=Date.now(),'check timestamp');prev=t;
+ check(r[10]==='PASS'&&!r[11],'stop or incomplete row');
+ for(let [j,l,u,b,label] of [[12,25,37,'010','open'],[15,4,14,'100','rod home'],[18,-1,1,'101','seat']]){
+ check(num(r[j])&&+r[j]>=l&&+r[j]<=u,label+' angle');
+ check(r[j+1]==='HOS '+b&&r[j+2]==='Yes',label+' switches or visual check')}
+ for(let j=21;j<=25;j++)check(r[j]==='Yes',head[j]+' observation');
+ check(num(r[26])&&+r[26]>0,'return time');times.push(+r[26])}
+ return '25 / 25 rows consistent • '+first[1]+' • '+first[2]+' • band '+first[3]+' • mark '+first[4]+'\n'+first[0]+' • margin '+first[5]+' N mm • gap '+first[6]+' mm\nReturn time '+Math.min(...times)+'–'+Math.max(...times)+' ms • '+a.filter(r=>r[27].trim()).length+' rows with notes. Review original evidence.'
+}
+const labels=['Stage ID','Trace ID','Approved ceiling (N m)','Required minimum (N m)','Torque uncertainty (N m)','Hold minimum (N m)','Peak incl. ramp (N m)','Required dwell (s)','Observed dwell (s)','Allowed drift (deg)','Max absolute drift (deg)','Drift uncertainty (deg)','Peak absolute pivot error (deg)','Approved pivot tolerance (deg)','Pivot uncertainty (deg)'];
+function hold(v){
+ if(!v[0].trim()||!v[1].trim()||!v.slice(2).every(x=>num(x)&&+x>=0))return 'Missing or invalid record';
+ let [cap,min,u,lo,hi,d,t,lim,x,e,p,a,f]=v.slice(2).map(Number);
+ if(![cap,min,u,lo,hi,d,t,lim,e,a,f].every(n=>n>0)||hi<lo||min>cap||a>1)return 'Check plan, bounds or instrument uncertainty';
+ if(hi+u>cap)return 'Peak plus uncertainty exceeds ceiling';
+ if(lo-u<min||t<d)return 'Minimum torque or dwell not demonstrated';
+ if(x+e>lim||p+f>a)return 'Drift or pivot outside tolerance';
+ return ''
+}
+// UI
+const $=id=>document.getElementById(id);
+let ready=false,seq=0;
+$('numbers').innerHTML=labels.map((v,i)=>'<label>'+v+'<input id=n'+i+(i>1?' type=number step=any min=0':'')+'></label>').join('');
+function make(id,arr){$(id).innerHTML=arr.map(t=>'<label><input type=checkbox> '+t+'</label>').join('')}
+make('pre',['Original record and notes checked. One continuous physical run, same W hardware and band, start mark returned.','Qualified reviewer approved the load path, fixture ratings, independent restraint, guarding, isolation and remote stop.','Calibrated measurement, reaction path, predetermined stage limits and prior stage evidence reviewed.']);
+make('proof',['Pawl visually engaged before, throughout and after. No slip, tooth jump, drive assistance or catch support.','Both folds stayed captured. No rub, damage, loose keeper, witness movement or switch interference.','Fresh calibrated pivot and independent drum readings agree with observation. HOME / OUT / SEAT stayed 1 / 0 / 1.','Zero applied torque verified before release. Unloaded recheck showed 010 then 100 then 101 with unassisted seating. No interruptions or faults.']);
+const all=id=>Array.from($(id).querySelectorAll('input')).every(x=>x.type==='checkbox'?x.checked:x.value.trim());
+function refresh(){
+ let reviewed=ready&&all('gate');$('stage').disabled=!reviewed;
+ let why=!reviewed?'Awaiting unloaded evidence and independent review':hold(labels.map((_,i)=>$('n'+i).value))||(!all('proof')?'Physical observations pending':'');
+ $('out').className='notice'+(why?'':' clear');
+ $('out').textContent=why?'HOLD • '+why:'Recorded stage consistent • Mentor review required. No automatic escalation or V31 release.'
+}
+$('file').onchange=async()=>{
+ let token=++seq;ready=false;for(let x of document.querySelectorAll('fieldset input')){x.checked=false;x.value=''}
+ $('gate').disabled=true;refresh();$('status').className='notice';$('status').textContent='HOLD • Reading file';
+ try{let f=$('file').files[0];if(!f||f.size>1000000)throw Error('Select one original run');let msg=review(await f.text());if(token!==seq)return;ready=true;$('status').className='notice clear';$('status').textContent=f.name+'\n'+msg;$('gate').disabled=false}
+ catch(e){if(token===seq)$('status').textContent='HOLD • '+e.message}refresh()
+};
+document.oninput=refresh;refresh()
+</script></html>

@@ -1,0 +1,63 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>TALON R14.15 | Unloaded return log</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.45 system-ui;color:#17344a;background:#eef3f5;margin:0}main{max-width:920px;margin:auto;padding:18px}header,section{padding:20px;border-radius:14px;background:white;margin-bottom:14px}header{background:#143149;color:white}h1,h2,p{margin:0 0 9px}h1{font-size:26px}h2{font-size:19px}small{color:#577082}header small{color:#99e5d4}#bar{display:flex;gap:3px;margin:12px 0}i{height:9px;flex:1;background:#466077;border-radius:3px}i.good{background:#60dabc}i.bad{background:#ff826b}.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}label{display:block;font-weight:550;margin:7px 0}input,select,button{padding:10px;border:1px solid #acbdc6;border-radius:7px;font:inherit;width:100%;background:white;color:inherit}input[type=checkbox]{width:auto;accent-color:teal}button{cursor:pointer;background:#066b64;color:white;font-weight:600;width:auto;margin:5px 5px 0 0}button:disabled{opacity:.45;cursor:default}button.stop{background:#943825}.alert{color:#962f21;font-weight:700}.ok{color:#046452;font-weight:700}#msg{padding:12px;background:#f4f6f7;margin:12px 0}td,th{text-align:left;padding:7px;border-bottom:1px solid #ddd}table{width:100%}summary{cursor:pointer} [hidden]{display:none!important}
+</style>
+<main><header><small>TALON &nbsp; / &nbsp; R14.15 &nbsp; • &nbsp; W FIXTURE ONLY</small><h1>Unloaded spring return</h1><div id=bar></div><strong id=count></strong></header>
+<section><b>Observation log only. No device connection or machine control.</b> Changing a field to a failing value ends the log immediately. Keep V31 and the load disconnected. A mentor operates the guarded fixture. Stop the actual test immediately for a fault or unknown reading. Record it here after the rig is secure. Any interruption ends the run. If returning to a saved open run after interruption, record a stop.
+<details><summary>Sensor key and proposed screening limits</summary>Use verified logical states, with 1 for active. Read HOME, OUT and SEAT in that order. Zero the pivot at a visually confirmed seat and use positive degrees for opening. Compare the physical pawl with the calibrated pivot and seat switch at each stage. Check the rod switches against the rod itself. Pilot windows from the R14.9 simulation require mentor review. This log cannot detect missed transients or prove load capacity.</details></section>
+<section id=setup><h2>Before tooth 1</h2><div id=meta class=row></div><div id=gates></div><p id=premsg></p><button id=start>Open observation log</button></section>
+<section id=cycle hidden><h2 id=tooth></h2><p>Follow the marked tooth sequence. Use recorded data or an outside observer. Never reach inside the guard.</p>
+<div id=stages></div><div id=checks></div>
+<div class=row><label>Return time (ms)<input type=number id=ms min=0 step=any></label><label>Notes or stop reason<input id=notes maxlength=300></label></div>
+<small>Time from release removal to confirmed stable seat, including final drum movement. Record time separately from seating.</small>
+<div role=status id=msg></div><button id=save disabled>Save clean cycle</button><button class=stop id=stop>Record stop or interruption</button></section>
+<section><h2>Run history</h2><div id=summary></div><table><thead><tr><th>Tooth</th><th>Result</th><th>ms</th><th>Notes</th></tr></thead><tbody id=history></tbody></table>
+<button id=csv>Download CSV</button><button id=fresh hidden>Archive and start a new run</button><p id=storage></p><small>Export after any stop and at the end. Keep each file. A new run begins at tooth 1. No result authorizes V31 integration.</small></section></main>
+<script>
+const stages=[['open','04–05 • Visibly clear through payout',25,37,'010'],['home','06 • Rod home, pawl still off seat',4,14,'100'],['seat','07 • Visibly seated without help',-1,1,'101']];
+const checks={index:'Exactly one tooth advanced, no extra motion. At 25 the starting mark returned',capture:'Both folds stayed behind the keeper and on the bridge',wear:'No rubbing, damage, loose hardware or shifted witness marks',trace:'Fresh feedback, no contradictory switches, both endpoints left during transit',stable:'Final seated readings held at least 40 ms with drum stopped'};
+const gates=['Adult verified secure fixture, guards, restraint, external control and stop procedure. No lift or load.','W bridge, keeper, switch gaps and folds inspected. Band ID, tension, opening and positive return margin verified independently.','Pivot zero, polarity, switch transitions and stale-data response checked. Initial visible seat at 0 ±1°, HOME/OUT/SEAT = 101.','Marked starting tooth and direction. Mentor accepts pilot windows and can capture timing and sensor changes.'];
+const fields=['Run ID','Mentor','Band ID','Start mark','Min torque margin (N mm)','Keeper gap (mm)'];
+function judge(r){
+ let bad=[],missing=[];
+ function test(k,p,title){let v=r[k];if(v==null||String(v).trim()==='')missing.push(title);else if(!p(v))bad.push(title)}
+ for(let [k,t,l,h,b] of stages){
+ test(k+'Angle',v=>Number.isFinite(+v)&&+v>=l&&+v<=h,k+' angle');
+ test(k+'Bits',v=>v===b,k+' switches');
+ test(k+'Seen',v=>v==='Yes',k+' visual check')}
+ for(let k in checks)test(k,v=>v==='Yes',checks[k]);
+ test('ms',v=>Number.isFinite(+v)&&+v>0,'return time');
+ return {status:bad.length?'STOP':missing.length?'INCOMPLETE':'PASS',bad,missing}
+}
+function state(a){if(a.some((r,i)=>r.tooth!==i+1||r.status!=='PASS'||judge(r).status!=='PASS')||a.length>25)return 'STOP';return a.length===25?'SCREEN COMPLETE':'OPEN'}
+// UI
+const $=id=>document.getElementById(id),key='talon1415w_v1',blank=()=>({meta:null,rows:[],draft:{}});let run=blank();
+function store(){try{localStorage.setItem(key,JSON.stringify(run));$('storage').textContent='Saved in this browser. Export a CSV for the team.'}catch{$('storage').textContent='Local saving unavailable. Keep this tab open and export after every cycle.'}}
+try{run=JSON.parse(localStorage.getItem(key))||blank()}catch{}
+function option(id,text,values=['Yes','No','Unknown']){return '<label>'+text+'<select id="'+id+'"><option value="">Choose…</option>'+values.map(v=>'<option>'+v+'</option>').join('')+'</select></label>'}
+$('meta').innerHTML=fields.map((x,i)=>'<label>'+x+'<input id="m'+i+'" '+(i>3?'type=number step=any':'maxlength=60')+'></label>').join('');
+$('gates').innerHTML=gates.map((x,i)=>'<label><input type=checkbox id="g'+i+'"> '+x+'</label>').join('');
+$('stages').innerHTML=stages.map(([k,t,l,h,b])=>'<h2>'+t+'</h2><div class=row><label>Pivot ° ('+l+' to '+h+')<input type=number step=any id="'+k+'Angle"></label>'+option(k+'Bits','HOME / OUT / SEAT',['000','001','010','011','100','101','110','111','Unknown'])+option(k+'Seen','Physical state matches')+'</div>').join('');
+$('checks').innerHTML=Object.entries(checks).map(([k,t])=>option(k,t)).join('');
+const inputs=[...document.querySelectorAll('#cycle input,#cycle select')];
+function read(){return Object.fromEntries(inputs.map(x=>[x.id,x.value]))}
+function update(){let j=judge(read());$('save').disabled=j.status!=='PASS'||state(run.rows)!=='OPEN';$('msg').className=j.bad.length?'alert':'ok';$('msg').textContent=j.bad.length?'STOP — '+j.bad.join(' • '):j.missing.length?j.missing.length+' readings outstanding':'All recorded checks agree. Save this observation.'}
+function draw(){
+ let a=run.rows,s=state(a),n=a.filter(r=>r.status==='PASS').length,done=s!=='OPEN';
+ $('bar').innerHTML=Array.from({length:25},(_,i)=>'<i class="'+(!a[i]?'':a[i].status==='PASS'?'good':'bad')+'"></i>').join('');
+ $('count').textContent=n+' / 25 clean cycles • '+(!run.meta?'AWAITING SETUP':s);
+ $('setup').hidden=!!run.meta;$('cycle').hidden=!run.meta||done;$('fresh').hidden=!done;
+ $('tooth').textContent='Tooth '+(a.length+1)+' of 25';
+ $('summary').textContent=(run.meta?run.meta.slice(0,4).join(' / ')+' • ':'')+(s==='STOP'?'Hold. Inspect and correct the cause before a new run.':done?'Unloaded screen only. Mentor review required.':'No release for integration.');
+ $('history').replaceChildren();for(let r of a){let tr=$('history').insertRow();for(let v of [r.tooth,r.status,r.ms,[r.reason,r.notes].filter(Boolean).join(' • ')])tr.insertCell().textContent=v}
+ for(let x of inputs)x.value=run.draft[x.id]||'';update()
+}
+$('start').onclick=()=>{let m=fields.map((_,i)=>$('m'+i).value.trim());if(m.some(x=>!x)||!(+m[4]>0&&+m[5]>0)||!gates.every((_,i)=>$('g'+i).checked)){$('premsg').textContent='Complete setup and record positive measured margin and gap.';return}run.meta=m;run.started=new Date().toISOString();store();draw()};
+$('cycle').oninput=()=>{run.draft=read();store();update()};
+$('cycle').onchange=()=>{if(judge(read()).status==='STOP')commit(true)};
+function commit(stop){let r=read(),j=judge(r);if(!run.meta||state(run.rows)!=='OPEN'||(!stop&&j.status!=='PASS'))return;run.rows.push({...r,tooth:run.rows.length+1,recorded:new Date().toISOString(),status:stop?'STOP':'PASS',reason:stop?j.bad.join(' | ')||'Operator stop':''});run.draft={};store();draw();window.scrollTo(0,0)}
+$('save').onclick=()=>commit(false);$('stop').onclick=()=>commit(true);
+function exportFile(){let cols=['tooth','recorded','status','reason',...inputs.map(x=>x.id)],a=run.rows.slice();if(Object.values(run.draft).some(Boolean))a.push({...run.draft,tooth:a.length+1,status:'UNSAVED'});let table=[['Started UTC',...fields,'Setup attested',...cols],...a.map(r=>[run.started,...run.meta,'Yes',...cols.map(k=>k.endsWith('Bits')&&r[k]?'HOS '+r[k]:r[k]??'')])];let quote=x=>{let v=String(x);if(/^\s*[=+@-]/.test(v)&&!Number.isFinite(+v))v="'"+v;return '"'+v.replaceAll('"','""')+'"'};let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([table.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv'}));link.download='TALON-'+new Date().toISOString().replace(/[:.]/g,'-')+'.csv';link.click()}
+$('csv').onclick=exportFile;$('fresh').onclick=()=>{exportFile();if(confirm('Confirm you saved the CSV. Start an independent run with all checks reset?')){run=blank();for(let x of document.querySelectorAll('#setup input')){x.checked=false;x.value=''}store();draw()}};draw()
+</script></html>

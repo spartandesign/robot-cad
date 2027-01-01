@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TALON • C1 cycle lab</title>
+<style>*{box-sizing:border-box}body{background:#edf2f3;color:#102e40;font:16px/1.45 system-ui;margin:0 auto;padding:22px;max-width:920px}main,section{background:white;border-radius:16px;padding:20px;margin:15px 0}main{background:#102e40;color:white}b,small{letter-spacing:.08em}h1,h2,p{margin:0 0 10px}h1{font-size:1.7em}h2{font-size:1.14em}button,input,select{font:inherit;color:inherit;border:1px solid #adbec4;padding:10px;border-radius:8px;background:white;max-width:100%}button{cursor:pointer;font-weight:bold;color:#103249}button:disabled{opacity:.42;cursor:default}#go,#save{background:#68edcd;border:none}#go{font-size:1.32em;min-height:66px;width:100%;margin:10px 0}#time{font:bold 3.5em monospace;color:#93f8e0}#miss{background:#ffd6b4}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:8px;border-bottom:1px solid #dbe5e6;text-align:right}td:first-child,th:first-child{text-align:left}section{overflow:auto}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}input{width:94px}#note{width:210px}#result{color:#006152;font-weight:650;margin-top:12px}#status{color:#a93610}label{font-size:.95rem}small{color:#006152;font-weight:750}summary{cursor:pointer}</style>
+<small>TALON &nbsp; / &nbsp; R12.7 &nbsp; • &nbsp; C1 LAB</small><h1>Which stack earns more per minute?</h1>
+<p>One nested pair per trip. Use the same goal and return line. Reset the stack between runs. An observer operates this timer.</p>
+<section><div class=row><label>Route <select id=route><option>Low</option><option>High</option></select></label><span id=setup></span></div></section>
+<main><div id=time>0.00 s</div><div id=marks>Ready at the marked line, claw open and low.</div><button id=go>Start at first motion</button><div class=row><button id=miss disabled>Miss • back at line / safe stop</button><button id=undo disabled>Undo last mark</button></div></main>
+<section><h2>Record the change in score</h2>
+<p>Count only affected, placed, visible halves. Enter signed changes for our side minus theirs. Losing one of ours is −1. Hiding one of theirs is +1. Enter 0 for no change.</p>
+<div class=row><label>Alliance colors × 5 <input type=number id=a step=1 required></label><label>Owned yellow × 10 <input type=number id=y step=1 required></label><label>Release <select id=out><option>Clean</option><option>Recovered</option><option>Miss</option></select></label></div>
+<p></p><div class=row><input id=note placeholder="Run ID / what slowed us?" maxlength=80 aria-label="Run notes"><button id=save disabled>Save attempt</button></div><div id=status role=status></div>
+<details><summary>Enter a video or paper result instead</summary><p>Enter elapsed seconds from first motion. Leave missing milestones blank only for a miss. Use (event frame − start frame) / frames per second.</p><div class=row><label>Clear <input id=m1 type=number step=.01></label><label>Released <input id=m2 type=number step=.01></label><label>Return <input id=m3 type=number step=.01></label><button id=manual>Use times</button></div></details></section>
+<section><h2>Session results</h2><table><thead><tr><th>Route</th><th>Scored</th><th>Clear s¹</th><th>Cycle s</th><th>Net pts</th><th>Pts/min</th></tr></thead><tbody id=summary></tbody></table><p id=result></p><p>¹ Average time to clear when extracted. Cycle average and points per minute include misses. No extra reliability multiplier.</p><div class=row><button id=exp>Export CSV</button><button id=remove>Delete last row</button><button id=reset>New session</button></div><p id=storage></p><table><thead><tr><th>#</th><th>Route</th><th>Clear</th><th>Release</th><th>Return</th><th>Net</th><th>Result</th><th>Notes</th></tr></thead><tbody id=rows></tbody></table></section>
+<script>
+const $=id=>document.getElementById(id),key='talon127-lab-v1',round=n=>Math.round(n*100)/100
+let data=[],start=null,times=[],done=false
+try{data=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
+function metrics(rows){
+ let n=rows.length, extracted=rows.filter(r=>r.clear!=null),sum=(rs,k)=>rs.reduce((s,r)=>s+r[k],0),total=sum(rows,'cycle'),pts=sum(rows,'net')
+ return {n,sc:rows.filter(r=>r.out!='Miss').length,avg:extracted.length?sum(extracted,'clear')/extracted.length:null,cycle:n?total/n:null,pts,rate:n?60*pts/total:null}
+}
+function render(){
+ try{localStorage.setItem(key,JSON.stringify(data));$('storage').textContent='Saved in this browser. Export after each block.'}catch{$('storage').textContent='Export before closing. Browser storage unavailable.'}
+ let stats=['Low','High'].map(k=>metrics(data.filter(r=>r.route==k))),fmt=x=>x==null?'—':x.toFixed(2)
+ $('summary').innerHTML=stats.map((s,i)=>'<tr>'+[i?'High':'Low',s.sc+'/'+s.n,fmt(s.avg),fmt(s.cycle),s.pts,fmt(s.rate)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')
+ let [l,h]=stats,d=h.rate-l.rate
+ $('result').textContent=stats.some(s=>s.n<10)?'Collect at least 10 attempts on each route.':l.n!=h.n?'Balance the number of attempts.':Math.abs(d)<.005?'Tied on rate. Favor the simpler route.':(d>0?'High':'Low')+' leads by '+fmt(Math.abs(d))+' points/min. Check safety and repeat with another driver.'
+ $('rows').replaceChildren()
+ data.forEach((r,i)=>{let tr=$('rows').insertRow(0);[i+1,r.route,fmt(r.clear),fmt(r.release),fmt(r.cycle),r.net,r.out,r.note].forEach(v=>tr.insertCell().textContent=v)})
+ $('setup').textContent=$('route').value=='Low'?'Starter Pin only. Add pair 1.':'Starter Pin + 3 pairs. Add pair 4.'
+}
+function ui(){
+ let active=start!==null
+ $('route').disabled=active||done;$('save').disabled=!done;$('go').disabled=done;$('manual').disabled=active||done
+ $('go').textContent=done?'Check score and save below':['Start at first motion','Pair clears loader','Claw clears stack','Back at line, ready'][active?times.length+1:0]
+ $('miss').disabled=!active;$('undo').disabled=!active&&!done
+ $('marks').textContent=times.map((v,i)=>['Clear','Release','Return'][i]+' '+(v==null?'—':v.toFixed(2)+' s')).join('   •   ')|| (active?'Keep timing through retries.':'Ready at the marked line, claw open and low.')
+ $('time').textContent=done?times[2].toFixed(2)+' s':'0.00 s'
+ $('status').textContent=''
+}
+const elapsed=()=>round((performance.now()-start)/1000)
+setInterval(()=>{if(start!==null)$('time').textContent=elapsed().toFixed(2)+' s'},40)
+function finish(miss){start=null;done=true;if(miss)$('out').value='Miss';ui()}
+$('go').onclick=()=>{if(start===null)start=performance.now();else{times.push(elapsed());if(times.length==3)return finish(false)}ui()}
+$('miss').onclick=()=>{while(times.length<2)times.push(null);times.push(elapsed());finish(true)}
+$('undo').onclick=()=>{if(done||!times.length){if(!confirm('Discard this timing error? Keep all real misses.'))return;start=null;done=false;times=[];$('out').value='Clean'}else times.pop();ui()}
+$('manual').onclick=()=>{let t=['m1','m2','m3'].map(k=>$(k).value===''?null:+$(k).value);if(!valid(t))return $('status').textContent='Check times and choose Miss if needed.';times=t;finish(false)}
+function valid([a,b,c]){return c>0&&(a===null||a>0&&a<=c)&&(b===null||a!==null&&b>=a&&b<=c)&&($('out').value=='Miss'||a!=null&&b!=null)}
+$('save').onclick=()=>{
+ if(!valid(times)||!$('a').checkValidity()||!$('y').checkValidity())return $('status').textContent='Enter both whole-number changes, including zeros. Check outcome and times.'
+ let a=+$('a').value,y=+$('y').value
+ data.push({route:$('route').value,clear:times[0],release:times[1],cycle:times[2],alliance:a,yellow:y,net:5*a+10*y,out:$('out').value,note:$('note').value})
+ times=[];done=false;document.querySelectorAll('input').forEach(e=>e.value='');$('out').value='Clean';$('route').value=[0,3].includes(data.length%4)?'Low':'High';render();ui()
+}
+$('route').onchange=render
+$('remove').onclick=()=>{if(data.length&&confirm('Remove the most recent saved entry?')){data.pop();render()}}
+$('reset').onclick=()=>{if(start===null&&!done&&confirm('Clear saved rows? Export first.')){data=[];$('route').value='Low';render();ui()}}
+$('exp').onclick=()=>{let a=document.createElement('a'),csv=['Run,Route,Clear_s,Release_s,Return_s,Alliance_delta,Yellow_delta,Net_points,Outcome,Note',...data.map((r,i)=>[i+1,...Object.values(r)].map(v=>'"'+(typeof v==='string'&&/^[=+@\s-]/.test(v)?"'":"")+String(v??'').replaceAll('"','""')+'"').join(','))].join('\r\n');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='TALON-R12.7-runs.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+render();ui()
+</script></html>

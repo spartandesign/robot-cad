@@ -1,0 +1,55 @@
+{
+  "status": "R14.16 planning only. All eight ADI reserved. P20 proposed, no driver binding. Do not connect a bench release to a robot.",
+  "assigned": {
+    "P01": "P01 left front",
+    "P02": "P02 left rear",
+    "P09": "P09 right front",
+    "P10": "P10 right rear",
+    "P11": "P11 left winch",
+    "P12": "P12 right winch",
+    "P13": "P13 inertial",
+    "P17": "P17 winch encoder",
+    "P15": "P15 AI vision",
+    "P14": "P14 intake",
+    "ADI A": "ADI A switch",
+    "ADI B": "ADI B valve",
+    "Power": "V5 power",
+    "P16": "Radio \u2022 proposed",
+    "P18": "Longitudinal pod \u2022 reserve",
+    "P19": "Lateral pod \u2022 reserve",
+    "ADI C": "Pawl valve \u2022 R14.0",
+    "ADI D": "276-2174 seat lever. Verify polarity.",
+    "ADI E": "276-4858 HOME, candidate",
+    "ADI F": "276-4858 OUT, candidate",
+    "ADI G": "Carriage home \u2022 proposed",
+    "ADI H": "Shifter \u2022 reserve",
+    "P20": "Proposed independent 276-6050 pawl pivot. Opening positive relative to visually seated zero."
+  },
+  "freeSmart": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    21
+  ],
+  "unassigned": [
+    "upper limit",
+    "pressure",
+    "toggle",
+    "guard",
+    "restraint",
+    "distance if required"
+  ],
+  "normalized": {
+    "open": "010",
+    "rodHomeOffSeat": "100",
+    "seated": "101",
+    "bitOrder": [
+      "ADI E",
+      "ADI F",
+      "ADI D"
+    ]
+  }
+}
