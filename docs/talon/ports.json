@@ -1,0 +1,45 @@
+{
+  "status": "Planning only. No drivers. Confirm installed devices and signs.",
+  "assigned": {
+    "P01": "P01 left front",
+    "P02": "P02 left rear",
+    "P09": "P09 right front",
+    "P10": "P10 right rear",
+    "P11": "P11 left winch",
+    "P12": "P12 right winch",
+    "P13": "P13 inertial",
+    "P17": "P17 winch encoder",
+    "P15": "P15 AI vision",
+    "P14": "P14 intake",
+    "ADI A": "ADI A switch",
+    "ADI B": "ADI B valve",
+    "Power": "V5 power",
+    "P16": "Radio \u2022 proposed",
+    "P18": "Longitudinal pod \u2022 reserve",
+    "P19": "Lateral pod \u2022 reserve",
+    "ADI C": "Pawl valve \u2022 R14.0",
+    "ADI D": "Pawl lever \u2022 R14.3",
+    "ADI E": "Rod home \u2022 proposed",
+    "ADI F": "Rod out \u2022 proposed",
+    "ADI G": "Carriage home \u2022 proposed",
+    "ADI H": "Shifter \u2022 reserve"
+  },
+  "freeSmart": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    20,
+    21
+  ],
+  "unassigned": [
+    "upper limit",
+    "pressure",
+    "toggle",
+    "guard",
+    "restraint",
+    "distance if required"
+  ]
+}
