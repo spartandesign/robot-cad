@@ -1855,7 +1855,7 @@ endobj
 endobj
 37 0 obj
 <<
-/Length 4095
+/Length 4068
 >>
 stream
 q
@@ -1892,25 +1892,25 @@ BT /F2 12 Tf 14.4 TL ET
 BT 1 0 0 1 38 569 Tm (1    Measure the stock assembly) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 551 Tm (Record collar thickness along the shaft. Fit the intended screw and measure the largest distance from shaft) Tj T* ET
+BT 1 0 0 1 42 551 Tm (V5 library CAD gives 0.250 in width and 0.8183 in sweep. Confirm on stock. Fit the intended screw and) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 536 Tm (center to any rotating point. Double it for the sweep diameter. Verify the correct driver can be inserted and) Tj T* ET
+BT 1 0 0 1 42 536 Tm (measure the largest distance from shaft center to any rotating point. Double it for the sweep diameter. Verify) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 521 Tm (turned at both stations.) Tj T* ET
+BT 1 0 0 1 42 521 Tm (the correct driver can be inserted and turned at both stations.) Tj T* ET
 0 .415686 .407843 rg
 BT /F2 12 Tf 14.4 TL ET
 BT 1 0 0 1 38 493 Tm (2    Check both sides) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 475 Tm (The 0.1875 wide x 1.000 diameter envelope leaves 0.05615 in left and 0.02115 right after allowances. To) Tj T* ET
+BT 1 0 0 1 42 475 Tm (With a padded 0.8186 in sweep, nominal lower bounds are 0.1499 left and 0.1149 right. Opposing 1/16 in) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 460 Tm (preserve 0.125 in residual separation under this assumption requires 0.250 in nominal. The limiting right) Tj T* ET
+BT 1 0 0 1 42 460 Tm (allowances leave 0.0249 and -0.0101. This flags risk. To retain 0.125 in, gain at least 0.1001 left and 0.1351) Tj T* ET
 .094118 .2 .294118 rg
 BT /F1 11 Tf 13.2 TL ET
-BT 1 0 0 1 42 445 Tm (side needs at least 0.10385 in additional nominal separation at the closest approach.) Tj T* ET
+BT 1 0 0 1 42 445 Tm (right in this model.) Tj T* ET
 0 .415686 .407843 rg
 BT /F2 12 Tf 14.4 TL ET
 BT 1 0 0 1 38 417 Tm (3    Do not move the sprockets to gain space) Tj T* ET
@@ -3368,38 +3368,38 @@ xref
 0000046586 00000 n 
 0000046699 00000 n 
 0000046950 00000 n 
-0000051098 00000 n 
-0000051206 00000 n 
-0000051319 00000 n 
-0000051570 00000 n 
-0000056031 00000 n 
-0000056139 00000 n 
-0000056247 00000 n 
-0000056360 00000 n 
-0000056473 00000 n 
-0000056724 00000 n 
-0000061320 00000 n 
-0000061428 00000 n 
-0000061541 00000 n 
-0000061792 00000 n 
-0000065949 00000 n 
-0000066057 00000 n 
-0000066170 00000 n 
-0000066421 00000 n 
-0000071632 00000 n 
-0000071740 00000 n 
-0000071853 00000 n 
-0000072104 00000 n 
-0000075918 00000 n 
-0000076026 00000 n 
-0000076139 00000 n 
-0000076390 00000 n 
-0000084285 00000 n 
-0000084393 00000 n 
-0000084506 00000 n 
-0000084757 00000 n 
-0000092662 00000 n 
-0000092770 00000 n 
+0000051071 00000 n 
+0000051179 00000 n 
+0000051292 00000 n 
+0000051543 00000 n 
+0000056004 00000 n 
+0000056112 00000 n 
+0000056220 00000 n 
+0000056333 00000 n 
+0000056446 00000 n 
+0000056697 00000 n 
+0000061293 00000 n 
+0000061401 00000 n 
+0000061514 00000 n 
+0000061765 00000 n 
+0000065922 00000 n 
+0000066030 00000 n 
+0000066143 00000 n 
+0000066394 00000 n 
+0000071605 00000 n 
+0000071713 00000 n 
+0000071826 00000 n 
+0000072077 00000 n 
+0000075891 00000 n 
+0000075999 00000 n 
+0000076112 00000 n 
+0000076363 00000 n 
+0000084258 00000 n 
+0000084366 00000 n 
+0000084479 00000 n 
+0000084730 00000 n 
+0000092635 00000 n 
+0000092743 00000 n 
 trailer
 <<
 /Size 70
@@ -3407,5 +3407,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-92883
+92856
 %%EOF
