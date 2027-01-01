@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="154mm" viewBox="0 0 180 154" font-family="Arial" fill="#15344a" font-size="3.6">
+<rect width="180" height="154" fill="white"/>
+<text x="9" y="11" font-weight="bold" font-size="6">HARRIER  /  R20N    •    Tongue and track</text>
+<text x="9" y="18">Print at actual size. Check the 50 mm line. Millimetres throughout. Off-robot template.</text>
+<g id="strip" transform="translate(10 29)" fill="none" stroke-width=".16">
+<path d="M0 0H63.5V9.35H39.75V3.35H23.75V9.35H0Z" stroke="#132f42"/>
+<path d="M0 9.35V12.7H63.5V9.35M29.4386 4.0386h4.6228v4.6228h-4.6228Z" stroke="#c45235" stroke-dasharray="1 .5"/>
+<g id="square" stroke="#006c72"><rect x="4.0386" y="4.0386" width="4.6228" height="4.6228"/></g>
+<use href="#square" x="12.7"/><use href="#square" x="38.1"/><use href="#square" x="50.8"/>
+</g>
+<use href="#strip" transform="translate(0,99) scale(1,-1)"/>
+<text x="11" y="26">RIGHT    1           2           3           4           5</text>
+<text x="21" y="51" fill="#08776e">Cup faces both notches</text>
+<text x="11" y="76">LEFT     1           2           3           4           5</text>
+<text x="82" y="29">Two 63.50 × 12.70 steel blanks, 1.168 thick</text>
+<text x="82" y="36">Keep the 12.70 pitch and 4.623 squares.</text>
+<text x="82" y="43">Trim the inside long edge by 3.35.</text>
+<text x="82" y="50">Center a 16 × 6 notch on hole 3.</text>
+<text x="82" y="57">Holes 1 and 5 secure the tongue.</text>
+<text x="82" y="64">Holes 2 and 4 capture spacer screws.</text>
+<text x="82" y="71">Reject any open mounting hole.</text>
+<path d="M9 82H171" stroke="#b0bbb9" stroke-width=".25"/>
+<text x="9" y="90" font-weight="bold">Separate slide track detail • mentor review before cutting</text>
+<g transform="translate(10 96)" stroke-width=".18" fill="none"><path d="M0 4.5715H18.5V0H61M0 4.5715V20.843H61" stroke="#12344a"/><path d="M0 4.5715V0H18.5" stroke="#c45235" stroke-dasharray="1 .5"/></g>
+<text x="14" y="111">Track end • plan view</text>
+<text x="78" y="99">Remove only the dashed corner at the Cup end.</text>
+<text x="78" y="106">Relief 18.50 long × 4.57 wide, through section.</text>
+<text x="78" y="113">Mirror left and right. Preserve the stop holes.</text>
+<text x="9" y="125">Deburr. Check full slide travel with the load supported. Stop for a loose truck or sharp edge.</text>
+<path d="M10 132v6m0 -3h50m0 -3v6" stroke="#15344a" stroke-width=".16"/>
+<text x="67" y="136">50.00 mm reference • dashed orange shows removed stock</text>
+<text x="9" y="147" font-weight="bold">Hold for test. The 0.689 mm edge beside each square needs a tear-out check.</text></svg>

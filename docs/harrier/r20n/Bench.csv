@@ -1,0 +1,249 @@
+Group,Part,xmin,ymin,zmin,xmax,ymax,zmax
+05 Seating standards,Pin 3,-40.147,-40.147,26.409,40.146,36.647,191.409
+05 Seating standards,Pin 4,-40.147,-40.147,197.09,40.146,36.647,362.09
+05 Seating standards,Cup 4,-40.099,-40.099,112.0,40.098,40.099,276.5
+02 Floating forks,L keeper -26,-28.05,-43.15,269.746,-22.75,-37.85,290.246
+02 Floating forks,R keeper -26,-28.05,37.85,269.746,-22.75,43.15,290.246
+02 Floating forks,L keeper 26,22.75,-43.15,269.746,28.05,-37.85,290.246
+02 Floating forks,R keeper 26,22.75,37.85,269.746,28.05,43.15,290.246
+01 Index fixed,P equalizer,46.65,-41.0,266.825,59.35,41.0,270.0
+01 Index fixed,V6 jam nut allowance 198.65,49.0,-3.464,263.65,57.0,3.464,266.825
+01 Index fixed,V6 jam nut allowance 205,49.0,-3.464,270.0,57.0,3.464,273.175
+02 Floating forks,L guard riser -26,-28.0,-43.1,288.0,-22.8,-37.9,302.0
+02 Floating forks,L retention post bottom-26,-30.163,-45.263,303.588,-20.638,-35.737,309.938
+02 Floating forks,L seat bolt -26,-29.0,-44.1,292.475,-21.8,-36.9,313.93
+02 Floating forks,L guard riser 26,22.8,-43.1,288.0,28.0,-37.9,302.0
+02 Floating forks,L retention post bottom26,20.638,-45.263,303.588,30.163,-35.737,309.938
+02 Floating forks,L seat bolt 26,21.8,-44.1,292.475,29.0,-36.9,313.93
+02 Floating forks,L passive Pin seat,-31.75,-46.7,302.0,31.75,-34.0,303.588
+02 Floating forks,L capture guide,-31.75,-47.2,309.938,31.75,-34.5,311.525
+02 Floating forks,R guard riser -26,-28.0,37.9,288.0,-22.8,43.1,302.0
+02 Floating forks,R retention post bottom-26,-30.163,35.737,303.588,-20.638,45.263,309.938
+02 Floating forks,R seat bolt -26,-29.0,36.9,292.475,-21.8,44.1,313.93
+02 Floating forks,R guard riser 26,22.8,37.9,288.0,28.0,43.1,302.0
+02 Floating forks,R retention post bottom26,20.638,35.737,303.588,30.163,45.263,309.938
+02 Floating forks,R seat bolt 26,21.8,36.9,292.475,29.0,44.1,313.93
+02 Floating forks,R passive Pin seat,-31.75,34.0,302.0,31.75,46.7,303.588
+02 Floating forks,R capture guide,-31.75,34.5,309.938,31.75,47.2,311.525
+02 Floating forks,R U track,14.978,40.5,257.434,35.822,129.4,266.233
+02 Floating forks,R U truck,16.677,59.557,258.782,34.123,110.343,267.155
+02 Floating forks,R U runner,19.05,34.15,267.155,31.75,110.35,268.578
+02 Floating forks,R U tongue,-31.75,37.5,268.578,31.75,46.85,269.746
+02 Floating forks,R U washer 6,20.638,99.237,268.578,30.163,108.763,269.39
+02 Floating forks,R U truck screw 6,21.438,100.038,263.04,29.362,107.962,271.6
+02 Floating forks,R U post screw 1,-29.35,36.55,266.378,-21.45,44.45,278.103
+02 Floating forks,R U post screw 5,21.45,36.55,264.955,29.35,44.45,276.68
+02 Floating forks,R U stop 1,19.05,40.5,258.634,31.75,59.55,260.056
+02 Floating forks,R U limit screw 1,21.438,42.888,248.779,29.362,50.812,263.688
+02 Floating forks,R U nut 1,20.8,42.25,250.859,30.0,51.45,255.859
+02 Floating forks,R U stop 7,20.638,118.287,258.634,30.163,127.812,261.809
+02 Floating forks,R U limit screw 7,21.438,119.088,249.109,29.362,127.012,264.019
+02 Floating forks,R U nut 7,20.8,118.45,250.859,30.0,127.65,255.859
+02 Floating forks,L U track,14.978,-129.4,257.434,35.822,-40.5,266.233
+02 Floating forks,L U truck,16.677,-110.343,258.782,34.123,-59.557,267.155
+02 Floating forks,L U runner,19.05,-110.35,267.155,31.75,-34.15,268.578
+02 Floating forks,L U tongue,-31.75,-46.85,268.578,31.75,-37.5,269.746
+02 Floating forks,L U washer 6,20.638,-108.763,268.578,30.163,-99.237,269.39
+02 Floating forks,L U truck screw 6,21.438,-107.962,263.04,29.362,-100.038,271.6
+02 Floating forks,L U post screw 1,-29.35,-44.45,266.378,-21.45,-36.55,278.103
+02 Floating forks,L U post screw 5,21.45,-44.45,264.955,29.35,-36.55,276.68
+02 Floating forks,L U stop 1,19.05,-59.55,258.634,31.75,-40.5,260.056
+02 Floating forks,L U limit screw 1,21.438,-50.812,248.779,29.362,-42.888,263.688
+02 Floating forks,L U nut 1,20.8,-51.45,250.859,30.0,-42.25,255.859
+02 Floating forks,L U stop 7,20.638,-127.812,258.634,30.163,-118.287,261.809
+02 Floating forks,L U limit screw 7,21.438,-127.012,249.109,29.362,-119.088,264.019
+02 Floating forks,L U nut 7,20.8,-127.65,250.859,30.0,-118.45,255.859
+02 Floating forks,R U lip,19.05,40.5,260.056,31.75,59.55,261.479
+02 Floating forks,R U green line,33.65,117.85,266.234,35.0,118.95,266.354
+02 Floating forks,R U pointer,28.2,109.35,268.578,31.75,110.35,268.698
+02 Floating forks,L U lip,19.05,-59.55,260.056,31.75,-40.5,261.479
+02 Floating forks,L U green line,33.65,-118.95,266.234,35.0,-117.85,266.354
+02 Floating forks,L U pointer,28.2,-110.35,268.578,31.75,-109.35,268.698
+02 Floating forks,L V foot screw 3,21.438,-69.862,263.65,29.362,-61.938,272.21
+02 Floating forks,L V foot screw 4,21.438,-82.562,263.65,29.362,-74.638,272.21
+02 Floating forks,R V foot screw 3,21.438,61.938,263.65,29.362,69.862,272.21
+02 Floating forks,R V foot screw 4,21.438,74.638,263.65,29.362,82.562,272.21
+02 Floating forks,V4 barrel,33.37,-45.5,357.828,45.37,47.0,369.828
+02 Floating forks,V4 piston,37.37,47.0,361.828,41.37,67.25,365.828
+02 Floating forks,R W foot,19.05,59.55,268.578,31.75,84.95,319.378
+02 Floating forks,R W stock 276-2288,31.75,59.55,293.978,45.72,84.95,420.978
+02 Floating forks,R W brace screw 0,28.128,61.95,296.378,39.853,69.85,304.278
+02 Floating forks,R W brace nut 0,33.325,61.9,296.328,38.325,69.9,304.328
+02 Floating forks,R W brace screw 1,28.128,74.65,309.078,39.853,82.55,316.978
+02 Floating forks,R W brace nut 1,33.325,74.6,309.028,38.325,82.6,317.028
+02 Floating forks,R W fixed heel screw 97.65,36.078,93.7,259.529,50.978,101.6,267.429
+02 Floating forks,R W fixed heel nut 97.65,44.45,93.2,259.029,49.45,102.1,267.929
+02 Floating forks,R W fixed heel nut 110.35,44.45,105.9,259.029,49.45,114.8,267.929
+02 Floating forks,R W fixed post,38.278,91.3,258.65,39.7,116.7,446.378
+02 Floating forks,R W top screw,31.598,97.638,436.065,43.332,105.562,443.99
+02 Floating forks,R W top nut,33.278,97.15,435.578,38.278,106.05,444.478
+02 Floating forks,R W link screw,29.55,61.95,410.678,41.275,69.85,418.578
+02 Floating forks,R W link nut,35.122,61.6,410.328,40.122,70.2,418.928
+02 Floating forks,R W link shim,33.325,61.92,410.648,33.7,69.88,418.608
+02 Floating forks,L W foot,19.05,-84.95,268.578,31.75,-59.55,319.378
+02 Floating forks,L W stock 276-2288,31.75,-84.95,293.978,45.72,-59.55,420.978
+02 Floating forks,L W brace screw 0,28.128,-69.85,296.378,39.853,-61.95,304.278
+02 Floating forks,L W brace nut 0,33.325,-69.9,296.328,38.325,-61.9,304.328
+02 Floating forks,L W brace screw 1,23.8,-82.55,309.078,35.525,-74.65,316.978
+02 Floating forks,L W brace nut 1,25.328,-82.9,308.728,30.328,-74.3,317.328
+02 Floating forks,L W fixed heel screw 97.65,36.078,-101.6,259.529,50.978,-93.7,267.429
+02 Floating forks,L W fixed heel nut 97.65,44.45,-102.1,259.029,49.45,-93.2,267.929
+02 Floating forks,L W fixed heel nut 110.35,44.45,-114.8,259.029,49.45,-105.9,267.929
+02 Floating forks,L W fixed post,38.278,-116.7,258.65,39.7,-91.3,446.378
+02 Floating forks,L W top screw,31.598,-105.562,436.065,43.332,-97.638,443.99
+02 Floating forks,L W top nut,33.278,-106.05,435.578,38.278,-97.15,444.478
+02 Floating forks,L W link screw,25.597,-69.862,385.265,37.332,-61.938,393.19
+02 Floating forks,L W link nut,26.75,-70.2,384.928,31.75,-61.6,393.528
+02 Floating forks,L W link shim,33.325,-69.88,385.248,33.7,-61.92,393.208
+02 Floating forks,W bridge,39.7,-107.95,395.578,41.123,107.95,446.378
+02 Floating forks,W center shoulder,33.3,-3.95,397.978,45.025,3.95,405.878
+02 Floating forks,W center spacer,36.922,-4.1,397.828,39.7,4.1,406.028
+02 Floating forks,W center lock,41.123,-4.25,397.678,46.123,4.25,406.178
+02 Floating forks,L W clevis strap,30.328,-84.95,357.478,31.75,-34.15,370.178
+02 Floating forks,L W strap bolt 65.9,28.128,-69.85,359.878,39.853,-61.95,367.778
+02 Floating forks,L W strap lock 65.9,33.325,-69.9,359.828,38.325,-61.9,367.828
+02 Floating forks,L W strap bolt 78.6,23.8,-82.55,359.878,35.525,-74.65,367.778
+02 Floating forks,L W strap lock 78.6,25.328,-82.9,359.528,30.328,-74.3,368.128
+02 Floating forks,L W eye spacers,31.75,-44.9,359.428,33.37,-36.1,368.228
+02 Floating forks,L W eye pin,28.128,-44.45,359.878,52.553,-36.55,367.778
+02 Floating forks,L W eye lock,45.37,-44.85,359.478,50.37,-36.15,368.178
+02 Floating forks,R W rod lock 0,35.704,54.787,360.653,43.036,59.55,367.003
+02 Floating forks,R W rod lock 1,35.704,61.125,360.653,43.036,65.887,367.003
+02 Floating forks,W elbow A,35.72,-32.75,343.5,43.02,-24.1,357.828
+02 Floating forks,W line A,7.3,-114.0,345.0,41.37,-32.75,349.0
+02 Floating forks,W elbow B,35.72,26.75,334.5,43.02,35.4,357.828
+02 Floating forks,W line B,1.0,-114.0,336.0,41.37,26.75,340.0
+02 Floating forks,L W heel spacer 97.65,39.7,-102.413,258.716,42.875,-92.888,268.241
+02 Floating forks,L W heel spacer 110.35,39.7,-115.112,258.716,42.875,-105.587,268.241
+02 Floating forks,R W heel spacer 97.65,39.7,92.888,258.716,42.875,102.413,268.241
+02 Floating forks,R W heel spacer 110.35,39.7,105.587,258.716,42.875,115.112,268.241
+02 Floating forks,W rocker,35.5,-9.836,382.021,36.922,9.836,421.834
+02 Floating forks,R W tie,33.7,-3.972,408.026,35.122,72.273,421.0
+02 Floating forks,R W inner pin,27.397,-1.55,410.449,39.122,6.35,418.349
+02 Floating forks,R W inner nut,28.7,-1.85,410.149,33.7,6.65,418.649
+02 Floating forks,R W inner shim,35.122,-1.7,410.299,35.5,6.5,418.499
+02 Floating forks,L W tie,33.7,-72.273,382.855,35.122,3.972,395.829
+02 Floating forks,L W inner pin,27.397,-6.35,385.507,39.122,1.55,393.407
+02 Floating forks,L W inner nut,28.7,-6.65,385.207,33.7,1.85,393.707
+02 Floating forks,L W inner shim,35.122,-6.5,385.357,35.5,1.7,393.557
+01 Index fixed,L index rail,44.5,-50.5,185.0,51.5,-43.5,279.0
+01 Index fixed,R index rail,44.5,43.5,185.0,51.5,50.5,279.0
+01 Index fixed,P V6 276-8646 barrel,47.0,-6.0,278.0,59.0,6.0,432.0
+01 Index fixed,P V6 rod,51.2,-1.8,262.0,54.8,1.8,278.0
+01 Index fixed,L 72.25 shoulder envelope,40.44,-76.21,259.519,59.05,-68.29,267.439
+01 Index fixed,L 72.25 lock,53.188,-76.5,259.229,57.948,-68.0,267.729
+01 Index fixed,L 84.95 shoulder envelope,40.44,-88.91,259.519,59.05,-80.99,267.439
+01 Index fixed,L 84.95 lock,53.188,-89.2,259.229,57.948,-80.7,267.729
+01 Index fixed,L sleeve extension concept,42.0,-89.4,258.7,54.0,-41.0,275.5
+02 Floating forks,L slotted channel,20.5,-129.4,255.859,44.45,-40.5,269.829
+01 Index fixed,R 72.25 shoulder envelope,40.44,68.29,259.519,59.05,76.21,267.439
+01 Index fixed,R 72.25 lock,53.188,68.0,259.229,57.948,76.5,267.729
+01 Index fixed,R 84.95 shoulder envelope,40.44,80.99,259.519,59.05,88.91,267.439
+01 Index fixed,R 84.95 lock,53.188,80.7,259.229,57.948,89.2,267.729
+01 Index fixed,R sleeve extension concept,42.0,41.0,258.7,54.0,89.4,275.5
+02 Floating forks,R slotted channel,20.5,40.5,255.859,44.45,129.4,269.829
+02 Floating forks,L N PTFE 275-1025 1 -12.7,-17.462,-45.263,267.562,-7.937,-35.737,268.578
+02 Floating forks,L N PTFE 275-1025 2 -12.7,-17.462,-45.263,266.546,-7.937,-35.737,267.562
+02 Floating forks,L N center 275-1066-001 -12.7,-19.05,-46.85,263.371,-6.35,-34.15,266.546
+02 Floating forks,L N screw 276-4992 -12.7,-16.662,-44.462,257.046,-8.738,-36.538,271.956
+02 Floating forks,L N nut 275-1026 -12.7,-17.686,-45.486,259.789,-7.714,-35.514,263.371
+02 Floating forks,L N PTFE 275-1025 1 12.7,7.937,-45.263,267.562,17.462,-35.737,268.578
+02 Floating forks,L N PTFE 275-1025 2 12.7,7.937,-45.263,266.546,17.462,-35.737,267.562
+02 Floating forks,L N center 275-1066-001 12.7,6.35,-46.85,263.371,19.05,-34.15,266.546
+02 Floating forks,L N screw 276-4992 12.7,8.738,-44.462,257.046,16.662,-36.538,271.956
+02 Floating forks,L N nut 275-1026 12.7,7.714,-45.486,259.789,17.686,-35.514,263.371
+01 Index fixed,L foot 275-1024 72.25,50.8,-77.013,258.716,51.613,-67.487,268.241
+01 Index fixed,L foot 275-1024 84.95,50.8,-89.713,258.716,51.613,-80.188,268.241
+02 Floating forks,L I heel,36.078,-114.3,259.529,50.978,-106.4,267.429
+01 Index fixed,L 0 276-6340 nylon 1_8,53.188,-65.011,346.365,56.363,-55.486,355.89
+01 Index fixed,L 0 275-1066 flange,56.363,-66.599,344.778,59.538,-53.898,357.478
+01 Index fixed,L 0 return button 276-4992,47.338,-64.211,347.165,61.747,-56.286,355.09
+01 Index fixed,L 0 return lock 275-1026,48.031,-65.234,346.142,51.613,-55.263,356.114
+01 Index fixed,L 1 276-6340 nylon 1_8,53.188,-65.011,397.165,56.363,-55.486,406.69
+01 Index fixed,L 1 275-1066 flange,56.363,-66.599,395.578,59.538,-53.898,408.278
+01 Index fixed,L 1 return button 276-4992,47.338,-64.211,397.965,61.747,-56.286,405.89
+01 Index fixed,L 1 return lock 275-1026,48.031,-65.234,396.942,51.613,-55.263,406.914
+01 Index fixed,L return stay,51.613,-89.4,258.479,53.188,-53.2,409.529
+04 Followers,L arm 65.9 bolt,28.128,-69.8,372.628,39.853,-62.0,380.428
+04 Followers,L arm 65.9 lock,33.325,-69.8,372.628,38.085,-62.0,380.428
+04 Followers,L arm 78.6 bolt,28.128,-82.5,372.628,39.853,-74.7,380.428
+04 Followers,L arm 78.6 lock,33.325,-82.5,372.628,38.085,-74.7,380.428
+04 Followers,L flat follower,30.328,-84.4,372.028,31.75,-39.4,381.028
+04 Followers,L hex follower,31.75,-47.575,372.861,57.15,-41.225,380.194
+04 Followers,L arm end bolt,28.128,-48.35,372.578,39.853,-40.45,380.478
+03 Elastic paths,L taut loop,54.375,-65.811,345.565,55.175,-54.686,407.49
+02 Floating forks,R N PTFE 275-1025 1 -12.7,-17.462,35.737,267.562,-7.937,45.263,268.578
+02 Floating forks,R N PTFE 275-1025 2 -12.7,-17.462,35.737,266.546,-7.937,45.263,267.562
+02 Floating forks,R N center 275-1066-001 -12.7,-19.05,34.15,263.371,-6.35,46.85,266.546
+02 Floating forks,R N screw 276-4992 -12.7,-16.662,36.538,257.046,-8.738,44.462,271.956
+02 Floating forks,R N nut 275-1026 -12.7,-17.686,35.514,259.789,-7.714,45.486,263.371
+02 Floating forks,R N PTFE 275-1025 1 12.7,7.937,35.737,267.562,17.462,45.263,268.578
+02 Floating forks,R N PTFE 275-1025 2 12.7,7.937,35.737,266.546,17.462,45.263,267.562
+02 Floating forks,R N center 275-1066-001 12.7,6.35,34.15,263.371,19.05,46.85,266.546
+02 Floating forks,R N screw 276-4992 12.7,8.738,36.538,257.046,16.662,44.462,271.956
+02 Floating forks,R N nut 275-1026 12.7,7.714,35.514,259.789,17.686,45.486,263.371
+01 Index fixed,R foot 275-1024 72.25,50.8,67.487,258.716,51.613,77.013,268.241
+01 Index fixed,R foot 275-1024 84.95,50.8,80.188,258.716,51.613,89.713,268.241
+02 Floating forks,R I heel,36.078,106.4,259.529,50.978,114.3,267.429
+01 Index fixed,R 0 276-6340 nylon 1_8,53.188,55.486,346.365,56.363,65.011,355.89
+01 Index fixed,R 0 275-1066 flange,56.363,53.898,344.778,59.538,66.599,357.478
+01 Index fixed,R 0 return button 276-4992,47.338,56.286,347.165,61.747,64.211,355.09
+01 Index fixed,R 0 return lock 275-1026,48.031,55.263,346.142,51.613,65.234,356.114
+01 Index fixed,R 1 276-6340 nylon 1_8,53.188,55.486,397.165,56.363,65.011,406.69
+01 Index fixed,R 1 275-1066 flange,56.363,53.898,395.578,59.538,66.599,408.278
+01 Index fixed,R 1 return button 276-4992,47.338,56.286,397.965,61.747,64.211,405.89
+01 Index fixed,R 1 return lock 275-1026,48.031,55.263,396.942,51.613,65.234,406.914
+01 Index fixed,R return stay,51.613,53.2,258.479,53.188,89.4,409.529
+04 Followers,R arm 65.9 bolt,28.128,62.0,372.628,39.853,69.8,380.428
+04 Followers,R arm 65.9 lock,33.325,62.0,372.628,38.085,69.8,380.428
+04 Followers,R arm 78.6 bolt,28.128,74.7,372.628,39.853,82.5,380.428
+04 Followers,R arm 78.6 lock,33.325,74.7,372.628,38.085,82.5,380.428
+04 Followers,R flat follower,30.328,39.4,372.028,31.75,84.4,381.028
+04 Followers,R hex follower,31.75,41.225,372.861,57.15,47.575,380.194
+04 Followers,R arm end bolt,28.128,40.45,372.578,39.853,48.35,380.478
+03 Elastic paths,R taut loop,54.375,54.686,345.565,55.175,65.811,407.49
+05 Cup witness,P20 H 276-2174,-4.93,38.304,277.913,7.62,102.611,318.14
+05 Cup witness,switch pilot 77.125,-8.552,73.525,307.4,-1.052,80.725,314.6
+05 Cup witness,switch pilot 96.17500000000001,-8.552,92.575,307.4,-1.052,99.775,314.6
+05 Cup witness,hanger 65.9 bolt,26.705,62.0,321.828,38.43,69.8,329.628
+05 Cup witness,hanger 65.9 lock,33.325,62.0,321.828,38.085,69.8,329.628
+05 Cup witness,hanger 78.6 bolt,26.705,74.7,321.828,38.43,82.5,329.628
+05 Cup witness,hanger 78.6 lock,33.325,74.7,321.828,38.085,82.5,329.628
+05 Cup witness,hanger shim,30.328,60.0,320.228,31.75,84.0,331.228
+05 Cup witness,witness hanger,-6.352,60.0,305.0,30.328,102.0,331.228
+06 Bench frame,Back screw -125,84.5,-129.5,-18.0,93.5,-120.5,27.0
+06 Bench frame,Back screw -65,84.5,-69.5,-18.0,93.5,-60.5,27.0
+06 Bench frame,Back screw 0,84.5,-4.5,-18.0,93.5,4.5,27.0
+06 Bench frame,Back screw 65,84.5,60.5,-18.0,93.5,69.5,27.0
+06 Bench frame,Back screw 125,84.5,120.5,-18.0,93.5,129.5,27.0
+06 Bench frame,L glued rib,98.0,-128.5,0.0,154.0,-113.5,340.0
+07 Rail sockets,L socket screw 170 -10,60.0,-61.4,165.6,101.0,-52.6,174.4
+07 Rail sockets,L socket screw 170 10,60.0,-41.4,165.6,101.0,-32.6,174.4
+07 Rail sockets,L socket screw 199 -10,60.0,-61.4,194.6,101.0,-52.6,203.4
+07 Rail sockets,L socket screw 199 10,60.0,-41.4,194.6,101.0,-32.6,203.4
+07 Rail sockets,L nylon rail stop,26.0,-52.0,196.0,44.5,-42.0,206.0
+07 Rail sockets,L rail pocket,36.0,-62.0,160.0,80.0,-32.0,213.0
+06 Bench frame,R glued rib,98.0,113.5,0.0,154.0,128.5,340.0
+07 Rail sockets,R socket screw 170 -10,60.0,32.6,165.6,101.0,41.4,174.4
+07 Rail sockets,R socket screw 170 10,60.0,52.6,165.6,101.0,61.4,174.4
+07 Rail sockets,R socket screw 199 -10,60.0,32.6,194.6,101.0,41.4,203.4
+07 Rail sockets,R socket screw 199 10,60.0,52.6,194.6,101.0,61.4,203.4
+07 Rail sockets,R nylon rail stop,26.0,42.0,196.0,44.5,52.0,206.0
+07 Rail sockets,R rail pocket,36.0,32.0,160.0,80.0,62.0,213.0
+07 Rail sockets,tie -12,42.5,-15.8,416.2,102.5,-8.2,423.8
+07 Rail sockets,tie nut -12,98.0,-15.95,416.05,102.0,-8.05,423.95
+07 Rail sockets,tie 12,42.5,8.2,416.2,102.5,15.8,423.8
+07 Rail sockets,tie nut 12,98.0,8.05,416.05,102.0,15.95,423.95
+07 Rail sockets,barrel cradle 0,42.5,-17.0,411.0,53.0,17.0,429.0
+07 Rail sockets,barrel cradle 1,53.0,-17.0,411.0,80.0,17.0,429.0
+08 Manual stage,guide -1,-67.0,-42.0,-14.0,-57.0,-32.0,38.0
+08 Manual stage,guide 1,-67.0,32.0,-14.0,-57.0,42.0,38.0
+08 Manual stage,Y slide plus minus 3,-70.0,-51.0,14.409,52.0,51.0,26.409
+08 Manual stage,vertical deck,-74.0,-59.0,0.0,56.0,59.0,14.409
+09 Transfer shims,1 mm shim 1,-240.0,-55.0,0.0,-85.0,55.0,1.0
+09 Transfer shims,1 mm shim 2,-240.0,-55.0,1.0,-85.0,55.0,2.0
+09 Transfer shims,1 mm shim 3,-240.0,-55.0,2.0,-85.0,55.0,3.0
+09 Transfer shims,1 mm shim 4,-240.0,-55.0,3.0,-85.0,55.0,4.0
+09 Transfer shims,1 mm shim 5,-240.0,-55.0,4.0,-85.0,55.0,5.0
+06 Bench frame,Rear panel,80.0,-145.0,0.0,98.0,145.0,450.0
+06 Bench frame,Bench base,-250.0,-170.0,-18.0,160.0,170.0,0.0

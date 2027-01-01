@@ -1,0 +1,6 @@
+Item,Nominal mm,Limit mm,Reserve mm,Interpretation
+Width,448.70898,448.85,0.14102,Includes 2 mm total engineering reserve
+Length,450.21382,450.85,0.63618,No extra margin required
+Height,444.86096,450.85,5.98904,No extra margin required
+Width to cube,448.70898,450.85,2.14102,Total side clearance
+Crosswise screw head span if both grow 0.1,448.90898,448.85,-0.05898,"Tolerance example at both ends, outside target"
