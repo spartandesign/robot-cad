@@ -1,0 +1,13 @@
+Order,Study group,Proposed constraint,Test,Status
+1,06 Bench frame,Ground the base. Fasten bonded ribs and backboard as one rigid group.,Rear wall stays still,Proposed only
+2,07 Rail sockets,Fasten socket backs and barrel cradle to panel. Keep the original bench pose.,X48 Y plus and minus 47 at each rail center,Proposed only
+3,08 Manual stage,Fix both guide pins to base. Connect vertical deck with one Z slider from 0 to 5 mm.,Avoid redundant parallel sliders,Proposed only
+4,08 Manual stage,Connect slide to deck with one Y slider from minus 3 to plus 3 mm.,No rotation and no tilt,Proposed only
+5,09 Transfer shims,Keep in parking position for continuous preview. For discrete positions slide each by 121 mm along X at its own layer height.,Set deck height equal to shim count in mm,Proposed only
+6,01 Index fixed,Locate rail bottoms on socket floors at Z185. Fix the bench index position.,Barrel has 0.15 mm radial allowance,Proposed only
+7,02 Floating forks,Separate moving shoes and linkage from floating frame. Give the frame one Y slider from minus 3 to plus 3 mm.,Do not ground the moving bridge,Proposed only
+8,04 Followers,Fasten each complete follower assembly to its own shoe. Fit two opposed shoe sliders on the frame.,Each opens 0 to 7.9 mm outward,Proposed only
+9,02 Floating forks,Use an X revolute at the central rocker and pin joints to both ties. Drive one shoe only.,Compare with Rocker.csv and inspect travel,Proposed only
+10,03 Elastic paths,Keep loops as visibility references. Suppress them for rigid collision checks.,Do not use a rigid mate to represent spring force,Proposed only
+11,05 Cup witness,Fasten hanger to right shoe. Leave lever contact for a separate measured travel study.,No powered release logic,Proposed only
+12,05 Seating standards,Use a separate lower Pin reference on the stage and move the supported pair with the seat only after transfer.,Check actual support with physical marks,Proposed only
