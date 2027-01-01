@@ -1,0 +1,13 @@
+Order,Assembly,Action in a separate native workspace,Motion check,Status
+1,Seat Lock,"Fix board and base, fasten rails and guide pins",Fixed group stays still,Open
+2,Seat Lock,Group bosses and plate. Attach W bridge through four upper holes,No gap at faces,Open
+3,Seat Lock,Create one slider along positive Y with limits minus 3 and plus 3. Avoid redundant parallel sliders,Six mm total and no rotation,Open
+4,Seat Lock,"Suppress keys for dry return, then position a matched pair for each test offset",Remove both before centering,Open
+5,Float E,"Ground fixed index for local test. Group both channels with bridge, leaving fork runners free",Only lateral motion of bridge,Open
+6,Float E,Add a Y slider on bridge to fixed sleeve. Check both shoulder contacts at limits,Do not tie moving channel to fixed screw,Open
+7,Float E,Mate fork runners on opposing Y axes. Relate travel one to one. Preserve rocker rotation and tie end revolutes,Verify 7.9 per side under support,Open
+8,Float E,Separate elastic and hose references from rigid grouping,Recalculate flex geometry and opening,Open
+9,Integrated,"Resolve existing hinge, rack, drum and linkage joints before motion studies",Separate winch and traverse,Open
+10,Integrated,"Attach index stage to vertical rails, preserve V6 axial motion",No sideways load on cylinder,Open
+11,Integrated,"Verify fasteners, shaft supports, chain tension and limits",Manual sweep in every mode,Open
+12,Integrated,Check full expansion and numeric interference with field and services,Save measurements and screenshots,Open

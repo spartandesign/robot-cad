@@ -1,0 +1,71 @@
+Y,Left key width,Right key width,Feature,Other,Gap,Common
+-3,12,18,key -1,Left post -95,11.6421,0
+-3,12,18,key -1,Left return loop,6.4151,0
+-3,12,18,key -1,Floating coupon,0.0,0.0
+-3,12,18,key -1,Backboard,0.0,0.0
+-3,12,18,key -1,Left clamp rail,0.0,0.0
+-3,12,18,key 1,Right post 95,11.6421,0
+-3,12,18,key 1,Right return loop,6.4151,0
+-3,12,18,key 1,Floating coupon,0.0,0.0
+-3,12,18,key 1,Backboard,0.0,0.0
+-3,12,18,key 1,Right clamp rail,0.0,0.0
+-2,13,17,key -1,Left post -95,11.6421,0
+-2,13,17,key -1,Left return loop,6.4151,0
+-2,13,17,key -1,Floating coupon,0.0,0.0
+-2,13,17,key -1,Backboard,0.0,0.0
+-2,13,17,key -1,Left clamp rail,0.0,0.0
+-2,13,17,key 1,Right post 95,11.6421,0
+-2,13,17,key 1,Right return loop,6.4151,0
+-2,13,17,key 1,Floating coupon,0.0,0.0
+-2,13,17,key 1,Backboard,0.0,0.0
+-2,13,17,key 1,Right clamp rail,0.0,0.0
+-1,14,16,key -1,Left post -95,11.6421,0
+-1,14,16,key -1,Left return loop,6.4151,0
+-1,14,16,key -1,Floating coupon,0.0,0.0
+-1,14,16,key -1,Backboard,0.0,0.0
+-1,14,16,key -1,Left clamp rail,0.0,0.0
+-1,14,16,key 1,Right post 95,11.6421,0
+-1,14,16,key 1,Right return loop,6.4151,0
+-1,14,16,key 1,Floating coupon,0.0,0.0
+-1,14,16,key 1,Backboard,0.0,0.0
+-1,14,16,key 1,Right clamp rail,0.0,0.0
+0,15,15,key -1,Left post -95,11.6421,0
+0,15,15,key -1,Left return loop,6.4151,0
+0,15,15,key -1,Floating coupon,0.0,0.0
+0,15,15,key -1,Backboard,0.0,0.0
+0,15,15,key -1,Left clamp rail,0.0,0.0
+0,15,15,key 1,Right post 95,11.6421,0
+0,15,15,key 1,Right return loop,6.4151,0
+0,15,15,key 1,Floating coupon,0.0,0.0
+0,15,15,key 1,Backboard,0.0,0.0
+0,15,15,key 1,Right clamp rail,0.0,0.0
+1,16,14,key -1,Left post -95,11.6421,0
+1,16,14,key -1,Left return loop,6.4151,0
+1,16,14,key -1,Floating coupon,0.0,0.0
+1,16,14,key -1,Backboard,0.0,0.0
+1,16,14,key -1,Left clamp rail,0.0,0.0
+1,16,14,key 1,Right post 95,11.6421,0
+1,16,14,key 1,Right return loop,6.4151,0
+1,16,14,key 1,Floating coupon,0.0,0.0
+1,16,14,key 1,Backboard,0.0,0.0
+1,16,14,key 1,Right clamp rail,0.0,0.0
+2,17,13,key -1,Left post -95,11.6421,0
+2,17,13,key -1,Left return loop,6.4151,0
+2,17,13,key -1,Floating coupon,0.0,0.0
+2,17,13,key -1,Backboard,0.0,0.0
+2,17,13,key -1,Left clamp rail,0.0,0.0
+2,17,13,key 1,Right post 95,11.6421,0
+2,17,13,key 1,Right return loop,6.4151,0
+2,17,13,key 1,Floating coupon,0.0,0.0
+2,17,13,key 1,Backboard,0.0,0.0
+2,17,13,key 1,Right clamp rail,0.0,0.0
+3,18,12,key -1,Left post -95,11.6421,0
+3,18,12,key -1,Left return loop,6.4151,0
+3,18,12,key -1,Floating coupon,0.0,0.0
+3,18,12,key -1,Backboard,0.0,0.0
+3,18,12,key -1,Left clamp rail,0.0,0.0
+3,18,12,key 1,Right post 95,11.6421,0
+3,18,12,key 1,Right return loop,6.4151,0
+3,18,12,key 1,Floating coupon,0.0,0.0
+3,18,12,key 1,Backboard,0.0,0.0
+3,18,12,key 1,Right clamp rail,0.0,0.0
