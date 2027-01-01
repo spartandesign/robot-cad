@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Harrier R20I · Carriage bench | Spartan Robotics</title>
+<style>
+*{box-sizing:border-box}body{background:#edf3f6;color:#143650;font:16px/1.55 system-ui;margin:0}header,footer{background:#0e2c41;color:white}main,header div,footer div{max-width:1130px;padding:26px;margin:auto}h1{font-size:clamp(36px,6vw,65px);letter-spacing:-.045em;margin:5px 0}h2{letter-spacing:-.03em;font-size:26px;margin:0 0 12px}a{color:#036c70;font-weight:650}header a,header b,footer a{color:#87e4d4;margin-right:17px}section{background:white;border-radius:15px;margin:0 0 18px;padding:25px}.row{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}aside{background:#fff2d6;border-left:4px solid #db8524;padding:15px}img,svg,table{width:100%}figure{margin:0}small,figcaption{color:#506779;font-size:14px}table{border-collapse:collapse}td,th{padding:9px;text-align:left;border-bottom:1px solid #d6e1e6}li{margin:0 0 11px}.links,nav{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.lab{background:#e6f5f3;border-radius:12px;padding:18px}input{width:100%;accent-color:#087d77}label,output{font-weight:bold;display:block;margin-top:9px} @media(max-width:730px){.row{grid-template-columns:1fr}main{padding:10px}section{padding:14px}td,th{font-size:14px;padding:6px}}@media print{header,header a,header b,footer{color:#142f45;background:white}section,figure{break-inside:avoid}body{font-size:12px}img{max-height:275px;object-fit:contain}input{display:none}}
+</style>
+<header><div><b>SPARTAN ROBOTICS &nbsp; / &nbsp; OVERRIDE &nbsp; / &nbsp; STATION 03</b>
+<h1>Harrier R20I</h1>Can the forks release a pair and center themselves without dragging the stack?
+<nav><a href="https://dusd.onshape.com/documents/eeb120b043bf5cd52cb04c6e/w/a32c837eb1d01be2abfe677b/e/8db857c771dcaaa892677d6f">Fixture</a> <a href="https://dusd.onshape.com/documents/eeb120b043bf5cd52cb04c6e/w/a32c837eb1d01be2abfe677b/e/8674fe479df4d14c5cdca759">Carriage</a> <a href="https://dusd.onshape.com/documents/eeb120b043bf5cd52cb04c6e/w/a32c837eb1d01be2abfe677b/e/ac482b2eb603f5d559891804">Start</a> <a href="https://dusd.onshape.com/documents/eeb120b043bf5cd52cb04c6e/w/a32c837eb1d01be2abfe677b/e/8e710a968281e754f6ffdc96">Fourth pair</a> <a href="Harrier-R20I-kit.zip">Test kit</a> <a href="https://spartandesign.github.io/robot-cad/harrier/r20h/">R20H baseline</a></nav></div></header>
+<main>
+<section class="row"><figure><img src="bench.png" alt="Harrier forks holding the red Pin and blue Cup over a lower Pin on the guided bench platform"><figcaption>Bench CAD • The two rail pockets and upper cradle locate the carriage. The gold platform brings the lower Pin up to the Cup. Five shims are stored in front.</figcaption></figure>
+<div><h2>Start with the carriage</h2><p>R20I raises the followers by two half-inch rows. The plates are now rectangles, and the four return posts use stock VEX nylon spacers. The V31 drivetrain, lift stroke, fork opening and R20H switch position stay the same.</p>
+<table><tr><th>Modeled gap</th><th>R20H</th><th>R20I</th></tr>
+<tr><td>Hex to clevis</td><td>0.21</td><td>2.68 mm</td></tr>
+<tr><td>Head to clevis</td><td>0.00</td><td>2.40 mm</td></tr>
+<tr><td>Plate to clevis</td><td>0.48</td><td>1.35 mm</td></tr>
+<tr><td>Return post to guide</td><td>2.10</td><td>1.93 mm</td></tr>
+<tr><td>Line A box gap</td><td>0.65</td><td>1.10 mm</td></tr></table>
+<p><b>Physical trials completed · 0/20</b></p><aside>Check fastener engagement and band retention by hand first. The fixture is an off-robot tool. It cannot validate powered lift time or a four-pair stack. Onshape shows 10 fixture groups, 6 carriage groups, 27 start groups and 28 fourth-pair groups. All four are static STEP references with no top-level motion mates.</aside></div></section>
+<section><h2>01 &nbsp; Fit two identical followers</h2><div class="row"><div>
+<ol><li>Print the <a href="Templates.svg">full-size sheet</a> at actual size. Check the 100 mm line before drilling. Make two 45 × 10 mm metal rectangles, nominally 1.4224 mm thick. Mark Ø4.5 mm holes on the midline at 5, 26.5 and 39.2 mm from the end nearest the Cup. Clamp stock and have a mentor supervise cutting and drilling. Deburr all edges.</li>
+<li>Install both flat plates 25.4 mm above the R20H mounting row, at local Z 376.53 mm. Mount the one-inch VEX 275-1016 standoff through the first hole. Keep one hex flat facing the band. Mark it so you can spot rotation.</li>
+<li>Fit the taller stays. Use the extra relief on the left. The post centers are 50.8 mm apart at Z 351.13 and 401.93 mm, 60.25 mm each side of the carriage centerline. Reuse the existing heel pattern. Check each hole against the real brace before cutting.</li></ol>
+<div class="links"><a href="Follower.dxf">Plate DXF</a><a href="LeftStay.dxf">Left stay</a><a href="RightStay.dxf">Right stay</a><a href="ChangeList.csv">Changed parts</a></div></div>
+<figure><img src="gate.png" alt="Gold follower on a raised brace beside the pink band and teal return stay"><figcaption>The gold standoff engages the inner band strand after opening begins. Minimum standoff-to-stay gap was 1.525 mm at full opening and float.</figcaption></figure></div></section>
+<section><h2>02 &nbsp; Assemble all four posts without cutting spacers</h2>
+<p>From the guide toward the brace, stack the parts in this order.</p>
+<table><tr><th>Part</th><th>Quantity</th><th>What to check</th></tr>
+<tr><td>VEX 276-4991 screw</td><td>4</td><td>#8-32 × 3/8 in Star Drive. Check that it seats flat.</td></tr>
+<tr><td><a href="https://www.aircraftspruce.com/catalog/pnpages/AN960C10L.php">AN960C10L stainless washer</a></td><td>4</td><td>Third-party retaining washer. OD 11.125, ID 5.156, thickness 0.813 mm. Center it carefully.</td></tr>
+<tr><td><a href="https://www.vexrobotics.com/spacers-washers.html">VEX 276-6340 nylon spacer</a></td><td>4</td><td>Use the unmodified ⅛ in length with ⅜ in outside diameter. The ½ in OD version is too wide.</td></tr>
+<tr><td>Fixed stay</td><td>2 shared</td><td>One per side, 1.575 mm nominal thickness. Two posts per stay.</td></tr>
+<tr><td>VEX 275-1026 Keps nut</td><td>4</td><td>Teeth against the stay. Check full engagement and retention. Mark the nut.</td></tr></table>
+<p>The centered washer projects 0.80 mm beyond the spacer radius. The oversize bore lets it shift. Gauge the smallest lip around the post and reject any setup that lets the loop walk off. The 0.8 mm round band path is a model assumption. Measure your actual band width, tension and thickness. Check washer eligibility against the current event rules.</p>
+<aside><b>Hold for hardware fit.</b> Predicted screw projection is just 0.38 mm including the chamfer. The library screw and nut solids overlap by 1.57 mm³ per post. A nominal model cannot establish locking strength. Check full thread engagement on one post, then gauge the tip against the moving brace. Do not power a loose joint or substitute a longer screw without a new clearance check.</aside>
+<p><a href="Stack.csv">Nominal fastener stack</a> · <a href="Posts.csv">Gauge the four posts</a> · <a href="Clearance.csv">Local checks</a> · <a href="Rocker.csv">41 linkage positions per side</a></p></section>
+<section><h2>03 &nbsp; Build the bench</h2>
+<p><b>Fixture only.</b> Use a rigid board, square, drill guides, calipers and clamps. A mentor should prepare the sockets, cradle and threaded joints. The fasteners shown are dimensional envelopes. Choose actual fasteners for the materials, verify pullout resistance and support the carriage throughout fitting. Disconnect and vent pneumatics. Keep motors isolated. Do not suspend a powered lift on this stand.</p>
+<div class="row"><div>
+<ol><li>Use the center of the lower Pin as X/Y zero and the top of the base as Z zero. X increases toward the back. Clamp the 410 × 340 × 18 mm base to the bench. It runs from X −250 to +160. Square the 290 × 450 × 18 mm panel at X 80. Fasten from below with heads recessed. Bond both rear ribs.</li>
+<li>Fit socket bottoms 160 mm above the board at Y ±47. Each 7.4 mm square pocket is 28 mm deep. Rest the rails on the pocket floors at Z 185. Use the nylon stops. The split upper cradle surrounds the barrel at X 53, Y 0, Z 411–429. Its modeled radial allowance is 0.15 mm. Check actual profile and use independent restraint. Never crush the cylinder.</li>
+<li>Seat two 6 mm guide pins at X −62 and Y ±37. Secure them in the base. Assemble the deck and sliding plate before securing the removable heads. The deck is 130 × 118 mm and the plate is 122 × 102 mm. Adjust combined zero height to the real stack. The modeled value is 26.41 mm.</li>
+<li>Mark the Pin center on the slide. Set the plate sideways using calipers. Insert each 1 mm shim from the front with the slots pointing toward the rear. Stop with the 45 mm mark aligned to the deck front. Support the deck while changing shims. Verify contact gently by hand.</li></ol>
+</div><div class="lab"><b>Fixture setup preview</b>
+<svg viewBox="0 0 360 255" aria-label="Front schematic of fixture motion with adjustable platform and shim count">
+<rect x="12" y="234" width="336" height="13" fill="#244760"/>
+<path d="M180 8v225" stroke="#588092" stroke-dasharray="4 4"/>
+<g id="moving"><path d="M153 117h54l-12 39v22h-30v-22z" fill="#c13b3b"/>
+<rect x="76" y="178" width="208" height="15" fill="#058383"/></g>
+<g id="deck"><rect x="65" y="193" width="230" height="16" fill="#607d90"/></g>
+<g id="layers"></g>
+<path id="cup" d="M148 45h64l13 97h-90z" fill="#467eb6"/>
+<path d="M33 45H155M205 45H327" stroke="#173752" stroke-width="8"/>
+<text x="15" y="147" font-size="12" fill="#284b61">Lower Pin</text><text x="237" y="65" font-size="12" fill="#284b61">Cup</text>
+</svg>
+<label for="n">Shims &nbsp; <span id="count"></span></label><input id="n" type="range" min="0" max="5" value="0">
+<label for="y">Side setting &nbsp; <span id="shift"></span></label><input id="y" type="range" min="-3" max="3" step=".5" value="0"><output id="readout"></output>
+<small>Motion exaggerated. The bottom Pin lifts the pair once it seats. Side setting moves the lower support. Measure actual Cup slip and carriage float separately. Stop before forcing the switch.</small></div></div>
+<div class="links"><a href="FixtureParts.csv">Fixture cut list</a><a href="Deck.svg">Deck</a><a href="StagePlate.svg">Slide</a><a href="Socket.svg">Rail pocket</a><a href="Shim.svg">Shim × 5</a><a href="Bench.csv">Model coordinates</a></div></section>
+<section><h2>04 &nbsp; Run a supervised 20-cycle test</h2><div class="row"><figure><img src="carriage.png" alt="Revised floating carriage around an upright Pin and Cup"><figcaption>One incoming pair rests on the forks. The lower Pin represents the top of the previous stack. Stabilize the Pin with an independent hand-held cradle or guide before loading.</figcaption></figure>
+<div><ol><li>Use the empty fixture first. Check both float stops, free fork travel and band alignment. Mark all four washers and both standoffs. Keep fingers away from pinch points.</li>
+<li>Center a real pair with a supported lower Pin. The R20H switch on expander 20 H should be free in carry. Log only. Do not enable automatic release. Begin at zero transfer, then increase in 1 mm steps until you observe a trip. Stop at the actual safe travel limit, even if fewer than five shims are used.</li>
+<li>Confirm the load is supported before spreading each fork 7.9 mm. Watch for a switch reset and left or right drag. Expect band contact near 4.11 mm opening at full float and 7.11 mm at center. Keep the forks open while removing the pair. Close only after it clears.</li>
+<li>Repeat four times at each carriage offset of 0, −1.5, +1.5, −3 and +3 mm. Aim for return within ±0.5 mm in 0.5 seconds, no rub, no band migration and no missed events. Keep independent Cup slip within ±1 mm for the first trials. Stop and investigate any failure.</li></ol></div></div>
+<p>The R20H switch geometry carries over. A 2 mm relative shift can cause a Pin touch or missed Cup. A lever contact in CAD does not establish an electrical trip. The bench cannot test the docking inputs or prove complete scoring.</p>
+<div class="links"><a href="Bench20.csv">20-cycle bench log</a><a href="Calibration.csv">Switch checks</a><a href="H-SwitchTravel.csv">R20H switch evidence</a><a href="Ports.csv">Port plan</a><a href="CupWitness.hpp">Robot logging example</a></div></section>
+<section><h2>05 &nbsp; What the checks establish</h2>
+<table><tr><th>Check</th><th>Result and next measurement</th></tr>
+<tr><td>Fixture</td><td>Zero positive intersection volumes in <a href="BenchFit.csv">93 nearby static checks</a> involving bench parts. <a href="Stage.csv">30 stage settings</a> and <a href="Insert.csv">122 insertion samples</a> showed no guide penetration. Minimum slot gap 0.15 mm and insertion gap 1.0 mm. Verify real holes and alignment.</td></tr>
+<tr><td>Travel</td><td><a href="External.csv">Installed sweep</a> interpolates selected bodies at about 2 mm intervals. The switch fastener remains only 0.55 mm from the Flex Wheel envelope, and shoulder-to-slide allowance is 0.675 mm. <a href="HoseSplit.csv">7,200 sampled hose poses</a> gave 1.10 mm minimum to hardware and 2.30 mm between lines. Check sag and connector rotation. The elastic model overlaps the follower where the band bends.</td></tr>
+<tr><td>Starting size</td><td><a href="FitStart.csv">453.39 × 452.95 × 444.86 mm</a> leaves 3.81 mm on the tightest axis of the 18-inch cube. Both horizontal dimensions exceed the preferred 17.75-inch target. Gauge the completed robot with wiring, air lines and bands installed.</td></tr>
+<tr><td>Four pairs</td><td><a href="FitFourth.csv">Fourth approach</a> includes three seated pairs, a starting Pin and the incoming pair. Retains 614.18 mm lift, 311 mm traverse and 260 mm peak index. Predicted seated top 989.93 mm after 111.34 mm payload descent. Test all levels and retreat on a field.</td></tr>
+<tr><td>Loaded rise</td><td><a href="Mass.csv">Estimated +3.83 g vs R20H</a>. The model uses a 400 g pair, 200 rpm motor, 3:1 reduction, 23 mm drum and assist tapering from 110.7 to 101.7 N. <a href="Rise.csv">Predicted rise</a> is 3.03 s nominal, 3.22–3.49 s at 90% assist with 4–6 N drag, and 4.23 s at 85% assist and 4 N drag. At 90% assist and 6 N drag an extra 20 g gives 3.60 s. Check the 1.56 N predicted empty return reserve. Measure actual loaded rise separately from docking, scoring and reset.</td></tr></table>
+<p><a href="Cycle20.csv">Full robot log</a> · <a href="Mates.csv">Proposed native mate plan</a> · The same carriage appears in multiple views. Count its parts once. Bench hardware stays off the robot. Competition inspection, actual mass and physical performance remain open.</p></section></main>
+<footer><div>Harrier R20I · Spartan Robotics · <a href="https://spartandesign.github.io/robot-cad/harrier/r20h/">R20H reference</a></div></footer>
+<script>
+const el=id=>document.getElementById(id);
+function update(){
+const n=+el('n').value,y=+el('y').value;
+el('moving').setAttribute('transform','translate('+y*6+' '+(25-n*5)+')');
+el('cup').setAttribute('transform','translate(0 '+(-5*n)+')');
+el('deck').setAttribute('transform','translate(0 '+(25-n*5)+')');
+el('layers').innerHTML=Array.from({length:n},(_,i)=>'<rect x="69" y="'+(229-5*i)+'" width="222" height="4" fill="#cf8217"/>').join('');
+el('count').textContent=n+' of 5';el('shift').textContent=y.toFixed(1)+' mm';
+el('readout').textContent='Nominal support height '+(26.40909+n).toFixed(2)+' mm. Guide head clearance '+(9.59091-n).toFixed(2)+' mm.'
+}
+el('n').oninput=el('y').oninput=update;update()
+</script></html>

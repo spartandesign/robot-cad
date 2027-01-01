@@ -1,0 +1,18 @@
+Station,Part,Qty per carriage,Candidate,Status or check
+03,Post outer flange,4,AN960C10L stainless flat washer,Third-party nominal model. Center washer and verify inspection eligibility.
+03,Post hub,4,VEX 276-6340 assortment,3/8 in OD x 1/8 in long nylon. Do not cut. Do not use larger OD.
+03,Post fastener set,4,276-4991 star drive and 275-1026 Keps,One of each per post. Verify actual projection and seating.
+03,Matched band,2,Select from legal inventory,0.8 mm circular section model. Installed neutral path 134.04 mm. Measure force and check fit.
+03,Return stay,2,Mirrored fabricated metal,Use LeftStay and RightStay templates. Longer by 25.4 mm than R20H.
+03,Shoulder positions,4,Replaces existing float hardware,Check diameter grip and full travel. Do not double count
+03,Fork follower,2,Identical 1.4224 mm flat metal blank,45 x 10 mm blanks. 3 holes on centerline. See Templates.svg.
+03,Follower fastener sets,4,#8 x 3/8 in envelope,Verify thread projection
+03,Follower contact,2,275-1016 standoff + one 276-4991 screw per side,Verify flat orientation and seating at left strap.
+03,Heel bolt positions,2,#8 x 1/2 in envelope,Replaces earlier heel hardware. Check actual joint
+04,Switch assembly,1,VEX 276-2174,Reassign external 20 H
+04,Switch hanger and shim,1 set,Formed bracket and spacer,Retain R20H hanger with switch pilots at 77.125 and 96.175 mm.
+04,Hanger fasteners,2,#8 x 3/8 in envelope,Verify retained length
+04,Switch mounting screws,2,Pilot envelope,Choose from measured switch and test retention
+04,Air line A,1,4 mm OD,1696 mm routing reference plus insertion allowance
+04,Air line B,1,4 mm OD,1794 mm routing reference plus insertion allowance
+04,Moving switch lead,1,Three-wire,Measure through stroke with bend and service allowance
