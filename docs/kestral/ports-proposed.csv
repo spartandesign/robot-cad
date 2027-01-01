@@ -1,0 +1,30 @@
+Port,Role
+1,Drive left A
+2,Drive left B
+3,Drive right A
+4,Drive right B
+5,Lift left
+6,Lift right
+7,Toggle left
+8,Toggle right
+9,Goal left
+10,Goal right
+11,Forward tracker
+12,Lateral tracker
+13,IMU
+14,Left wall
+15,Right wall
+16,Floor optical
+17,Lift rotation
+18,Cup optical
+19,Spare
+20,Spare
+21,Radio
+A,Shift
+B,Toggle left valve
+C,Toggle right valve
+D,Clamp valve
+E,Lift home
+F,Upper limit
+G,Left selector
+H,Right selector

@@ -7,6 +7,7 @@
 
 const BOOK = [
   { unit: "Team builds", chapters: [
+    { n: "KES", title: "Kestral · engineering review", file: "kestral/index.html" },
     { n: "MTS", title: "Mantis · six-bar practice lab", file: "mantis/index.html" },
     { n: "KF", title: "Kingfisher · lift review", file: "kingfisher/index.html" },
     { n: "TAL", title: "Talon · cascade and sensor lab", file: "talon/index.html" },
