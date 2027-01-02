@@ -6,6 +6,24 @@
    ============================================================ */
 
 const BOOK = [
+  { unit: "Getting Started", chapters: [
+    { n: "GS", title: "Start Here", file: "start-here.html" },
+    { n: "CAL", title: "Semester calendar", file: "calendar.html" },
+    { n: "DEV", title: "Laptop or iPad?", file: "devices.html" },
+  ]},
+  { unit: "Modules", chapters: [
+    { n: 1, title: "V5 in Onshape", file: "module-1.html" },
+    { n: 2, title: "Gears & drivetrains", file: "module-2.html" },
+    { n: 3, title: "Custom printed parts", file: "module-3.html" },
+    { n: 4, title: "Mechanisms", file: "module-4.html" },
+    { n: 5, title: "Cut plates (laser + X-Carve)", file: "module-5.html" },
+    { n: 6, title: "TinkerCAD for the laser", file: "module-6.html" },
+    { n: 7, title: "Subsystem project", file: "module-7.html" },
+  ]},
+  { unit: "Reference", chapters: [
+    { n: "V5", title: "V5 Quick Facts", file: "v5-facts.html" },
+    { n: "GL", title: "Onshape glossary", file: "glossary.html" },
+  ]},
   { unit: "Team builds", chapters: [
     { n: "KES", title: "Kestral · engineering review", file: "kestral/index.html" },
     { n: "MTS", title: "Mantis · six-bar practice lab", file: "mantis/index.html" },
@@ -25,28 +43,10 @@ const BOOK = [
     { n: "85D", title: "R3.85D drivetrain · current", file: "r385d.html" },
 
   ]},
-  { unit: "Getting Started", chapters: [
-    { n: "GS", title: "Start Here", file: "start-here.html" },
-    { n: "CAL", title: "Semester calendar", file: "calendar.html" },
-    { n: "DEV", title: "Laptop or iPad?", file: "devices.html" },
-  ]},
-  { unit: "Modules", chapters: [
-    { n: 1, title: "V5 in Onshape", file: "module-1.html" },
-    { n: 2, title: "Gears & drivetrains", file: "module-2.html" },
-    { n: 3, title: "Custom printed parts", file: "module-3.html" },
-    { n: 4, title: "Mechanisms", file: "module-4.html" },
-    { n: 5, title: "Cut plates (laser + X-Carve)", file: "module-5.html" },
-    { n: 6, title: "TinkerCAD for the laser", file: "module-6.html" },
-    { n: 7, title: "Subsystem project", file: "module-7.html" },
-  ]},
   { unit: "Build archive", chapters: [
     { n: "93", title: "R3.93 lift & claw · archive", file: "r393.html" },
     { n: "84", title: "R3.84 drivetrain · archive", file: "r384.html" },
     { n: "31", title: "V31 drivetrain · archive", file: "v31.html" },
-  ]},
-  { unit: "Reference", chapters: [
-    { n: "V5", title: "V5 Quick Facts", file: "v5-facts.html" },
-    { n: "GL", title: "Onshape glossary", file: "glossary.html" },
   ]},
 ];
 
