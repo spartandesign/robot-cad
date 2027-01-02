@@ -1,0 +1,24 @@
+1,2,mm,overlap mm3
+P16 upward 276-4852,Q bolt 0 2,0.05,0
+P16 upward 276-4852,Q nut 0 2,9.7e-05,0.0
+P16 upward 276-4852,Q bolt 3 2,0.05,0
+P16 upward 276-4852,Q nut 3 2,9.7e-05,0.0
+P16 upward 276-4852,Q steel 4 by 4,0.0,0.0
+P16 upward 276-4852,web,1.55676,0
+P16 upward 276-4852,axle,12.520668,0
+Q bolt 0 2,Q nut 0 2,0.01,0
+Q bolt 0 2,Q steel 4 by 4,0.0,0.0
+Q bolt 1 0,Q nut 1 0,0.01,0
+Q bolt 1 0,Q steel 4 by 4,0.0,0.0
+Q bolt 1 0,rail,0.2614,0
+Q nut 1 0,Q nut 2 0,3.535,0
+Q nut 1 0,Q steel 4 by 4,1.5748,0
+Q nut 1 0,rail,0.0,0.0
+Q bolt 2 0,Q nut 2 0,0.01,0
+Q bolt 2 0,Q steel 4 by 4,0.0,0.0
+Q bolt 2 0,rail,0.2614,0
+Q nut 2 0,Q steel 4 by 4,1.5748,0
+Q nut 2 0,rail,0.0,0.0
+Q bolt 3 2,Q nut 3 2,0.01,0
+Q bolt 3 2,Q steel 4 by 4,0.0,0.0
+Q steel 4 by 4,rail,0.0,0.0

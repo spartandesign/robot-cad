@@ -1,0 +1,13 @@
+﻿ID,Name,Supplier,SKU,Quantity,Decision,Rule to review,Fit
+R235,Nylon Spacer Variety 200 Pack,RoboSource,22-25,2 quarter and 4 half inch,Restricted,R22c / 3376,Axial spacing only. Confirm #8 clearance and free fit over shaft.
+R128,5x25 Steel Plate (4-pack),VEX Robotics,275-1140,one 4x4 offcut,VEX candidate,R16 R27,5x25 steel. Confirm pitch and 1.168 mm gauge.
+R131,"Color Coded Star Drive Screws, 8-32 x 0.500"", 100 pack, Red",RoboSource,33-33,2,Restricted,R22,Sensor slots. Verify full lock engagement and head.
+R132,"Color Coded Star Drive Screws, 8-32 x 0.375"", 100 pack, Orange",RoboSource,33-32,2,Restricted,R22,Rail flange. Dry fit first.
+R101,Distance Sensor,VEX Robotics,276-4852,reuse 1,VEX candidate,R16 R28,Unmodified. Relocate P16.
+R245,Alliance Rubber 96645 Advantage Rubber Bands Size #64,Amazon,,TBD,Restricted,R19f,Check dimensions and measured curve. Do not stretch single loop over represented path.
+R094,Limit Switch (2-pack),VEX Robotics,276-2174,0,Alternate only,R16 R28,Contact endpoint if optical target fails. Requires ADI reassignment or another expander.
+R183,EEEEE Lock Nut Assortment 180 Pieces Dual Scales Metric Imperial Hardware Nuts,Amazon,,0,Hold,R22,"Assortment thread and dimensions unconfirmed. Prefer 4 VEX 275-1026, verify seat."
+R022,"Off-White Nylon Unthreaded Spacer 1/4"" OD, 1/4"" Long, for Number 8 Screw Size",McMaster-Carr,94639A293,0,Alternate only,R22,Check bore over actual shaft and compare OD before substitution.
+R024,"Off-White Nylon Unthreaded Spacer 1/4"" OD, 1/2"" Long, for Number 8 Screw Size",McMaster-Carr,94639A295,0,Alternate only,R22,Check bore over actual shaft and compare OD before substitution.
+R025,"Off-White Nylon Unthreaded Spacer 1/4"" OD, 3/4"" Long, for Number 8 Screw Size",McMaster-Carr,94639A297,0,Alternate only,R22,Check bore over actual shaft and compare OD before substitution.
+VEX,Lock nut #8-32,VEX,275-1026,4,Check actual geometry,R16,5.5 mm high simplified envelope
