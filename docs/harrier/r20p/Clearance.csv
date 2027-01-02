@@ -1,0 +1,543 @@
+Offset,Spread,First,Second,Gap,Volume
+0,0,L keeper -26,L seat bolt -26,0.0172,0
+0,0,L keeper -26,L passive Pin seat,0.0,0.0
+0,0,L keeper -26,L capture guide,1.5875,0
+0,0,L keeper -26,L U tongue,0.0,0.0
+0,0,L keeper -26,L U post screw 1,0.0172,0
+0,0,R keeper -26,R seat bolt -26,0.0172,0
+0,0,R keeper -26,R passive Pin seat,0.0,0.0
+0,0,R keeper -26,R capture guide,1.5875,0
+0,0,R keeper -26,R U tongue,0.0,0.0
+0,0,R keeper -26,R U post screw 1,0.0172,0
+0,0,L keeper 26,L seat bolt 26,0.0172,0
+0,0,L keeper 26,L passive Pin seat,0.0,0.0
+0,0,L keeper 26,L capture guide,1.5875,0
+0,0,L keeper 26,L U runner,1.1684,0
+0,0,L keeper 26,L U tongue,0.0,0.0
+0,0,L keeper 26,L U post screw 5,0.0172,0
+0,0,L keeper 26,L slotted channel,12.31227,0
+0,0,R keeper 26,R seat bolt 26,0.0172,0
+0,0,R keeper 26,R passive Pin seat,0.0,0.0
+0,0,R keeper 26,R capture guide,1.5875,0
+0,0,R keeper 26,R U runner,1.1684,0
+0,0,R keeper 26,R U tongue,0.0,0.0
+0,0,R keeper 26,R U post screw 5,0.0172,0
+0,0,R keeper 26,R slotted channel,12.31227,0
+0,0,L seat bolt -26,L keeper -26,0.0172,0
+0,0,L seat bolt -26,L passive Pin seat,0.1672,0
+0,0,L seat bolt -26,L capture guide,0.0,0.01938
+0,0,L seat bolt 26,L keeper 26,0.0172,0
+0,0,L seat bolt 26,L passive Pin seat,0.1672,0
+0,0,L seat bolt 26,L capture guide,0.0,0.01938
+0,0,R seat bolt -26,R keeper -26,0.0172,0
+0,0,R seat bolt -26,R passive Pin seat,0.1672,0
+0,0,R seat bolt -26,R capture guide,0.0,0.01938
+0,0,R seat bolt 26,R keeper 26,0.0172,0
+0,0,R seat bolt 26,R passive Pin seat,0.1672,0
+0,0,R seat bolt 26,R capture guide,0.0,0.01938
+0,0,R U tongue,R keeper -26,0.0,0.0
+0,0,R U tongue,R keeper 26,0.0,0.0
+0,0,R U tongue,R U track,2.34467,0
+0,0,R U tongue,R U runner,0.0,0.00043
+0,0,R U tongue,R U post screw 1,0.0,0.00043
+0,0,R U tongue,R U post screw 5,0.2286,0
+0,0,R U tongue,R slotted channel,11.14387,0
+0,0,R U tongue,R O center 275-1066-001,0.0,0.0
+0,0,R U tongue,R O screw 276-4991,0.0,0.00043
+0,0,R U post screw 1,R keeper -26,0.0172,0
+0,0,R U post screw 1,R U tongue,0.0,0.00043
+0,0,R U post screw 5,R keeper 26,0.0172,0
+0,0,R U post screw 5,R U track,3.64872,0
+0,0,R U post screw 5,R U runner,0.0,0.00034
+0,0,R U post screw 5,R U tongue,0.2286,0
+0,0,R U post screw 5,R U limit screw 1,1.25707,0
+0,0,R U post screw 5,R slotted channel,7.51167,0
+0,0,L U tongue,L keeper -26,0.0,0.0
+0,0,L U tongue,L keeper 26,0.0,0.0
+0,0,L U tongue,L U track,2.34467,0
+0,0,L U tongue,L U runner,0.0,0.00043
+0,0,L U tongue,L U post screw 1,0.0,0.00043
+0,0,L U tongue,L U post screw 5,0.2286,0
+0,0,L U tongue,L slotted channel,11.14387,0
+0,0,L U tongue,L O center 275-1066-001,0.0,0.0
+0,0,L U tongue,L O screw 276-4991,0.0,0.00043
+0,0,L U post screw 1,L keeper -26,0.0172,0
+0,0,L U post screw 1,L U tongue,0.0,0.00043
+0,0,L U post screw 5,L keeper 26,0.0172,0
+0,0,L U post screw 5,L U track,3.64872,0
+0,0,L U post screw 5,L U runner,0.0,0.00034
+0,0,L U post screw 5,L U tongue,0.2286,0
+0,0,L U post screw 5,L U limit screw 1,1.25707,0
+0,0,L U post screw 5,L slotted channel,7.51167,0
+0,0,P stop tie 275-1141,P stop 275-1021 lower,0.0,0.0
+0,0,P stop tie 275-1141,P stop 276-4991 lower tip,0.0,0.0
+0,0,P stop tie 275-1141,P stop 275-1021 upper,0.0,0.0
+0,0,P stop tie 275-1141,P stop 276-4991 upper tip,0.0,0.0
+0,0,P stop 275-1021 lower,R W fixed post,0.0,0.0
+0,0,P stop 275-1021 lower,P stop tie 275-1141,0.0,0.0
+0,0,P stop 275-1021 lower,P stop 276-4991 lower tip,0.0172,0
+0,0,P stop 275-1021 lower,P stop 276-4991 lower root,0.0172,0
+0,0,P stop 276-4991 lower tip,P stop tie 275-1141,0.0,0.0
+0,0,P stop 276-4991 lower tip,P stop 275-1021 lower,0.0172,0
+0,0,P stop 276-4991 lower root,R W fixed post,0.0,0.0
+0,0,P stop 276-4991 lower root,P stop 275-1021 lower,0.0172,0
+0,0,P stop 275-1021 upper,R W fixed post,0.0,0.0
+0,0,P stop 275-1021 upper,P stop tie 275-1141,0.0,0.0
+0,0,P stop 275-1021 upper,P stop 276-4991 upper tip,0.0172,0
+0,0,P stop 275-1021 upper,P stop 276-4991 upper root,0.0172,0
+0,0,P stop 276-4991 upper tip,P stop tie 275-1141,0.0,0.0
+0,0,P stop 276-4991 upper tip,P stop 275-1021 upper,0.0172,0
+0,0,P stop 276-4991 upper root,R W fixed post,0.0,0.0
+0,0,P stop 276-4991 upper root,P stop 275-1021 upper,0.0172,0
+0,0,L O center 275-1066-001,L U tongue,0.0,0.0
+0,0,L O center 275-1066-001,L O screw 276-4991,0.381,0
+0,0,L O center 275-1066-001,L O nut 275-1026,0.0,0.0
+0,0,L O screw 276-4991,L U tongue,0.0,0.00043
+0,0,L O screw 276-4991,L O center 275-1066-001,0.381,0
+0,0,L O screw 276-4991,L O nut 275-1026,0.0,0.0
+0,0,L O nut 275-1026,L O center 275-1066-001,0.0,0.0
+0,0,L O nut 275-1026,L O screw 276-4991,0.0,0.38396
+0,0,L foot 275-1024 72.25,L 72.25 shoulder envelope,0.1044,0
+0,0,L foot 275-1024 72.25,L 72.25 lock,1.5748,0
+0,0,L foot 275-1024 72.25,L sleeve extension concept,0.0,0.0
+0,0,L foot 275-1024 72.25,L return stay,0.0,0.0
+0,0,L foot 275-1024 84.95,L 84.95 shoulder envelope,0.1044,0
+0,0,L foot 275-1024 84.95,L 84.95 lock,1.5748,0
+0,0,L foot 275-1024 84.95,L sleeve extension concept,0.0,0.0
+0,0,L foot 275-1024 84.95,L return stay,0.0,0.0
+0,0,L 0 276-6340 nylon 1_8,L 0 275-1066 flange,0.0,0.0
+0,0,L 0 276-6340 nylon 1_8,L 0 return button 276-4992,0.1672,0
+0,0,L 0 276-6340 nylon 1_8,L 0 return lock 275-1026,1.5748,0
+0,0,L 0 276-6340 nylon 1_8,L return stay,0.0,0.0
+0,0,L 0 276-6340 nylon 1_8,L taut loop,0.0,0.0
+0,0,L 0 275-1066 flange,L 0 276-6340 nylon 1_8,0.0,0.0
+0,0,L 0 275-1066 flange,L 0 return button 276-4992,0.0,0.0
+0,0,L 0 275-1066 flange,L taut loop,1.1875,0
+0,0,L 0 return button 276-4992,L W stock 276-2288,1.6176,0
+0,0,L 0 return button 276-4992,L 0 276-6340 nylon 1_8,0.1672,0
+0,0,L 0 return button 276-4992,L 0 275-1066 flange,0.0,0.0
+0,0,L 0 return button 276-4992,L 0 return lock 275-1026,0.0,0.0
+0,0,L 0 return button 276-4992,L return stay,0.1672,0
+0,0,L 0 return button 276-4992,L taut loop,2.6797,0
+0,0,L 0 return lock 275-1026,L W stock 276-2288,2.3114,0
+0,0,L 0 return lock 275-1026,L 0 276-6340 nylon 1_8,1.5748,0
+0,0,L 0 return lock 275-1026,L 0 return button 276-4992,0.0,1.56896
+0,0,L 0 return lock 275-1026,L return stay,0.0,0.0
+0,0,L 0 return lock 275-1026,L taut loop,2.76722,0
+0,0,L 1 276-6340 nylon 1_8,L 1 275-1066 flange,0.0,0.0
+0,0,L 1 276-6340 nylon 1_8,L 1 return button 276-4992,0.1672,0
+0,0,L 1 276-6340 nylon 1_8,L 1 return lock 275-1026,1.5748,0
+0,0,L 1 276-6340 nylon 1_8,L return stay,0.0,0.0
+0,0,L 1 276-6340 nylon 1_8,L taut loop,0.0,0.0
+0,0,L 1 275-1066 flange,L 1 276-6340 nylon 1_8,0.0,0.0
+0,0,L 1 275-1066 flange,L 1 return button 276-4992,0.0,0.0
+0,0,L 1 275-1066 flange,L taut loop,1.1875,0
+0,0,L 1 return button 276-4992,L W stock 276-2288,13.8376,0
+0,0,L 1 return button 276-4992,L 1 276-6340 nylon 1_8,0.1672,0
+0,0,L 1 return button 276-4992,L 1 275-1066 flange,0.0,0.0
+0,0,L 1 return button 276-4992,L 1 return lock 275-1026,0.0,0.0
+0,0,L 1 return button 276-4992,L return stay,0.1672,0
+0,0,L 1 return button 276-4992,L taut loop,2.6797,0
+0,0,L 1 return lock 275-1026,L W stock 276-2288,14.5314,0
+0,0,L 1 return lock 275-1026,L 1 276-6340 nylon 1_8,1.5748,0
+0,0,L 1 return lock 275-1026,L 1 return button 276-4992,0.0,1.56896
+0,0,L 1 return lock 275-1026,L return stay,0.0,0.0
+0,0,L 1 return lock 275-1026,L taut loop,2.76722,0
+0,0,L return stay,L index rail,2.70236,0
+0,0,L return stay,L 72.25 shoulder envelope,0.17,0
+0,0,L return stay,L 72.25 lock,0.0,0.0
+0,0,L return stay,L 84.95 shoulder envelope,0.17,0
+0,0,L return stay,L 84.95 lock,0.0,0.0
+0,0,L return stay,L sleeve extension concept,0.2,0
+0,0,L return stay,L foot 275-1024 72.25,0.0,0.0
+0,0,L return stay,L foot 275-1024 84.95,0.0,0.0
+0,0,L return stay,L 0 276-6340 nylon 1_8,0.0,0.0
+0,0,L return stay,L 0 return button 276-4992,0.1672,0
+0,0,L return stay,L 0 return lock 275-1026,0.0,0.0
+0,0,L return stay,L 1 276-6340 nylon 1_8,0.0,0.0
+0,0,L return stay,L 1 return button 276-4992,0.1672,0
+0,0,L return stay,L 1 return lock 275-1026,0.0,0.0
+0,0,L return stay,L taut loop,1.1875,0
+0,0,L arm 65.9 bolt,L W stock 276-2288,0.2914,0
+0,0,L arm 65.9 bolt,L W clevis strap,2.45,0
+0,0,L arm 65.9 bolt,L W tie,4.16836,0
+0,0,L arm 65.9 bolt,L arm 65.9 lock,0.08,0
+0,0,L arm 65.9 bolt,L flat follower,0.0,0.0
+0,0,L arm 65.9 lock,L W stock 276-2288,0.0,0.0
+0,0,L arm 65.9 lock,L W clevis strap,2.91247,0
+0,0,L arm 65.9 lock,L W tie,2.44992,0
+0,0,L arm 65.9 lock,L arm 65.9 bolt,0.08,0
+0,0,L arm 65.9 lock,L flat follower,1.5748,0
+0,0,L arm 78.6 bolt,L W stock 276-2288,0.2914,0
+0,0,L arm 78.6 bolt,L W clevis strap,2.45,0
+0,0,L arm 78.6 bolt,L W tie,6.09781,0
+0,0,L arm 78.6 bolt,L arm 78.6 lock,0.08,0
+0,0,L arm 78.6 bolt,L flat follower,0.0,0.0
+0,0,L arm 78.6 lock,L W stock 276-2288,0.0,0.0
+0,0,L arm 78.6 lock,L W clevis strap,2.91247,0
+0,0,L arm 78.6 lock,L W tie,5.08038,0
+0,0,L arm 78.6 lock,L arm 78.6 bolt,0.08,0
+0,0,L arm 78.6 lock,L flat follower,1.5748,0
+0,0,L flat follower,V4 barrel,4.46891,0
+0,0,L flat follower,L W stock 276-2288,0.0,0.0
+0,0,L flat follower,L W clevis strap,1.85,0
+0,0,L flat follower,L W tie,2.67226,0
+0,0,L flat follower,L arm 65.9 bolt,0.0,0.0
+0,0,L flat follower,L arm 65.9 lock,1.5748,0
+0,0,L flat follower,L arm 78.6 bolt,0.0,0.0
+0,0,L flat follower,L arm 78.6 lock,1.5748,0
+0,0,L flat follower,L hex follower,0.0,0.0
+0,0,L flat follower,L arm end bolt,0.0,0.0
+0,0,L hex follower,L W clevis strap,2.68382,0
+0,0,L hex follower,L W tie,2.76128,0
+0,0,L hex follower,L flat follower,0.0,0.0
+0,0,L hex follower,L arm end bolt,0.08,0
+0,0,L arm end bolt,V4 barrel,4.68,0
+0,0,L arm end bolt,L W clevis strap,2.4,0
+0,0,L arm end bolt,L W tie,4.18458,0
+0,0,L arm end bolt,L flat follower,0.0,0.0
+0,0,L arm end bolt,L hex follower,0.08,0
+0,0,L taut loop,L 0 276-6340 nylon 1_8,0.0,0.0
+0,0,L taut loop,L 0 275-1066 flange,1.1875,0
+0,0,L taut loop,L 0 return button 276-4992,2.6797,0
+0,0,L taut loop,L 0 return lock 275-1026,2.76722,0
+0,0,L taut loop,L 1 276-6340 nylon 1_8,0.0,0.0
+0,0,L taut loop,L 1 275-1066 flange,1.1875,0
+0,0,L taut loop,L 1 return button 276-4992,2.6797,0
+0,0,L taut loop,L 1 return lock 275-1026,2.76722,0
+0,0,L taut loop,L return stay,1.1875,0
+0,0,R O center 275-1066-001,R U tongue,0.0,0.0
+0,0,R O center 275-1066-001,R O screw 276-4991,0.381,0
+0,0,R O center 275-1066-001,R O nut 275-1026,0.0,0.0
+0,0,R O screw 276-4991,R U tongue,0.0,0.00043
+0,0,R O screw 276-4991,R O center 275-1066-001,0.381,0
+0,0,R O screw 276-4991,R O nut 275-1026,0.0,0.0
+0,0,R O nut 275-1026,R O center 275-1066-001,0.0,0.0
+0,0,R O nut 275-1026,R O screw 276-4991,0.0,0.38396
+0,0,R foot 275-1024 72.25,R 72.25 shoulder envelope,0.1044,0
+0,0,R foot 275-1024 72.25,R 72.25 lock,1.5748,0
+0,0,R foot 275-1024 72.25,R sleeve extension concept,0.0,0.0
+0,0,R foot 275-1024 72.25,R return stay,0.0,0.0
+0,0,R foot 275-1024 84.95,R 84.95 shoulder envelope,0.1044,0
+0,0,R foot 275-1024 84.95,R 84.95 lock,1.5748,0
+0,0,R foot 275-1024 84.95,R sleeve extension concept,0.0,0.0
+0,0,R foot 275-1024 84.95,R return stay,0.0,0.0
+0,0,R 0 276-6340 nylon 1_8,R 0 275-1066 flange,0.0,0.0
+0,0,R 0 276-6340 nylon 1_8,R 0 return button 276-4992,0.1672,0
+0,0,R 0 276-6340 nylon 1_8,R 0 return lock 275-1026,1.5748,0
+0,0,R 0 276-6340 nylon 1_8,R return stay,0.0,0.0
+0,0,R 0 276-6340 nylon 1_8,R taut loop,0.0,0.0
+0,0,R 0 275-1066 flange,R 0 276-6340 nylon 1_8,0.0,0.0
+0,0,R 0 275-1066 flange,R 0 return button 276-4992,0.0,0.0
+0,0,R 0 275-1066 flange,R taut loop,1.1875,0
+0,0,R 0 return button 276-4992,R W stock 276-2288,1.6176,0
+0,0,R 0 return button 276-4992,R 0 276-6340 nylon 1_8,0.1672,0
+0,0,R 0 return button 276-4992,R 0 275-1066 flange,0.0,0.0
+0,0,R 0 return button 276-4992,R 0 return lock 275-1026,0.0,0.0
+0,0,R 0 return button 276-4992,R return stay,0.1672,0
+0,0,R 0 return button 276-4992,R taut loop,2.6797,0
+0,0,R 0 return lock 275-1026,R W stock 276-2288,2.3114,0
+0,0,R 0 return lock 275-1026,R 0 276-6340 nylon 1_8,1.5748,0
+0,0,R 0 return lock 275-1026,R 0 return button 276-4992,0.0,1.56896
+0,0,R 0 return lock 275-1026,R return stay,0.0,0.0
+0,0,R 0 return lock 275-1026,R taut loop,2.76722,0
+0,0,R 1 276-6340 nylon 1_8,R 1 275-1066 flange,0.0,0.0
+0,0,R 1 276-6340 nylon 1_8,R 1 return button 276-4992,0.1672,0
+0,0,R 1 276-6340 nylon 1_8,R 1 return lock 275-1026,1.5748,0
+0,0,R 1 276-6340 nylon 1_8,R return stay,0.0,0.0
+0,0,R 1 276-6340 nylon 1_8,R taut loop,0.0,0.0
+0,0,R 1 275-1066 flange,R 1 276-6340 nylon 1_8,0.0,0.0
+0,0,R 1 275-1066 flange,R 1 return button 276-4992,0.0,0.0
+0,0,R 1 275-1066 flange,R taut loop,1.1875,0
+0,0,R 1 return button 276-4992,R W stock 276-2288,13.8376,0
+0,0,R 1 return button 276-4992,R 1 276-6340 nylon 1_8,0.1672,0
+0,0,R 1 return button 276-4992,R 1 275-1066 flange,0.0,0.0
+0,0,R 1 return button 276-4992,R 1 return lock 275-1026,0.0,0.0
+0,0,R 1 return button 276-4992,R return stay,0.1672,0
+0,0,R 1 return button 276-4992,R taut loop,2.6797,0
+0,0,R 1 return lock 275-1026,R W stock 276-2288,14.5314,0
+0,0,R 1 return lock 275-1026,R 1 276-6340 nylon 1_8,1.5748,0
+0,0,R 1 return lock 275-1026,R 1 return button 276-4992,0.0,1.56896
+0,0,R 1 return lock 275-1026,R return stay,0.0,0.0
+0,0,R 1 return lock 275-1026,R taut loop,2.76722,0
+0,0,R return stay,R index rail,2.70236,0
+0,0,R return stay,R 72.25 shoulder envelope,0.17,0
+0,0,R return stay,R 72.25 lock,0.0,0.0
+0,0,R return stay,R 84.95 shoulder envelope,0.17,0
+0,0,R return stay,R 84.95 lock,0.0,0.0
+0,0,R return stay,R sleeve extension concept,0.2,0
+0,0,R return stay,R foot 275-1024 72.25,0.0,0.0
+0,0,R return stay,R foot 275-1024 84.95,0.0,0.0
+0,0,R return stay,R 0 276-6340 nylon 1_8,0.0,0.0
+0,0,R return stay,R 0 return button 276-4992,0.1672,0
+0,0,R return stay,R 0 return lock 275-1026,0.0,0.0
+0,0,R return stay,R 1 276-6340 nylon 1_8,0.0,0.0
+0,0,R return stay,R 1 return button 276-4992,0.1672,0
+0,0,R return stay,R 1 return lock 275-1026,0.0,0.0
+0,0,R return stay,R taut loop,1.1875,0
+0,0,R arm 65.9 bolt,R W stock 276-2288,0.2914,0
+0,0,R arm 65.9 bolt,R arm 65.9 lock,0.08,0
+0,0,R arm 65.9 bolt,R flat follower,0.0,0.0
+0,0,R arm 65.9 lock,R W stock 276-2288,0.0,0.0
+0,0,R arm 65.9 lock,R arm 65.9 bolt,0.08,0
+0,0,R arm 65.9 lock,R flat follower,1.5748,0
+0,0,R arm 78.6 bolt,R W stock 276-2288,0.2914,0
+0,0,R arm 78.6 bolt,R arm 78.6 lock,0.08,0
+0,0,R arm 78.6 bolt,R flat follower,0.0,0.0
+0,0,R arm 78.6 lock,R W stock 276-2288,0.0,0.0
+0,0,R arm 78.6 lock,R arm 78.6 bolt,0.08,0
+0,0,R arm 78.6 lock,R flat follower,1.5748,0
+0,0,R flat follower,V4 barrel,4.48678,0
+0,0,R flat follower,R W stock 276-2288,0.0,0.0
+0,0,R flat follower,R arm 65.9 bolt,0.0,0.0
+0,0,R flat follower,R arm 65.9 lock,1.5748,0
+0,0,R flat follower,R arm 78.6 bolt,0.0,0.0
+0,0,R flat follower,R arm 78.6 lock,1.5748,0
+0,0,R flat follower,R hex follower,0.0,0.0
+0,0,R flat follower,R arm end bolt,0.0,0.0
+0,0,R hex follower,R flat follower,0.0,0.0
+0,0,R hex follower,R arm end bolt,0.08,0
+0,0,R arm end bolt,V4 barrel,6.58523,0
+0,0,R arm end bolt,R flat follower,0.0,0.0
+0,0,R arm end bolt,R hex follower,0.08,0
+0,0,R taut loop,R 0 276-6340 nylon 1_8,0.0,0.0
+0,0,R taut loop,R 0 275-1066 flange,1.1875,0
+0,0,R taut loop,R 0 return button 276-4992,2.6797,0
+0,0,R taut loop,R 0 return lock 275-1026,2.76722,0
+0,0,R taut loop,R 1 276-6340 nylon 1_8,0.0,0.0
+0,0,R taut loop,R 1 275-1066 flange,1.1875,0
+0,0,R taut loop,R 1 return button 276-4992,2.6797,0
+0,0,R taut loop,R 1 return lock 275-1026,2.76722,0
+0,0,R taut loop,R return stay,1.1875,0
+0,0,P20 H 276-2174,R passive Pin seat,20.53887,0
+0,0,P20 H 276-2174,R capture guide,20.03887,0
+0,0,P20 H 276-2174,switch pilot 77.125,0.18009,0
+0,0,P20 H 276-2174,switch pilot 96.17500000000001,0.18009,0
+0,0,P20 H 276-2174,witness hanger,0.0,0.0
+0,0,switch pilot 77.125,P20 H 276-2174,0.18009,0
+0,0,switch pilot 77.125,witness hanger,0.0,0.0
+0,0,switch pilot 96.17500000000001,P20 H 276-2174,0.18009,0
+0,0,switch pilot 96.17500000000001,witness hanger,0.0,0.0
+0,0,hanger 65.9 bolt,R W foot,2.83297,0
+0,0,hanger 65.9 bolt,R W stock 276-2288,0.2914,0
+0,0,hanger 65.9 bolt,hanger 65.9 lock,0.08,0
+0,0,hanger 65.9 bolt,hanger shim,0.23,0
+0,0,hanger 65.9 bolt,witness hanger,0.0,0.0
+0,0,hanger 65.9 lock,R W foot,2.91247,0
+0,0,hanger 65.9 lock,R W stock 276-2288,0.0,0.0
+0,0,hanger 65.9 lock,hanger 65.9 bolt,0.08,0
+0,0,hanger 65.9 lock,hanger shim,1.5748,0
+0,0,hanger 65.9 lock,witness hanger,2.9972,0
+0,0,hanger 78.6 bolt,R W foot,2.83297,0
+0,0,hanger 78.6 bolt,R W stock 276-2288,0.2914,0
+0,0,hanger 78.6 bolt,hanger 78.6 lock,0.08,0
+0,0,hanger 78.6 bolt,hanger shim,0.23,0
+0,0,hanger 78.6 bolt,witness hanger,0.0,0.0
+0,0,hanger 78.6 lock,R W foot,2.91247,0
+0,0,hanger 78.6 lock,R W stock 276-2288,0.0,0.0
+0,0,hanger 78.6 lock,hanger 78.6 bolt,0.08,0
+0,0,hanger 78.6 lock,hanger shim,1.5748,0
+0,0,hanger 78.6 lock,witness hanger,2.9972,0
+0,0,hanger shim,R W foot,0.85,0
+0,0,hanger shim,R W stock 276-2288,0.0,0.0
+0,0,hanger shim,hanger 65.9 bolt,0.23,0
+0,0,hanger shim,hanger 65.9 lock,1.5748,0
+0,0,hanger shim,hanger 78.6 bolt,0.23,0
+0,0,hanger shim,hanger 78.6 lock,1.5748,0
+0,0,hanger shim,witness hanger,0.0,0.0
+0,0,witness hanger,R W foot,0.85,0
+0,0,witness hanger,R W stock 276-2288,1.4224,0
+0,0,witness hanger,R W brace screw 0,15.95,0
+0,0,witness hanger,R W brace nut 0,16.18002,0
+0,0,witness hanger,R W brace screw 1,3.25,0
+0,0,witness hanger,R W brace nut 1,4.38443,0
+0,0,witness hanger,P20 H 276-2174,0.0,0.0
+0,0,witness hanger,switch pilot 77.125,0.0,0.0
+0,0,witness hanger,switch pilot 96.17500000000001,0.0,0.0
+0,0,witness hanger,hanger 65.9 bolt,0.0,0.0
+0,0,witness hanger,hanger 65.9 lock,2.9972,0
+0,0,witness hanger,hanger 78.6 bolt,0.0,0.0
+0,0,witness hanger,hanger 78.6 lock,2.9972,0
+0,0,witness hanger,hanger shim,0.0,0.0
+3,7.9,L keeper 26,L slotted channel,12.31227,0
+3,7.9,R keeper 26,R slotted channel,12.31227,0
+3,7.9,R U tongue,R U track,2.34467,0
+3,7.9,R U tongue,R slotted channel,11.1252,0
+3,7.9,R U post screw 5,R U track,3.64872,0
+3,7.9,R U post screw 5,R U limit screw 1,1.25707,0
+3,7.9,R U post screw 5,R slotted channel,7.51167,0
+3,7.9,L U tongue,L U track,2.34467,0
+3,7.9,L U tongue,L slotted channel,11.1252,0
+3,7.9,L U post screw 5,L U track,3.64872,0
+3,7.9,L U post screw 5,L U limit screw 1,1.25707,0
+3,7.9,L U post screw 5,L slotted channel,7.51167,0
+3,7.9,L foot 275-1024 84.95,L W fixed heel screw 97.65,2.9575,0
+3,7.9,L foot 275-1024 84.95,L W fixed heel nut 97.65,1.43532,0
+3,7.9,L 0 return button 276-4992,L W stock 276-2288,2.66562,0
+3,7.9,L 0 return lock 275-1026,L W stock 276-2288,2.31142,0
+3,7.9,L 1 return button 276-4992,L W stock 276-2288,14.01224,0
+3,7.9,L 1 return lock 275-1026,L W stock 276-2288,14.53173,0
+3,7.9,L return stay,L W fixed heel screw 97.65,3.33108,0
+3,7.9,L return stay,L W fixed heel nut 97.65,2.30601,0
+3,7.9,L return stay,L hex follower,7.525,0
+3,7.9,L arm 65.9 bolt,L W tie,4.27038,0
+3,7.9,L arm 65.9 lock,L W tie,2.61974,0
+3,7.9,L arm 78.6 bolt,L W fixed post,6.73,0
+3,7.9,L arm 78.6 lock,L W fixed post,4.85384,0
+3,7.9,L flat follower,L W tie,2.67226,0
+3,7.9,L hex follower,L W tie,2.7328,0
+3,7.9,L hex follower,L return stay,7.525,0
+3,7.9,L hex follower,L taut loop,2.211,0
+3,7.9,L arm end bolt,L W tie,4.16778,0
+3,7.9,L taut loop,L hex follower,2.211,0
+3,7.9,R return stay,R hex follower,1.525,0
+3,7.9,R arm 78.6 bolt,R W fixed post,6.73,0
+3,7.9,R arm 78.6 lock,R W fixed post,4.85384,0
+3,7.9,R hex follower,R return stay,1.525,0
+3,7.9,R hex follower,R taut loop,0.0,1.45545
+3,7.9,R taut loop,R hex follower,0.0,1.45545
+3,7.9,hanger 78.6 bolt,R W fixed post,6.73,0
+3,7.9,hanger 78.6 lock,R W fixed post,4.85384,0
+-3,7.9,L keeper 26,L slotted channel,12.31227,0
+-3,7.9,R keeper 26,R slotted channel,12.31227,0
+-3,7.9,R U tongue,R U track,2.34467,0
+-3,7.9,R U tongue,R slotted channel,11.1252,0
+-3,7.9,R U post screw 5,R U track,3.64872,0
+-3,7.9,R U post screw 5,R U limit screw 1,1.25707,0
+-3,7.9,R U post screw 5,R slotted channel,7.51167,0
+-3,7.9,L U tongue,L U track,2.34467,0
+-3,7.9,L U tongue,L slotted channel,11.1252,0
+-3,7.9,L U post screw 5,L U track,3.64872,0
+-3,7.9,L U post screw 5,L U limit screw 1,1.25707,0
+-3,7.9,L U post screw 5,L slotted channel,7.51167,0
+-3,7.9,L 0 return button 276-4992,V4 barrel,7.19808,0
+-3,7.9,L 0 return lock 275-1026,V4 barrel,6.06677,0
+-3,7.9,L return stay,L W eye pin,3.64347,0
+-3,7.9,L return stay,L W eye lock,1.7794,0
+-3,7.9,L return stay,L hex follower,1.525,0
+-3,7.9,L arm 65.9 bolt,L W tie,4.27038,0
+-3,7.9,L arm 65.9 lock,L W tie,2.61974,0
+-3,7.9,L arm 78.6 bolt,L W fixed post,6.73,0
+-3,7.9,L arm 78.6 lock,L W fixed post,4.85384,0
+-3,7.9,L flat follower,L W tie,2.67226,0
+-3,7.9,L hex follower,L W tie,2.7328,0
+-3,7.9,L hex follower,L return stay,1.525,0
+-3,7.9,L hex follower,L taut loop,0.0,1.45545
+-3,7.9,L arm end bolt,L W tie,4.16778,0
+-3,7.9,L taut loop,L W eye pin,2.40177,0
+-3,7.9,L taut loop,L hex follower,0.0,1.45545
+-3,7.9,R foot 275-1024 84.95,R W fixed heel screw 97.65,2.9575,0
+-3,7.9,R foot 275-1024 84.95,R W fixed heel nut 97.65,1.43532,0
+-3,7.9,R 0 return button 276-4992,R W stock 276-2288,2.66562,0
+-3,7.9,R 0 return lock 275-1026,R W stock 276-2288,2.31142,0
+-3,7.9,R 1 return button 276-4992,R W stock 276-2288,14.01224,0
+-3,7.9,R 1 return lock 275-1026,R W stock 276-2288,14.53173,0
+-3,7.9,R return stay,R W fixed heel screw 97.65,3.33108,0
+-3,7.9,R return stay,R W fixed heel nut 97.65,2.30601,0
+-3,7.9,R return stay,R hex follower,7.525,0
+-3,7.9,R arm 78.6 bolt,R W fixed post,6.73,0
+-3,7.9,R arm 78.6 lock,R W fixed post,4.85384,0
+-3,7.9,R hex follower,R return stay,7.525,0
+-3,7.9,R hex follower,R taut loop,2.211,0
+-3,7.9,R taut loop,R hex follower,2.211,0
+-3,7.9,hanger 78.6 bolt,R W fixed post,6.73,0
+-3,7.9,hanger 78.6 lock,R W fixed post,4.85384,0
+0,7.9,L keeper 26,L slotted channel,12.31227,0
+0,7.9,R keeper 26,R slotted channel,12.31227,0
+0,7.9,R U tongue,R U track,2.34467,0
+0,7.9,R U tongue,R slotted channel,11.1252,0
+0,7.9,R U post screw 5,R U track,3.64872,0
+0,7.9,R U post screw 5,R U limit screw 1,1.25707,0
+0,7.9,R U post screw 5,R slotted channel,7.51167,0
+0,7.9,L U tongue,L U track,2.34467,0
+0,7.9,L U tongue,L slotted channel,11.1252,0
+0,7.9,L U post screw 5,L U track,3.64872,0
+0,7.9,L U post screw 5,L U limit screw 1,1.25707,0
+0,7.9,L U post screw 5,L slotted channel,7.51167,0
+0,7.9,L 0 return button 276-4992,V4 barrel,8.7281,0
+0,7.9,L 0 return lock 275-1026,V4 barrel,7.38068,0
+0,7.9,L 0 return lock 275-1026,L W stock 276-2288,3.79532,0
+0,7.9,L 1 return lock 275-1026,L W stock 276-2288,14.8578,0
+0,7.9,L return stay,L W eye pin,5.19101,0
+0,7.9,L return stay,L W eye lock,3.08264,0
+0,7.9,L return stay,L hex follower,4.525,0
+0,7.9,L arm 65.9 bolt,L W tie,4.27038,0
+0,7.9,L arm 65.9 lock,L W tie,2.61974,0
+0,7.9,L arm 78.6 bolt,L W fixed post,6.73,0
+0,7.9,L arm 78.6 lock,L W fixed post,4.85384,0
+0,7.9,L flat follower,L W tie,2.67226,0
+0,7.9,L hex follower,L W tie,2.7328,0
+0,7.9,L hex follower,L return stay,4.525,0
+0,7.9,L hex follower,L taut loop,0.0,2.06359
+0,7.9,L arm end bolt,L W tie,4.16778,0
+0,7.9,L taut loop,L W eye pin,4.80442,0
+0,7.9,L taut loop,L hex follower,0.0,2.06359
+0,7.9,R 0 return lock 275-1026,R W stock 276-2288,3.79532,0
+0,7.9,R 1 return lock 275-1026,R W stock 276-2288,14.8578,0
+0,7.9,R return stay,R hex follower,4.525,0
+0,7.9,R arm 78.6 bolt,R W fixed post,6.73,0
+0,7.9,R arm 78.6 lock,R W fixed post,4.85384,0
+0,7.9,R hex follower,R return stay,4.525,0
+0,7.9,R hex follower,R taut loop,0.0,2.06359
+0,7.9,R taut loop,R hex follower,0.0,2.06359
+0,7.9,hanger 78.6 bolt,R W fixed post,6.73,0
+0,7.9,hanger 78.6 lock,R W fixed post,4.85384,0
+3,0,L foot 275-1024 84.95,L W fixed heel screw 97.65,2.9575,0
+3,0,L foot 275-1024 84.95,L W fixed heel nut 97.65,1.43532,0
+3,0,L 0 return button 276-4992,L W stock 276-2288,1.61812,0
+3,0,L 0 return lock 275-1026,L W stock 276-2288,2.3114,0
+3,0,L 1 return button 276-4992,L W stock 276-2288,13.8376,0
+3,0,L 1 return lock 275-1026,L W stock 276-2288,14.5314,0
+3,0,L return stay,L W fixed heel screw 97.65,3.33108,0
+3,0,L return stay,L W fixed heel nut 97.65,2.30601,0
+3,0,R 0 return button 276-4992,R W stock 276-2288,1.63232,0
+3,0,R 0 return lock 275-1026,R W stock 276-2288,2.3114,0
+3,0,R 1 return button 276-4992,R W stock 276-2288,13.84097,0
+3,0,R 1 return lock 275-1026,R W stock 276-2288,14.5314,0
+3,0,R return stay,R hex follower,9.425,0
+3,0,R hex follower,R return stay,9.425,0
+-3,0,L 0 return button 276-4992,L W stock 276-2288,1.63232,0
+-3,0,L 0 return lock 275-1026,L W stock 276-2288,2.3114,0
+-3,0,L 1 return button 276-4992,L W stock 276-2288,13.84097,0
+-3,0,L 1 return lock 275-1026,L W stock 276-2288,14.5314,0
+-3,0,L return stay,L hex follower,9.425,0
+-3,0,L hex follower,L return stay,9.425,0
+-3,0,R foot 275-1024 84.95,R W fixed heel screw 97.65,2.9575,0
+-3,0,R foot 275-1024 84.95,R W fixed heel nut 97.65,1.43532,0
+-3,0,R 0 return button 276-4992,R W stock 276-2288,1.61812,0
+-3,0,R 0 return lock 275-1026,R W stock 276-2288,2.3114,0
+-3,0,R 1 return button 276-4992,R W stock 276-2288,13.8376,0
+-3,0,R 1 return lock 275-1026,R W stock 276-2288,14.5314,0
+-3,0,R return stay,R W fixed heel screw 97.65,3.33108,0
+-3,0,R return stay,R W fixed heel nut 97.65,2.30601,0
+0,4,L keeper 26,L slotted channel,12.31227,0
+0,4,R keeper 26,R slotted channel,12.31227,0
+0,4,R U tongue,R U track,2.34467,0
+0,4,R U tongue,R slotted channel,11.14387,0
+0,4,R U post screw 5,R U track,3.64872,0
+0,4,R U post screw 5,R U limit screw 1,1.25707,0
+0,4,R U post screw 5,R slotted channel,7.51167,0
+0,4,L U tongue,L U track,2.34467,0
+0,4,L U tongue,L slotted channel,11.14387,0
+0,4,L U post screw 5,L U track,3.64872,0
+0,4,L U post screw 5,L U limit screw 1,1.25707,0
+0,4,L U post screw 5,L slotted channel,7.51167,0
+0,4,L 0 return button 276-4992,L W stock 276-2288,2.0253,0
+0,4,L 0 return lock 275-1026,L W stock 276-2288,2.3114,0
+0,4,L 1 return button 276-4992,L W stock 276-2288,13.89904,0
+0,4,L 1 return lock 275-1026,L W stock 276-2288,14.5314,0
+0,4,L return stay,L hex follower,8.425,0
+0,4,L arm 65.9 bolt,L W tie,4.1599,0
+0,4,L arm 65.9 lock,L W tie,2.4355,0
+0,4,L flat follower,L W tie,2.67226,0
+0,4,L hex follower,L W tie,2.74686,0
+0,4,L hex follower,L return stay,8.425,0
+0,4,L arm end bolt,L W tie,4.17606,0
+0,4,R 0 return button 276-4992,R W stock 276-2288,2.0253,0
+0,4,R 0 return lock 275-1026,R W stock 276-2288,2.3114,0
+0,4,R 1 return button 276-4992,R W stock 276-2288,13.89904,0
+0,4,R 1 return lock 275-1026,R W stock 276-2288,14.5314,0
+0,4,R return stay,R hex follower,8.425,0
+0,4,R flat follower,V4 barrel,7.20505,0
+0,4,R hex follower,R return stay,8.425,0
+0,4,R arm end bolt,V4 barrel,8.21963,0

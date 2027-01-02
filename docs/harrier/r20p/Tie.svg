@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="108mm" viewBox="0 0 180 108">
+<rect width="180" height="108" fill="white"/><g font-family="Arial" fill="#18354c" font-size="3.6">
+<text x="9" y="10" font-weight="bold" font-size="5">HARRIER R20P   /   STOP FRAME   •   ACTUAL SIZE</text>
+<text x="9" y="17">Print at 100%   •   mm   •   Paper gauge for the bench only</text>
+<g stroke="#18354c" stroke-width=".18"><rect x="12" y="28" width="12.7" height="38.1" fill="#9fe2da"/>
+<path fill="white" d="M16.0386 32.0386h4.6228v4.6228h-4.6228Z M16.0386 44.7386h4.6228v4.6228h-4.6228Z M16.0386 57.4386h4.6228v4.6228h-4.6228Z"/>
+<path d="M30 34.35h4v25.4h-4m2 0v-25.4" fill="none"/>
+<rect x="53" y="31.175" width="101.6" height="6.35" fill="#f8bc49"/><rect x="53" y="56.575" width="101.6" height="6.35" fill="#f8bc49"/>
+<rect x="51.8316" y="28" width="1.1684" height="38.1" fill="#189688"/><rect x="154.6" y="27" width="1.4224" height="40" fill="#18354c"/>
+<path d="M49.62 34.35h11.735m-11.735 25.4h11.735M158.232 34.35h-11.735m11.735 25.4h-11.735" stroke-width=".6" stroke-dasharray="1,1"/>
+<path d="M10 92v6m0-3h50m0-3v6"/></g>
+<text x="35" y="48">25.4</text><text x="9" y="73">Tie • 38.1 × 12.7</text><text x="54" y="25">Tip</text><text x="144" y="25">Right post</text>
+<text x="65" y="45">Two 101.6 mm standoffs   •   #8-32</text><text x="65" y="51">Leave the middle hole open</text>
+<text x="51" y="73">Two screws from each end   •   9.525 mm under head</text>
+<text x="9" y="83">Use holes 1 and 3. Keep all square holes closed. Remove burrs. Inspect actual thread depth.</text>
+<text x="66" y="96">50 mm reference   •   Verify with ruler before using</text></g></svg>

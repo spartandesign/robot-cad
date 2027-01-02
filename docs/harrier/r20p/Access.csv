@@ -1,0 +1,13 @@
+Mount,Float,Each open,Tool diameter mm,Tool length mm,Closest local part,Gap mm
+P stop 276-4991 lower tip,0,0,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 lower tip,3,7.9,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 lower tip,-3,7.9,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 lower root,0,0,6,50,R W fixed post,2.2098
+P stop 276-4991 lower root,3,7.9,6,50,R W fixed post,2.2098
+P stop 276-4991 lower root,-3,7.9,6,50,R W fixed post,2.2098
+P stop 276-4991 upper tip,0,0,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 upper tip,3,7.9,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 upper tip,-3,7.9,6,50,P stop tie 275-1141,2.2098
+P stop 276-4991 upper root,0,0,6,50,R W fixed post,2.2098
+P stop 276-4991 upper root,3,7.9,6,50,R W fixed post,2.2098
+P stop 276-4991 upper root,-3,7.9,6,50,R W fixed post,2.2098

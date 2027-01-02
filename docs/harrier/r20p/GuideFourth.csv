@@ -1,0 +1,17 @@
+Guide,Post,At pose mm,Index at alignment mm,Aligned clearance mm,Overlap mm3
+L guide 343 O relief,L 0 275-1066 flange,119.84903,126.8724,1.7624,0.0
+L guide 343 O relief,L 0 return button 276-4992,122.22451,126.8724,1.9276,0.0
+L guide 343 O relief,L 1 275-1066 flange,170.62777,76.0724,1.7624,0.0
+L guide 343 O relief,L 1 return button 276-4992,173.00709,76.0724,1.9276,0.0
+L guide 388 O relief,L 0 275-1066 flange,74.89197,171.8724,1.7624,0.0
+L guide 388 O relief,L 0 return button 276-4992,77.25906,171.8724,1.9276,0.0
+L guide 388 O relief,L 1 275-1066 flange,125.64574,121.0724,1.7624,0.0
+L guide 388 O relief,L 1 return button 276-4992,128.02182,121.0724,1.9276,0.0
+R guide 343 O relief,R 0 275-1066 flange,119.84903,126.8724,1.7624,0.0
+R guide 343 O relief,R 0 return button 276-4992,122.22451,126.8724,1.9276,0.0
+R guide 343 O relief,R 1 275-1066 flange,170.62777,76.0724,1.7624,0.0
+R guide 343 O relief,R 1 return button 276-4992,173.00709,76.0724,1.9276,0.0
+R guide 388 O relief,R 0 275-1066 flange,74.89197,171.8724,1.7624,0.0
+R guide 388 O relief,R 0 return button 276-4992,77.25906,171.8724,1.9276,0.0
+R guide 388 O relief,R 1 275-1066 flange,125.64574,121.0724,1.7624,0.0
+R guide 388 O relief,R 1 return button 276-4992,128.02182,121.0724,1.9276,0.0

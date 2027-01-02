@@ -1,0 +1,5 @@
+ID,Station,Shape,Volume mm3,Illustrative weight each g,Cup gap,Pin gap,Folded axle gap,Axle gap after 85 deg pose,Notes
+R020,guard,round,687.355,1.86,7.4883,7.4403,,,Simplified through bore. No credit for thread depth.
+R081,guard,hex,811.222,2.19,6.9971,6.9491,,,Simplified through bore. No credit for thread depth.
+R086,stop,hex,2163.258,5.84,,,5.3048,34.4035,Simplified through bore. No credit for thread depth.
+R089,stop,round,1832.947,4.95,,,5.796,34.6132,Simplified through bore. No credit for thread depth.

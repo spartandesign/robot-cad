@@ -1,0 +1,17 @@
+Pose,Screw,Shaft length,Diameter,Other bounding box,Gap mm,Result
+Start,P stop 276-4991 lower tip,25,6,P stop tie 275-1141,2.2098,Screen clear
+Start,P stop 276-4991 lower tip,50,6,P stop tie 275-1141,2.2098,Screen clear
+Start,P stop 276-4991 lower root,25,6,R W fixed post,2.2098,Screen clear
+Start,P stop 276-4991 lower root,50,6,R W fixed post,2.2098,Screen clear
+Start,P stop 276-4991 upper tip,25,6,P stop tie 275-1141,2.2098,Screen clear
+Start,P stop 276-4991 upper tip,50,6,P stop tie 275-1141,2.2098,Screen clear
+Start,P stop 276-4991 upper root,25,6,R W fixed post,2.2098,Screen clear
+Start,P stop 276-4991 upper root,50,6,R W fixed post,2.2098,Screen clear
+Fourth,P stop 276-4991 lower tip,25,6,P stop tie 275-1141,2.2098,Screen clear
+Fourth,P stop 276-4991 lower tip,50,6,P stop tie 275-1141,2.2098,Screen clear
+Fourth,P stop 276-4991 lower root,25,6,R W fixed post,2.2098,Screen clear
+Fourth,P stop 276-4991 lower root,50,6,R W fixed post,2.2098,Screen clear
+Fourth,P stop 276-4991 upper tip,25,6,P stop tie 275-1141,2.2098,Screen clear
+Fourth,P stop 276-4991 upper tip,50,6,P stop tie 275-1141,2.2098,Screen clear
+Fourth,P stop 276-4991 upper root,25,6,R W fixed post,2.2098,Screen clear
+Fourth,P stop 276-4991 upper root,50,6,R W fixed post,2.2098,Screen clear

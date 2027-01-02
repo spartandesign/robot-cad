@@ -1,0 +1,27 @@
+﻿Y min mm,Y max mm,Span mm,Component,Model ID,Fit note
+-146.0,-126.5,19.5,L swing cheek integral 14 throw,399,End support envelope
+-134.0,152.0,286.0,cross axle 286mm cut,387,Axis reference
+-125.302,-118.698,6.604,cross stop collar,391,Check end play
+-85.102,-78.498,6.604,L shaft collar 81.8,360,Check end play
+-78.35,-65.65,12.7,L Flex 217-6350 72,719,Check end play
+-78.25,-65.75,12.5,L hex insert 72,721,Nested in Flex Wheel
+-65.6,-54.4,11.2,L sleeve 54.35,363,Check end play
+-54.35,-41.65,12.7,L Flex 217-6350 48,715,Check end play
+-54.25,-41.75,12.5,L hex insert 48,717,Nested in Flex Wheel
+-41.6,-24.4,17.2,L sleeve 24.35,362,Check end play
+-24.35,-11.65,12.7,L Flex 217-6350 18,711,Check end play
+-24.25,-11.75,12.5,L hex insert 18,713,Nested in Flex Wheel
+-11.6,-6.4,5.2,L sleeve 6.35,361,Check end play
+-6.35,6.35,12.7,crown 276-1499,386,Check end play
+6.4,11.6,5.2,R sleeve 6.35,383,Check end play
+11.65,24.35,12.7,R Flex 217-6350 18,712,Check end play
+11.75,24.25,12.5,R hex insert 18,714,Nested in Flex Wheel
+24.4,41.6,17.2,R sleeve 24.35,384,Check end play
+41.65,54.35,12.7,R Flex 217-6350 48,716,Check end play
+41.75,54.25,12.5,R hex insert 48,718,Nested in Flex Wheel
+54.4,65.6,11.2,R sleeve 54.35,385,Check end play
+65.65,78.35,12.7,R Flex 217-6350 72,720,Check end play
+65.75,78.25,12.5,R hex insert 72,722,Nested in Flex Wheel
+78.498,85.102,6.604,R shaft collar 81.8,382,Check end play
+126.5,146.0,19.5,R bias crank,404,End support envelope
+131.5,195.875,64.375,cross V5 276-4842,388,Confirm shaft drive engagement

@@ -1,0 +1,29 @@
+Field,Feature,Gap,Overlap mm3
+Pin 4,L U tongue,3.18122,0
+Pin 4,L O center 275-1066-001,3.65787,0
+Pin 4,L O screw 276-4991,4.09949,0
+Pin 4,L O nut 275-1026,7.10726,0
+Pin 4,L O guard 275-1017 26,6.94916,0
+Pin 4,L O guard 275-1017 -26,6.94912,0
+Pin 4,L passive Pin seat,11.34549,0
+Pin 4,R U tongue,5.96146,0
+Pin 4,R O center 275-1066-001,5.91366,0
+Pin 4,R O screw 276-4991,7.12444,0
+Pin 4,R O nut 275-1026,9.09528,0
+Pin 4,R O guard 275-1017 26,6.94916,0
+Pin 4,R O guard 275-1017 -26,6.94912,0
+Pin 4,R passive Pin seat,14.74754,0
+Cup 4,L U tongue,1.01037,0
+Cup 4,L O center 275-1066-001,0.85845,0
+Cup 4,L O screw 276-4991,2.17335,0
+Cup 4,L O nut 275-1026,3.58361,0
+Cup 4,L O guard 275-1017 26,6.99716,0
+Cup 4,L O guard 275-1017 -26,6.99712,0
+Cup 4,L passive Pin seat,31.34555,0
+Cup 4,R U tongue,1.01037,0
+Cup 4,R O center 275-1066-001,0.85845,0
+Cup 4,R O screw 276-4991,2.17335,0
+Cup 4,R O nut 275-1026,3.27078,0
+Cup 4,R O guard 275-1017 26,6.99716,0
+Cup 4,R O guard 275-1017 -26,6.99712,0
+Cup 4,R passive Pin seat,31.34555,0
