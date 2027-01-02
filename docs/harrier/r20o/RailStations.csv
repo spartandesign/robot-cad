@@ -1,0 +1,39 @@
+Index from Cup CL,X at start,Pose,Candidates excluding existing tracks and trucks,First 6 bounding boxes
+-5,129.5,Start,6,L swing cheek integral 14 throw / R bias crank / R side bracket / L side bracket / V4 service A / V4 service B
+-5,-181.5,Fourth,0,
+-4,142.2,Start,4,L swing cheek integral 14 throw / R bias crank / V4 service A / V4 service B
+-4,-168.8,Fourth,2,Pin 4 / Cup 4
+-3,154.9,Start,6,L swing cheek integral 14 throw / R bias crank / R O lower 276-4991 -26 / L O lower 276-4991 -26 / V4 service A / V4 service B
+-3,-156.1,Fourth,4,Pin 4 / Cup 4 / R O lower 276-4991 -26 / L O lower 276-4991 -26
+-2,167.6,Start,6,L swing cheek integral 14 throw / R bias crank / R O lower 276-4991 -26 / L O lower 276-4991 -26 / V4 service A / V4 service B
+-2,-143.4,Fourth,4,Pin 4 / Cup 4 / R O lower 276-4991 -26 / L O lower 276-4991 -26
+-1,180.3,Start,13,L swing cheek integral 14 throw / R bias crank / P P17 folded stay / R O lower 276-4991 -26 / L O lower 276-4991 -26 / V4 service A
+-1,-130.7,Fourth,10,Pin 4 / Cup 4 / R O lower 276-4991 -26 / L O lower 276-4991 -26 / L O center 275-1066-001 / L O screw 276-4991
+0,193.0,Start,10,rotor / P P17 folded stay / V4 service A / V4 service B / L O center 275-1066-001 / L O screw 276-4991
+0,-118.0,Fourth,10,Pin 4 / Cup 4 / V4 service A / V4 service B / L O center 275-1066-001 / L O screw 276-4991
+1,205.7,Start,30,rotor / P P17 folded stay / R U truck screw 6 / R O lower 276-4991 26 / R U stop 1 / R U limit screw 1
+1,-105.3,Fourth,30,Pin 4 / Cup 4 / R U truck screw 6 / R O lower 276-4991 26 / R U stop 1 / R U limit screw 1
+2,218.4,Start,30,rotor / P P17 folded stay / R U truck screw 6 / R O lower 276-4991 26 / R U stop 1 / R U limit screw 1
+2,-92.6,Fourth,30,Pin 4 / Cup 4 / R U truck screw 6 / R O lower 276-4991 26 / R U stop 1 / R U limit screw 1
+3,231.1,Start,51,L index rail / R index rail / L lower bridge / R lower bridge / P equalizer / P P17 folded stay
+3,-79.9,Fourth,52,L corner knee / R corner knee / Pin 4 / Cup 4 / L index rail / R index rail
+4,243.8,Start,47,G bracket hub shoe / L rack link / R rack link / L index rail / R index rail / L lower bridge
+4,-67.2,Fourth,47,L slide block / R slide block / L guide 388 O relief / R guide 388 O relief / L corner knee / R corner knee
+5,256.5,Start,36,L return bank / R return bank / G bracket hub shoe / L rack v2 layout 0 / R rack v2 layout 0 / L backbone
+5,-54.5,Fourth,50,L slide block / R slide block / L guide 388 O relief / R guide 388 O relief / L bearing cheek / R bearing cheek
+6,269.2,Start,21,R vertical way / L vertical way / R way end 122 / L way end 122 / L return bank / R return bank
+6,-41.80000000000001,Fourth,30,L slide block / R slide block / L guide 388 O relief / R guide 388 O relief / L bearing cheek / R bearing cheek
+7,281.9,Start,9,R vertical way / L vertical way / R way end 122 / L way end 122 / G bracket hub shoe / L rack v2 layout 0
+7,-29.10000000000001,Fourth,22,L slide block / R slide block / L guide 388 O relief / R guide 388 O relief / L bearing cheek / R bearing cheek
+8,294.6,Start,6,R vertical way / L vertical way / R way end 122 / L way end 122 / V4 service A / V4 service B
+8,-16.400000000000006,Fourth,8,L bearing cheek / R bearing cheek / L motor face / ratchet 24 / pawl / release link
+9,307.3,Start,2,V4 service A / V4 service B
+9,-3.700000000000003,Fourth,9,L motor face / ratchet 24 / pawl / pawl pin / L pawl mount / R pawl mount
+10,320.0,Start,2,V4 service A / V4 service B
+10,9.0,Fourth,7,L motor face / pawl / pawl pin / L pawl mount / R pawl mount / V4 service A
+11,332.7,Start,3,P19 GPS 276-7405 / V4 service A / V4 service B
+11,21.69999999999999,Fourth,2,V4 service A / V4 service B
+12,345.4,Start,4,V31 306 spine / P19 GPS 276-7405 / V4 service A / V4 service B
+12,34.39999999999998,Fourth,2,V4 service A / V4 service B
+13,358.1,Start,4,V31 306 spine / P19 GPS 276-7405 / V4 service A / V4 service B
+13,47.099999999999994,Fourth,2,V4 service A / V4 service B

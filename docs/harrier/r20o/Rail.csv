@@ -1,0 +1,16 @@
+Configuration,Element,Min distance mm,Overlap mm3
+Factory length at original station,Cup 4,0.0,263.4632
+Factory length at original station,Pin 4,0.0,163.2219
+Factory length at original station,R O center 275-1066-001,8.68813,0
+Factory length at original station,R U post screw 5,0.0,9.65434
+Factory length at original station,R U runner,0.92229,0
+Right original straight segment,Cup 4,7.42131,0
+Right original straight segment,Pin 4,9.73814,0
+Right original straight segment,R O center 275-1066-001,9.82408,0
+Right original straight segment,R U post screw 5,3.64872,0
+Right original straight segment,R U runner,1.68439,0
+Left original straight segment,Cup 4,7.42131,0
+Left original straight segment,Pin 4,9.50736,0
+Left original straight segment,R O center 275-1066-001,79.60184,0
+Left original straight segment,R U post screw 5,80.82482,0
+Left original straight segment,R U runner,74.669,0

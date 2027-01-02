@@ -1,0 +1,23 @@
+Offset,Spread,First,Second,Gap,Volume
+0,0,O gate 338.4276 bolt,R W fixed post,0.2,0
+0,0,O gate 338.4276 bolt,O gate 338.4276 lock,0.08,0
+0,0,O gate 338.4276 bolt,O interlock shoe,0.0,0.0
+0,0,O gate 338.4276 lock,R W fixed post,0.0,0.0
+0,0,O gate 338.4276 lock,O gate 338.4276 bolt,0.08,0
+0,0,O gate 338.4276 lock,O interlock shoe,1.4224,0
+0,0,O gate 351.1276 bolt,R W fixed post,0.2,0
+0,0,O gate 351.1276 bolt,O gate 351.1276 lock,0.08,0
+0,0,O gate 351.1276 bolt,O interlock shoe,0.0,0.0
+0,0,O gate 351.1276 lock,R W fixed post,0.0,0.0
+0,0,O gate 351.1276 lock,O gate 351.1276 bolt,0.08,0
+0,0,O gate 351.1276 lock,O interlock shoe,1.4224,0
+0,0,O interlock shoe,R W fixed post,0.0,0.0
+0,0,O interlock shoe,O gate 338.4276 bolt,0.0,0.0
+0,0,O interlock shoe,O gate 338.4276 lock,1.4224,0
+0,0,O interlock shoe,O gate 351.1276 bolt,0.0,0.0
+0,0,O interlock shoe,O gate 351.1276 lock,1.4224,0
+0,0,O interlock shoe,witness hanger,14.94317,0
+3,7.9,O interlock shoe,witness hanger,8.5093,0
+-3,7.9,O interlock shoe,witness hanger,8.5093,0
+0,7.9,O interlock shoe,witness hanger,8.5093,0
+0,4,O interlock shoe,witness hanger,11.45854,0

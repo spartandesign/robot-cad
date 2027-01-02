@@ -1,0 +1,5 @@
+File,Bytes,SHA256,Local solid count,Evidence
+Harrier R20O.1 Bench.step,20370862,981629a4afba77387ab916e266b93087d19ba24c54a470427cf981b142ce4b82,244,STEP geometry read locally before changing product label only
+Harrier R20O.1 Carriage.step,19928521,b48137cb3460f3920c3bb06da0a134ff332e46ace985ff46ac121bc8b38dec4e,208,STEP geometry read locally before changing product label only
+Harrier R20O.1 Fourth.step,174836805,c04fa909c9780eab9c602f876c1348ce99b1f45619eab37edc3b91cacbac77fc,1949,STEP geometry read locally before changing product label only
+Harrier R20O.1 Start.step,114810025,06ba15d4d73445bfbde01368458b32304af5bb45a223481fb689b70b8f0f9bee,1930,STEP geometry read locally before changing product label only

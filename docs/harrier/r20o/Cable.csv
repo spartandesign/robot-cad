@@ -1,0 +1,19 @@
+Pose,Sweep envelope,Loop,Min gap mm,Shift Y mm
+Fourth,stop,traverse 0,21.7222,0
+Fourth,stop,traverse 0,21.81408,2
+Fourth,bolts,traverse 0,15.70391,0
+Fourth,bolts,traverse 0,16.7515,2
+Fourth,stop,traverse 1,54.51471,0
+Fourth,stop,traverse 1,56.35472,2
+Fourth,bolts,traverse 1,59.13216,0
+Fourth,bolts,traverse 1,61.07874,2
+Fourth,stop,traverse 2,7.43803,0
+Fourth,stop,traverse 2,9.03855,2
+Fourth,bolts,traverse 2,10.08691,0
+Fourth,bolts,traverse 2,11.95764,2
+Start,stop,traverse 0,126.03488,0
+Start,stop,traverse 0,126.09686,2
+Start,stop,traverse 1,136.46326,0
+Start,stop,traverse 1,137.23552,2
+Start,stop,traverse 2,127.50068,0
+Start,stop,traverse 2,127.56196,2
