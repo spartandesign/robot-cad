@@ -1,0 +1,29 @@
+Part,Other,Gap mm,Overlap mm3
+L R235 1 x 6.35,crown 276-1499,0.05,0
+L R235 1 x 6.35,cross axle 286mm cut,0.21873,0
+L R235 1 x 6.35,L Flex 217-6350 19.15,0.05,0
+L R235 1 x 6.35,L hex insert 19.15,0.15,0
+L R235 2 x 12.7,cross axle 286mm cut,0.21873,0
+L R235 2 x 12.7,L Flex 217-6350 19.15,0.05,0
+L R235 2 x 12.7,L hex insert 19.15,0.15,0
+L R235 2 x 12.7,L Flex 217-6350 44.65,0.05,0
+L R235 2 x 12.7,L hex insert 44.65,0.15,0
+L R235 3 x 12.7,cross axle 286mm cut,0.21873,0
+L R235 3 x 12.7,L Flex 217-6350 44.65,0.05,0
+L R235 3 x 12.7,L hex insert 44.65,0.15,0
+L R235 3 x 12.7,L Flex 217-6350 70.15,0.05,0
+L R235 3 x 12.7,L hex insert 70.15,0.15,0
+R R235 1 x 6.35,crown 276-1499,0.05,0
+R R235 1 x 6.35,cross axle 286mm cut,0.21873,0
+R R235 1 x 6.35,R Flex 217-6350 19.15,0.05,0
+R R235 1 x 6.35,R hex insert 19.15,0.15,0
+R R235 2 x 12.7,cross axle 286mm cut,0.21873,0
+R R235 2 x 12.7,R Flex 217-6350 19.15,0.05,0
+R R235 2 x 12.7,R hex insert 19.15,0.15,0
+R R235 2 x 12.7,R Flex 217-6350 44.65,0.05,0
+R R235 2 x 12.7,R hex insert 44.65,0.15,0
+R R235 3 x 12.7,cross axle 286mm cut,0.21873,0
+R R235 3 x 12.7,R Flex 217-6350 44.65,0.05,0
+R R235 3 x 12.7,R hex insert 44.65,0.15,0
+R R235 3 x 12.7,R Flex 217-6350 70.15,0.05,0
+R R235 3 x 12.7,R hex insert 70.15,0.15,0

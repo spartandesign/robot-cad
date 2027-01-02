@@ -1,0 +1,74 @@
+﻿Degrees,Offset,First hit,Ray mm,Approx lower,Approx upper,Near window
+0,0,R reflector,50.33,35.33,65.33,Possible
+0,-3,R reflector,50.33,35.33,65.33,Possible
+0,3,R reflector,50.33,35.33,65.33,Possible
+2,0,R reflector,53.034,38.034,68.034,Possible
+2,-3,R reflector,53.034,38.034,68.034,Possible
+2,3,R reflector,53.034,38.034,68.034,Possible
+4,0,R reflector,55.732,40.732,70.732,Possible
+4,-3,R reflector,55.732,40.732,70.732,Possible
+4,3,R reflector,55.732,40.732,70.732,Possible
+6,0,R reflector,58.429,43.429,73.429,Possible
+6,-3,R reflector,58.429,43.429,73.429,Possible
+6,3,R reflector,58.429,43.429,73.429,Possible
+8,0,R reflector,61.133,46.133,76.133,Possible
+8,-3,R reflector,61.133,46.133,76.133,Possible
+8,3,R reflector,61.133,46.133,76.133,Possible
+10,0,R reflector,63.849,48.849,78.849,Possible
+10,-3,R reflector,63.849,48.849,78.849,Possible
+10,3,R reflector,63.849,48.849,78.849,Possible
+12,0,R reflector,66.585,51.585,81.585,Possible
+12,-3,R reflector,66.585,51.585,81.585,Possible
+12,3,R reflector,66.585,51.585,81.585,Possible
+14,0,R reflector,69.348,54.348,84.348,Possible
+14,-3,R reflector,69.348,54.348,84.348,Possible
+14,3,R reflector,69.348,54.348,84.348,Possible
+16,0,R reflector,72.145,57.145,87.145,Possible
+16,-3,R reflector,72.145,57.145,87.145,Possible
+16,3,R reflector,72.145,57.145,87.145,Possible
+18,0,R reflector,74.985,59.985,89.985,Possible
+18,-3,R reflector,74.985,59.985,89.985,Possible
+18,3,R reflector,74.985,59.985,89.985,Possible
+20,0,R reflector,77.875,62.875,92.875,Possible
+20,-3,R reflector,77.875,62.875,92.875,Possible
+20,3,R reflector,77.875,62.875,92.875,Possible
+22,0,R reflector,80.825,65.825,95.825,Possible
+22,-3,R reflector,80.825,65.825,95.825,Possible
+22,3,R reflector,80.825,65.825,95.825,Possible
+24,0,R reflector,83.845,68.845,98.845,Outside
+24,-3,R reflector,83.845,68.845,98.845,Outside
+24,3,R reflector,83.845,68.845,98.845,Outside
+26,0,R reflector,86.945,71.945,101.945,Outside
+26,-3,R reflector,86.945,71.945,101.945,Outside
+26,3,R reflector,86.945,71.945,101.945,Outside
+28,0,R reflector,90.136,75.136,105.136,Outside
+28,-3,R target bolt 00,89.041,74.041,104.041,Outside
+28,3,R target bolt 01,89.504,74.504,104.504,Outside
+30,0,R reflector,93.433,78.433,108.433,Outside
+30,-3,R target bolt 00,90.906,75.906,105.906,Outside
+30,3,R target bolt 01,90.952,75.952,105.952,Outside
+32,0,R reflector,96.85,81.85,111.85,Outside
+32,-3,R target bolt 00,94.255,79.255,109.255,Outside
+32,3,R target bolt 01,94.255,79.255,109.255,Outside
+34,0,R reflector,100.402,85.402,115.402,Outside
+34,-3,R target bolt 00,97.748,82.748,112.748,Outside
+34,3,R target bolt 01,97.748,82.748,112.748,Outside
+36,0,R reflector,104.109,89.109,119.109,Outside
+36,-3,R target bolt 00,101.39,86.39,116.39,Outside
+36,3,R target bolt 01,101.409,86.409,116.409,Outside
+38,0,R reflector,107.992,92.992,122.992,Outside
+38,-3,R reflector,107.992,92.992,122.992,Outside
+38,3,R reflector,107.992,92.992,122.992,Outside
+40,0,arm,113.6,98.6,128.6,Outside
+42,0,arm,117.958,102.958,132.958,Outside
+44,0,arm,122.582,107.582,137.582,Outside
+46,0,arm,127.511,112.511,142.511,Outside
+48,0,arm,132.792,117.792,147.792,Outside
+50,0,arm,138.48,123.48,153.48,Outside
+52,0,arm,144.643,129.643,159.643,Outside
+54,0,arm,151.361,136.361,166.361,Outside
+56,0,arm,158.736,143.736,173.736,Outside
+58,0,arm,166.893,151.893,181.893,Outside
+60,0,arm,175.992,160.992,190.992,Outside
+62,0,arm,186.236,171.236,201.236,Outside
+64,0,arm,197.892,182.892,212.892,Outside

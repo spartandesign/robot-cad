@@ -1,0 +1,11 @@
+﻿Reference,Supplier,Part,SKU,R20R quantity,Status,Use
+R128,VEX Robotics,5x25 Steel Plate (4-pack),275-1140,2 offcuts,Verify,2 by 2 holes per target plate. Gauge 1.1684 mm assumed. Use scrap from the existing sensor plate stock.
+R028,RoboSource,"Color Coded Star Drive Screws, 8-32 x 1.250"", 100 pack, Pink",33-38,4,Check R22,Pink #8-32 x 1.25 inch. Confirm head and usable thread before mounting.
+R101,VEX Robotics,Distance Sensor,276-4852,reuse 1,Retain,Upward facing P16. Do not count twice.
+R094,VEX Robotics,Limit Switch (2-pack),276-2174,0,Alternate,"If range is unreliable, prototype a lever input after ADI reallocation."
+R245,Amazon,Alliance Rubber 96645 Advantage Rubber Bands Size #64,,TBD,Hold,"No band count until force, size and extension are validated."
+R240,RoboSource,"Polycarbonate Sheet 12"" x 24"" x 0.0625"" (1/16"")",21-01,0,Excluded,1/16 inch stock is not the fixture window. No impact rating established.
+R130,RoboSource,"Smoke Gray Polycarbonate Sheet 12"" x 24"" x 0.0625"" (1/16""), 3 Pack",21-13,0,Excluded,Smoke plate reduces visibility. No containment credit.
+R252,RoboSource,"Thin polycarbonate sheet 12"" x 24"" x 0.03""",21-04,0,Excluded,Thin sheet not selected for the fixture.
+VEX,VEX,Locknut #8-32,275-1026,4 additional,Check,5.5 mm high envelope. Verify actual hardware.
+Lug,VEX candidate,1.575 mm aluminum offcut,TBD,2 replacement,Hold,Small bearing land and edge distance need a supported prototype. No approved stock match.

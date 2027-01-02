@@ -1,0 +1,11 @@
+Component,Volume mm3,Estimated mass g at 7.85 g per cc,Extra torque Nm deployed
+R reflector,653.9288,5.1333,0.003923
+R keeper,653.9288,5.1333,0.003923
+R target bolt 00,524.3047,4.1158,0.003402
+R target lock 00,226.7437,1.7799,0.001471
+R target bolt 01,524.3047,4.1158,0.003402
+R target lock 01,226.7437,1.7799,0.001471
+R target bolt 10,524.3047,4.1158,0.002889
+R target lock 10,226.7437,1.7799,0.001249
+R target bolt 11,524.3047,4.1158,0.002889
+R target lock 11,226.7437,1.7799,0.001249

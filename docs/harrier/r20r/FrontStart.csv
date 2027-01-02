@@ -1,0 +1,27 @@
+Part,Neighbor,Gap mm,Overlap mm3
+H LF 24 station rail,H LF return pin,0.27846,0
+H LF 24 station rail,H LF shaft lug,0.27846,0
+H LF shaft lug,F L fore return clip,0.9752,0
+H LF shaft lug,L fore  return sheave,2.1252,0
+H LF shaft lug,H LF return pin,0.03,0
+H LF shaft lug,H LF end link,0.0,0.0
+H LF Outer 276-6465-002,LF N knot allowance,0.02123,0
+H LF post shim,H LF Outer 276-6465-002,1e-05,0.0
+LF H8 formed 275-1141,LF H8 carrier M4x16 slim,0.32,0
+LF H19 formed 275-1141,LF H19 carrier M4x16 slim,0.32,0
+LF K carrier angle 276-2906,H LF 8-32 105.15,0.0,0.0
+LF K carrier angle 276-2906,H LF 8-32 143.25,0.0,0.0
+K LP seat,K LP H1 bolt,0.0,0.0
+H RF 24 station rail,H RF return pin,0.27846,0
+H RF 24 station rail,H RF shaft lug,0.27846,0
+H RF shaft lug,F R fore return clip,0.9752,0
+H RF shaft lug,R fore  return sheave,2.1252,0
+H RF shaft lug,H RF return pin,0.03,0
+H RF shaft lug,H RF end link,0.0,0.0
+H RF Outer 276-6465-002,RF N knot allowance,0.02123,0
+H RF post shim,H RF Outer 276-6465-002,1e-05,0.0
+RF H8 formed 275-1141,RF H8 carrier M4x16 slim,0.32,0
+RF H19 formed 275-1141,RF H19 carrier M4x16 slim,0.32,0
+RF K carrier angle 276-2906,H RF 8-32 105.15,0.0,0.0
+RF K carrier angle 276-2906,H RF 8-32 143.25,0.0,0.0
+K RP seat,K RP H1 bolt,0.0,0.0

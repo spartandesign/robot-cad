@@ -1,0 +1,9 @@
+Corner,Knot bulk shift mm,Gap to outer mm,Mode
+RF,0,0.02123,As drawn
+RF,1,0.73208,Envelope sensitivity only
+RF,2,1.59544,Envelope sensitivity only
+RF,2.5,2.06463,Envelope sensitivity only
+LF,0,0.02123,As drawn
+LF,1,0.73208,Envelope sensitivity only
+LF,2,1.59544,Envelope sensitivity only
+LF,2.5,2.06463,Envelope sensitivity only

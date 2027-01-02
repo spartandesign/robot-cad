@@ -1,0 +1,27 @@
+A,B,Gap,Overlap
+R reflector,R target bolt 00,0.0,0.0
+R reflector,R target bolt 01,0.0,0.0
+R reflector,R target bolt 10,0.0,0.0
+R reflector,R target bolt 11,0.0,0.0
+R reflector,arm,0.0,0.0
+R keeper,R target bolt 00,0.2614,0
+R keeper,R target lock 00,0.0,0.0
+R keeper,R target bolt 01,0.2614,0
+R keeper,R target lock 01,0.0,0.0
+R keeper,R target bolt 10,0.2614,0
+R keeper,R target lock 10,0.0,0.0
+R keeper,R target bolt 11,0.2614,0
+R keeper,R target lock 11,0.0,0.0
+R keeper,arm,0.0,0.0
+R target bolt 00,R target lock 00,0.01,0
+R target bolt 00,arm,1.1684,0
+R target lock 00,arm,1.1684,0
+R target bolt 01,R target lock 01,0.01,0
+R target bolt 01,arm,1.1684,0
+R target lock 01,arm,1.1684,0
+R target bolt 10,R target lock 10,0.01,0
+R target bolt 10,arm,1.1684,0
+R target lock 10,arm,1.1684,0
+R target bolt 11,R target lock 11,0.01,0
+R target bolt 11,arm,1.1684,0
+R target lock 11,arm,1.1684,0
